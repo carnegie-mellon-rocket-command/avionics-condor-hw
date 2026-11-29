@@ -535,7 +535,7 @@
   "schematic": {
     "annotate_start_num": 0,
     "annotation": {
-      "method": 0,
+      "method": 1,
       "sort_order": 0
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
@@ -622,6 +622,16 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {
+      "PYRO": [
+        "CHUTE_1",
+        "CHUTE_2",
+        "CHUTE_1_CONT",
+        "CHUTE_2_CONT",
+        "CHUTE_3",
+        "CHUTE_3_CONT",
+        "CHUTE_4",
+        "CHUTE_4_CONT",
+        "ARM"
       "BAROM_MAG_I2C": [
         "BAROM_MAG_I2C_SDA",
         "BAROM_MAG_I2C_SCL"
