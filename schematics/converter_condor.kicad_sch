@@ -5897,16 +5897,6 @@
 		)
 		(uuid "1969629e-730c-4cfd-9b55-d78798cbeb0e")
 	)
-	(text "NOTE: Downloaded footprints for these\n(C23, C24, C25) but they don't match \nthe datasheet. PLS COMFIRM!!!"
-		(exclude_from_sim no)
-		(at 154.94 136.652 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "241a0f15-34c8-47d9-9734-6cef1e00bec3")
-	)
 	(text "Polarity Prot"
 		(exclude_from_sim no)
 		(at 151.892 60.452 0)
@@ -6421,16 +6411,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 121.92) (xy 147.32 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5fbc7c30-0565-4f89-b468-1fc3d232eff9")
-	)
-	(wire
-		(pts
 			(xy 213.36 52.07) (xy 220.98 52.07)
 		)
 		(stroke
@@ -6738,16 +6718,6 @@
 			(type default)
 		)
 		(uuid "b8c74fdb-2a93-4e65-832d-7586c0d3cf2b")
-	)
-	(wire
-		(pts
-			(xy 143.51 114.3) (xy 147.32 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bca254b9-534c-4cf8-809b-9307c967f5aa")
 	)
 	(wire
 		(pts
@@ -8868,7 +8838,7 @@
 	)
 	(symbol
 		(lib_id "C_C3225X5R1A336MT0A0E:C3225X5R1A336MT0A0E")
-		(at 147.32 116.84 270)
+		(at 143.51 116.84 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8878,7 +8848,7 @@
 		(dnp no)
 		(uuid "5d1aedb3-70c7-4f9b-b5ce-c5aed7ecd8fd")
 		(property "Reference" "C23"
-			(at 147.32 116.8399 90)
+			(at 146.05 116.586 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8889,7 +8859,7 @@
 			)
 		)
 		(property "Value" "33uF"
-			(at 147.32 119.3799 90)
+			(at 146.05 119.126 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8900,7 +8870,7 @@
 			)
 		)
 		(property "Footprint" "C_C3225X5R1A336MT0A0E:C_C3225X5R1A336MT0A0E"
-			(at 147.32 116.84 0)
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8912,7 +8882,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893252317007872-C531418.pdf?response-content-disposition=attachment%3B%20filename%3DC531418.pdf%3B%20filename%2A%3DUTF-8%27%27C531418.pdf&x-oss-date=20261129T161648Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qGMdOAqJNj0fSjbXLAoXIDO%2BtVno%2FqtDz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qY9nxCEL557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWorvwscB0JSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkICP4eFaKWD5sagAGQC4%2B1Z5VxcVMzE55zD6NMEIZJ4n789RvxE72rv6NJ0g2P7gZbonnUBu5wySFQOAF0tyesmkjl4pi4pvcnNWPNR1FLVTT6EZk2WdfdiquHUjHRKefEy%2Bab8sNUfUEQ%2B7f5J0TStNDS1x4SLkarJ4RRFLfrjhSXfM6ZAKttFusWKSAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY3zi4ELBf6HoTqErV7dyqJAV%2F20261129%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=56c56a90ae1b87af84b2afdcf09aa707ce048ebb9aa89e6ce0e2242b7586dd8d"
-			(at 147.32 116.84 0)
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8924,7 +8894,7 @@
 			)
 		)
 		(property "Description" "10V 33uF X5R ±20% 1210 Multilayer Ceramic Capacitors"
-			(at 147.32 116.84 0)
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8936,7 +8906,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893252317007872-C531418.pdf?response-content-disposition=attachment%3B%20filename%3DC531418.pdf%3B%20filename%2A%3DUTF-8%27%27C531418.pdf&x-oss-date=20261129T161648Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qGMdOAqJNj0fSjbXLAoXIDO%2BtVno%2FqtDz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qY9nxCEL557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWorvwscB0JSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkICP4eFaKWD5sagAGQC4%2B1Z5VxcVMzE55zD6NMEIZJ4n789RvxE72rv6NJ0g2P7gZbonnUBu5wySFQOAF0tyesmkjl4pi4pvcnNWPNR1FLVTT6EZk2WdfdiquHUjHRKefEy%2Bab8sNUfUEQ%2B7f5J0TStNDS1x4SLkarJ4RRFLfrjhSXfM6ZAKttFusWKSAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY3zi4ELBf6HoTqErV7dyqJAV%2F20261129%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=56c56a90ae1b87af84b2afdcf09aa707ce048ebb9aa89e6ce0e2242b7586dd8d"
-			(at 147.32 116.84 0)
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8948,7 +8918,7 @@
 			)
 		)
 		(property "MANUFACTURER" "TDK"
-			(at 147.32 116.84 0)
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8960,7 +8930,7 @@
 			)
 		)
 		(property "MPN" "C1608X5R1C475K080AC"
-			(at 147.32 116.84 0)
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8972,7 +8942,7 @@
 			)
 		)
 		(property "Package" "1210 TDK"
-			(at 147.32 116.84 0)
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8984,7 +8954,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://jlcpcb.com/partdetail/TDK-C3225X5R1A336MT0A0E/C531418"
-			(at 147.32 116.84 0)
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
