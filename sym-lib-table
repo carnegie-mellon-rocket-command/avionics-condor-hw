@@ -26,6 +26,7 @@
 	(lib (name "R_RC0402FR") (type "KiCad") (uri "${KIPRJMOD}/libraries/R_RC0402FR/R_RC0402FR.kicad_sym") (options "") (descr ""))
 	(lib (name "R_RC1206FR") (type "KiCad") (uri "${KIPRJMOD}/libraries/R_RC1206FR/R_RC1206FR.kicad_sym") (options "") (descr ""))
 	(lib (name "SW_PTS526SK15SMTR2LFS") (type "KiCad") (uri "${KIPRJMOD}/libraries/SW_PTS526SK15SMTR2LFS/SW_PTS526SK15SMTR2LFS.kicad_sym") (options "") (descr ""))
+	(lib (name "U_7M-25.000MEEQ-T") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_7M-25.000MEEQ-T/U_7M-25.000MEEQ-T.kicad_sym") (options "") (descr ""))
 	(lib (name "U_BMI088") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_BMI088/U_BMI088.kicad_sym") (options "") (descr ""))
 	(lib (name "U_BQ24074RGTT") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_BQ24074RGTT/U_BQ24074RGTT.kicad_sym") (options "") (descr ""))
 	(lib (name "U_GD5F1GM7UEYIGR") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_GD5F1GM7UEYIGR/U_GD5F1GM7UEYIGR.kicad_sym") (options "") (descr ""))
