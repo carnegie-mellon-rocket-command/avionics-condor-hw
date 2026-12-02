@@ -1,10 +1,10 @@
 
 (kicad_symbol_lib (version 20211014) (generator kicad_symbol_editor)
-  (symbol "U_7M-25.000MEEQ-T" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+  (symbol "7M-25.000MEEQ-T" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
     (property "Reference" "Y" (id 0) (at -5.0878 6.35585 0)
       (effects (font (size 1.27 1.27)) (justify bottom left))
     )
-    (property "Value" "U_7M-25.000MEEQ-T" (id 1) (at -5.09439 -10.16 0)
+    (property "Value" "7M-25.000MEEQ-T" (id 1) (at -5.09439 -10.16 0)
       (effects (font (size 1.27 1.27)) (justify bottom left))
     )
     (property "Footprint" "U_7M-25.000MEEQ-T:U_7M-25.000MEEQ-T" (id 2) (at 0 0 0)

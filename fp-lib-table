@@ -27,6 +27,7 @@
 	(lib (name "R_RC0402FR") (type "KiCad") (uri "${KIPRJMOD}/libraries/R_RC0402FR/footprints.pretty") (options "") (descr ""))
 	(lib (name "R_RC1206FR") (type "KiCad") (uri "${KIPRJMOD}/libraries/R_RC1206FR/footprints.pretty") (options "") (descr ""))
 	(lib (name "SW_PTS526SK15SMTR2LFS") (type "KiCad") (uri "${KIPRJMOD}/libraries/SW_PTS526SK15SMTR2LFS/footprints.pretty") (options "") (descr ""))
+	(lib (name "U_20021121-00010C4LF") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_20021121-00010C4LF/footprints.pretty") (options "") (descr ""))
 	(lib (name "U_7M-25.000MEEQ-T") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_7M-25.000MEEQ-T/footprints.pretty") (options "") (descr ""))
 	(lib (name "U_BMI088") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_BMI088/footprints.pretty") (options "") (descr ""))
 	(lib (name "U_BQ24074RGTT") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_BQ24074RGTT/footprints.pretty") (options "") (descr ""))
