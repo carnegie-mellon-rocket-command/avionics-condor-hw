@@ -1,5 +1,6 @@
 (sym_lib_table
 	(version 7)
+	(lib (name "CRCW040257K6FKED") (type "KiCad") (uri "${KIPRJMOD}/libraries/R_CRCW040257K6FKED/CRCW040257K6FKED.kicad_sym") (options "") (descr ""))
 	(lib (name "C_6SVPE180M") (type "KiCad") (uri "${KIPRJMOD}/libraries/C_6SVPE180M/C_6SVPE180M.kicad_sym") (options "") (descr ""))
 	(lib (name "C_APXF6R3ARA221MF61G") (type "KiCad") (uri "${KIPRJMOD}/libraries/C_APXF6R3ARA221MF61G/C_APXF6R3ARA221MF61G.kicad_sym") (options "") (descr ""))
 	(lib (name "C_C1608X5R1C475K080AC") (type "KiCad") (uri "${KIPRJMOD}/libraries/C_C1608X5R1C475K080AC/C_C1608X5R1C475K080AC.kicad_sym") (options "") (descr ""))
@@ -52,5 +53,4 @@
 	(lib (name "power") (type "KiCad") (uri "${KIPRJMOD}/libraries/power/power.kicad_sym") (options "") (descr ""))
 	(lib (name "testpoint") (type "KiCad") (uri "${KIPRJMOD}/libraries/testpoint/testpoint.kicad_sym") (options "") (descr ""))
 	(lib (name "ul_ADXL375BCCZ-RL7") (type "KiCad") (uri "${KIPRJMOD}/libraries/ul_ADXL375BCCZ-RL7/ul_ADXL375BCCZ-RL7.kicad_sym") (options "") (descr ""))
-	(lib (name "R_CRCW040257K6FKED") (type "KiCad") (uri "${KIPRJMOD}/libraries/R_CRCW040257K6FKED") (options "") (descr ""))
 )
