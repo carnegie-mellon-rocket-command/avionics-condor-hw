@@ -1436,7 +1436,7 @@
 		)
 		(uuid "f325a7fb-f8b1-47b9-8ffb-e5470c3c6908")
 	)
-	(global_label "DSTORAGE_SPI"
+	(global_label "{DSTORAGE_SPI}"
 		(shape input)
 		(at 40.64 48.26 0)
 		(fields_autoplaced yes)
@@ -1448,7 +1448,7 @@
 		)
 		(uuid "05580ff6-ca61-4225-893a-f5c5c221e642")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.2323 48.26 0)
+			(at 58.9257 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1460,7 +1460,7 @@
 			)
 		)
 	)
-	(global_label "QSTORAGE_SPI"
+	(global_label "{QSTORAGE_SPI}"
 		(shape input)
 		(at 165.1 48.26 0)
 		(fields_autoplaced yes)
@@ -1472,7 +1472,7 @@
 		)
 		(uuid "16766d09-ebb2-4d52-87c6-2d13e14b0e5b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.7528 48.26 0)
+			(at 183.4462 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
