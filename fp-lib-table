@@ -35,6 +35,7 @@
 	(lib (name "U_LSM6DSV320XTR") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_LSM6DSV320XTR/footprints.pretty") (options "") (descr ""))
 	(lib (name "U_MAX_M10N_10B") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_MAX_M10N_10B/footprints.pretty") (options "") (descr ""))
 	(lib (name "U_MS5611-01BA03") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_MS5611-01BA03/footprints.pretty") (options "") (descr ""))
+	(lib (name "U_PKLCS1212E4001-R1") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_PKLCS1212E4001-R1/footprints.pretty") (options "") (descr ""))
 	(lib (name "U_SN74LVC1G07DBVR") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_SN74LVC1G07DBVR/footprints.pretty") (options "") (descr ""))
 	(lib (name "U_STM32F413RGT6") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_STM32F413RGT6/footprints.pretty") (options "") (descr ""))
 	(lib (name "U_TPS2116DRLR") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_TPS2116DRLR/footprints.pretty") (options "") (descr ""))

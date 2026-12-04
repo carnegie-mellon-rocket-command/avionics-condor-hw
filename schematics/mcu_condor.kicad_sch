@@ -8,7 +8,7 @@
 		(date "2026-10-24")
 	)
 	(lib_symbols
-		(symbol "C_CC0603CG100V102JN:CC0603CG100V102JN"
+		(symbol "C_GRM155R61A106ME11D:GRM155R61A106ME11D"
 			(body_styles demorgan)
 			(pin_names
 				(offset 0.254)
@@ -28,7 +28,7 @@
 					)
 				)
 			)
-			(property "Value" "1nF"
+			(property "Value" "10uF"
 				(at 3.81 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -38,7 +38,7 @@
 					)
 				)
 			)
-			(property "Footprint" "C_CC0603CG100V102JN:C_CC0603CG100V102JN"
+			(property "Footprint" "C_GRM155R61A106ME11D:C_GRM155R61A106ME11D"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -50,7 +50,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/cb1030107ef4ece4b7f957d332c41950.pdf?productCode=C53084479"
+			(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM155R61A106ME11%23"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -62,7 +62,7 @@
 					)
 				)
 			)
-			(property "Description" "1nF ±5% 100V C0G/NP0 0603 ceramic capacitor"
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -73,7 +73,17 @@
 					)
 				)
 			)
-			(property "Manufacturer" "TORCH"
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "GRM155R61A106ME11D"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -84,7 +94,7 @@
 					)
 				)
 			)
-			(property "MPN" "CC0603CG100V102JN"
+			(property "ki_fp_filters" "CAP_GRM155R61A106ME11_MUR CAP_GRM155R61A106ME11_MUR-M CAP_GRM155R61A106ME11_MUR-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -95,40 +105,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C53084479"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "CC0603CG100V102JN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_CC0603CG100V102JN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CC0603CG100V102JN_1_1"
+			(symbol "GRM155R61A106ME11D_1_1"
 				(polyline
 					(pts
 						(xy 2.54 0) (xy 3.4798 0)
@@ -214,7 +191,7 @@
 					)
 				)
 			)
-			(symbol "CC0603CG100V102JN_1_2"
+			(symbol "GRM155R61A106ME11D_1_2"
 				(polyline
 					(pts
 						(xy -1.905 -3.4798) (xy 1.905 -3.4798)
@@ -2662,6 +2639,359 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "U_PKLCS1212E4001-R1:PKLCS1212E4001-R1"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "LS"
+				(at -3.82 8.9133 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "PKLCS1212E4001-R1"
+				(at -3.823 -11.469 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "U_PKLCS1212E4001-R1:U_PKLCS1212E4001-R1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PKLCS1212E4001-R1_Murata.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "Buzzers Transducer, Externally Driven Piezo 1.5 V - 4kHz 84dB @ 1.5V, 10cm Surface Mount Solder Pads"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PKLCS1212E4001-R1_Murata.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "3.0 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "PKLCS1212E4001-R1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "January 22, 2018"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "SMD-2 Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/PKLCS1212E4001-R1/Murata/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "PKLCS1212E4001-R1_0_0"
+				(polyline
+					(pts
+						(xy -0.635 1.27) (xy 0 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -1.27) (xy -0.635 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0.635 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy -0.635 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.27) (xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.27) (xy 1.905 3.175)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 3.175) (xy 1.905 -3.175)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 -3.175) (xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "+"
+					(at -1.905 1.27 0)
+					(effects
+						(font
+							(size 1.778 1.778)
+						)
+						(justify left bottom)
+					)
+				)
+				(text "-"
+					(at -1.905 -1.27 0)
+					(effects
+						(font
+							(size 1.778 1.778)
+						)
+						(justify left top)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "P"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -6748,133 +7078,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "testpoint:TestPoint_Small"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint_Small"
-				(at 0 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_Small_0_1"
-				(circle
-					(center 0 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_Small_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 0)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(text "BUSES"
 		(exclude_from_sim no)
-		(at 27.94 18.288 0)
+		(at 24.13 17.526 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -6886,7 +7093,7 @@
 	)
 	(text "DEBUG"
 		(exclude_from_sim no)
-		(at 25.146 131.826 0)
+		(at 23.114 129.54 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -6896,9 +7103,21 @@
 		)
 		(uuid "45556ee8-c569-44a8-b8fc-cc90d858c640")
 	)
+	(text "SPEAKER"
+		(exclude_from_sim no)
+		(at 25.4 168.148 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.381)
+				(bold yes)
+			)
+		)
+		(uuid "bd2a4c11-e0e7-4a11-82b5-2c1af29c2fc3")
+	)
 	(text "OSCILLATOR\n"
 		(exclude_from_sim no)
-		(at 28.956 92.71 0)
+		(at 27.94 91.44 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -6910,7 +7129,7 @@
 	)
 	(text "What LEDS do I need?\nPower\nSafety\nPyros\nMCU\nMaybe GPS and whatnot"
 		(exclude_from_sim no)
-		(at 207.01 33.02 0)
+		(at 145.288 30.226 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6919,15 +7138,59 @@
 		)
 		(uuid "d2ce21f4-f53c-4341-a6ee-051ea799ea83")
 	)
-	(text "TODO:\nOscillator, boot, USB, storage. RF and GPS are UART/USART?\nLikely need testpoints for debugging + status LEDS\n"
+	(text "TODO:\nRF GPIO CS NEEDS TO BE DETERMINED\nSPEAKER NEEDS TO BE ASSIGNED\nFIGURE OUT EMBEDED BOOTLOADER INTERFACE\n\nNOTES:\n0 OHM RESISTORS ARE RENAMED 10K OHM RESISTORS"
 		(exclude_from_sim no)
-		(at 49.53 172.72 0)
+		(at 96.774 165.354 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "f3c1a110-8185-441f-b65c-51e5482af6c6")
+	)
+	(text_box ""
+		(exclude_from_sim no)
+		(at 16.51 127 0)
+		(size 50.8 36.83)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "14209ff0-f803-4650-99e8-af1e69b6bbb6")
+	)
+	(text_box ""
+		(exclude_from_sim no)
+		(at 16.51 165.1 0)
+		(size 50.8 31.75)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "2a5f9968-2b13-4dbf-b7d2-45801948eb79")
 	)
 	(text_box ""
 		(exclude_from_sim no)
@@ -6953,28 +7216,6 @@
 	)
 	(text_box ""
 		(exclude_from_sim no)
-		(at 16.51 127 0)
-		(size 50.8 36.83)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left top)
-		)
-		(uuid "49dd5790-7f24-4733-ba62-290687e75994")
-	)
-	(text_box ""
-		(exclude_from_sim no)
 		(at 16.51 13.97 0)
 		(size 50.8 72.39)
 		(margins 0.9525 0.9525 0.9525 0.9525)
@@ -6994,6 +7235,18 @@
 			(justify left top)
 		)
 		(uuid "ff48fbd5-afde-4ece-8e87-f9bba30f687a")
+	)
+	(junction
+		(at 273.05 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4053a854-2a38-457e-9d02-6bba84c5e7e0")
+	)
+	(junction
+		(at 273.05 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f733251-369c-4bd5-9ded-1dbe03225125")
 	)
 	(junction
 		(at 21.59 149.86)
@@ -7337,16 +7590,6 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 106.68) (xy 64.77 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09047e13-f4f8-41ba-ae7e-4c27aff5f787")
-	)
-	(wire
-		(pts
 			(xy 91.44 128.27) (xy 106.68 128.27)
 		)
 		(stroke
@@ -7377,6 +7620,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 38.1) (xy 260.35 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0daecffc-fd75-4366-b62c-a5e5d5ff4b91")
+	)
+	(wire
+		(pts
 			(xy 91.44 72.39) (xy 106.68 72.39)
 		)
 		(stroke
@@ -7394,6 +7647,16 @@
 			(type default)
 		)
 		(uuid "13ac200d-6e62-4fbf-b0b6-423691157e05")
+	)
+	(wire
+		(pts
+			(xy 22.86 177.8) (xy 35.56 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b18ac64-7c9a-4006-b739-37696a873a8e")
 	)
 	(wire
 		(pts
@@ -7434,6 +7697,16 @@
 			(type default)
 		)
 		(uuid "1ea455ca-3e55-4f31-aa03-376371b2e4c3")
+	)
+	(wire
+		(pts
+			(xy 273.05 78.74) (xy 273.05 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ee68668-0634-4854-a1fa-fe1313444d17")
 	)
 	(wire
 		(pts
@@ -7487,6 +7760,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 95.25) (xy 106.68 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2df4fd05-f020-48a9-b2a1-42bcb94de1cc")
+	)
+	(wire
+		(pts
 			(xy 91.44 120.65) (xy 106.68 120.65)
 		)
 		(stroke
@@ -7527,6 +7810,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 80.01) (xy 260.35 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b0a62da-f96d-492b-80e4-35910c9b7c5d")
+	)
+	(wire
+		(pts
 			(xy 45.72 34.29) (xy 60.96 34.29)
 		)
 		(stroke
@@ -7544,6 +7837,16 @@
 			(type default)
 		)
 		(uuid "3ca55b69-32ce-4122-9cdf-abff3270c11c")
+	)
+	(wire
+		(pts
+			(xy 22.86 187.96) (xy 35.56 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d3295f1-bc34-4c7f-887f-51460157e135")
 	)
 	(wire
 		(pts
@@ -7657,6 +7960,16 @@
 	)
 	(wire
 		(pts
+			(xy 273.05 39.37) (xy 273.05 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dee47d7-b0b2-4340-a868-751944fc7e28")
+	)
+	(wire
+		(pts
 			(xy 91.44 105.41) (xy 106.68 105.41)
 		)
 		(stroke
@@ -7684,6 +7997,16 @@
 			(type default)
 		)
 		(uuid "6be9bfe6-ba4b-47e1-a593-6b56285a796f")
+	)
+	(wire
+		(pts
+			(xy 64.77 106.68) (xy 57.15 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f138453-3864-4808-8e6a-e5289b42e5a1")
 	)
 	(wire
 		(pts
@@ -7764,6 +8087,16 @@
 			(type default)
 		)
 		(uuid "8461ad76-3c30-44e3-a483-347994e3c35f")
+	)
+	(wire
+		(pts
+			(xy 273.05 81.28) (xy 273.05 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84a1731d-64ec-40cd-b915-c71d1845314d")
 	)
 	(wire
 		(pts
@@ -8117,6 +8450,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 128.27) (xy 187.96 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc4e6693-7090-4501-95da-338dda210397")
+	)
+	(wire
+		(pts
 			(xy 45.72 49.53) (xy 60.96 49.53)
 		)
 		(stroke
@@ -8207,6 +8550,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 92.71) (xy 106.68 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea94ccc0-bd3b-4029-b01b-d0824dbde35e")
+	)
+	(wire
+		(pts
 			(xy 91.44 115.57) (xy 106.68 115.57)
 		)
 		(stroke
@@ -8257,6 +8610,16 @@
 	)
 	(wire
 		(pts
+			(xy 273.05 36.83) (xy 273.05 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9e6d3ff-d86e-4734-af9f-b184ceb6c967")
+	)
+	(wire
+		(pts
 			(xy 172.72 125.73) (xy 187.96 125.73)
 		)
 		(stroke
@@ -8275,6 +8638,16 @@
 		)
 		(uuid "013376fd-36d5-4e7c-b782-5bba3741acff")
 	)
+	(label "USART1_BOOT_RX"
+		(at 91.44 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "02fd07c9-e11a-4159-a199-48b31859e021")
+	)
 	(label "DSTORAGE_NCS"
 		(at 91.44 128.27 0)
 		(effects
@@ -8286,12 +8659,12 @@
 		(uuid "04f4399c-9dbf-4031-ac4e-ec5dacddf2ca")
 	)
 	(label "I2C_SCL"
-		(at 180.34 85.09 0)
+		(at 187.96 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "085f9597-68d3-4089-a3e7-225e863057f3")
 	)
@@ -8305,6 +8678,16 @@
 		)
 		(uuid "0d5f4987-efb3-4841-84a0-dd3eb225f464")
 	)
+	(label "USART1_BOOT_TX"
+		(at 91.44 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "126a5c96-835e-47f4-b36f-1f00fbd29bfe")
+	)
 	(label "IMU2_SCK"
 		(at 45.72 49.53 0)
 		(effects
@@ -8316,34 +8699,44 @@
 		(uuid "12a01ad8-411a-40cd-858a-79412fc72a4a")
 	)
 	(label "OSC_IN"
-		(at 181.61 118.11 0)
+		(at 187.96 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "1380d85e-69bc-48df-bb38-cb141f56db3b")
 	)
 	(label "NRST"
-		(at 184.15 125.73 0)
+		(at 187.96 125.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "1c2c21e3-11f2-486d-89bb-2c2365aa220d")
 	)
 	(label "I2C_SDA"
-		(at 180.34 87.63 0)
+		(at 187.96 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1cddd50d-1b8f-4dcd-8bc3-2f7981b6d2cf")
+	)
+	(label "SPEAKER"
+		(at 22.86 177.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "1cddd50d-1b8f-4dcd-8bc3-2f7981b6d2cf")
+		(uuid "1d1d0ddf-ea0b-4761-841d-99a067f1dcd8")
 	)
 	(label "IMU1-1_SCK"
 		(at 91.44 138.43 0)
@@ -8366,12 +8759,12 @@
 		(uuid "20b810ee-4c65-4707-a1f3-3ed1b9f009e4")
 	)
 	(label "QSTORAGE_NCS"
-		(at 173.99 97.79 0)
+		(at 187.96 97.79 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "24b4a133-f99f-43a9-b1d3-a4a6f1f49267")
 	)
@@ -8396,12 +8789,12 @@
 		(uuid "2c3fbec9-15cc-4994-aa19-54cf3da3bc6d")
 	)
 	(label "OSC_OUT"
-		(at 180.34 120.65 0)
+		(at 187.96 120.65 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "2db61f36-303c-470e-b02d-3c237770ee05")
 	)
@@ -8456,12 +8849,12 @@
 		(uuid "4083498e-7cf7-4ab6-ba4b-7687ab9cd72e")
 	)
 	(label "OSC_OUT"
-		(at 57.15 106.68 0)
+		(at 64.77 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "450630a5-9796-4b26-88c9-0ce482d322ac")
 	)
@@ -8476,12 +8869,12 @@
 		(uuid "49ef80e1-f3cb-4448-bb83-aad9e87648f5")
 	)
 	(label "QSTORAGE_IO3"
-		(at 173.99 82.55 0)
+		(at 187.96 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "4bd398ad-6805-48df-ac65-f00d48badcb9")
 	)
@@ -8496,12 +8889,12 @@
 		(uuid "4c17b8f3-a14f-40c9-bd0b-d087ce0f5cfd")
 	)
 	(label "DSTORAGE_IO1"
-		(at 175.26 95.25 0)
+		(at 187.96 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "4dccb267-24d7-430b-8b89-12a7d57799c7")
 	)
@@ -8526,12 +8919,12 @@
 		(uuid "5719e47b-00fb-4758-ad06-59bdad620585")
 	)
 	(label "GPS_RX"
-		(at 181.61 113.03 0)
+		(at 187.96 113.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "59529066-e3c4-4150-90a7-e38327e037d5")
 	)
@@ -8566,12 +8959,12 @@
 		(uuid "6098c6ca-0628-4f74-8637-d4afd46e2107")
 	)
 	(label "IMU1-1_CS"
-		(at 177.8 90.17 0)
+		(at 187.96 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "6228ef4f-962a-4021-879e-0eeef470bee2")
 	)
@@ -8626,12 +9019,12 @@
 		(uuid "7360ce3b-99a7-4da0-a51a-0b856eef07d9")
 	)
 	(label "NRST"
-		(at 58.42 152.4 0)
+		(at 62.23 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "740646ab-d2dc-4849-a86f-f4d2b36acc8d")
 	)
@@ -8755,13 +9148,23 @@
 		)
 		(uuid "9e9a3728-f1ab-41cc-9f3e-b154bd8de369")
 	)
-	(label "TDO"
-		(at 59.69 149.86 0)
+	(label "BOOT0"
+		(at 187.96 128.27 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
+		)
+		(uuid "a27256db-3b3d-4457-94ef-a59a2c5d170f")
+	)
+	(label "TDO"
+		(at 62.23 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
 		)
 		(uuid "a38f963a-e164-4a1d-a2c1-4be427b1e8c2")
 	)
@@ -8794,6 +9197,16 @@
 			(justify left bottom)
 		)
 		(uuid "b66e890c-9a8c-4235-b057-0ec492ad4d30")
+	)
+	(label "BOOT1"
+		(at 247.65 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b925205b-33bb-41b1-9618-484580b497ba")
 	)
 	(label "RF_MOSI"
 		(at 91.44 133.35 0)
@@ -8836,12 +9249,12 @@
 		(uuid "c63a6bc7-3388-49c1-ba24-9da3e03dd1ab")
 	)
 	(label "TMS{slash}SWDIO"
-		(at 52.07 142.24 0)
+		(at 62.23 142.24 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "c8bdb7ab-dd22-442b-9585-b7831d308ccf")
 	)
@@ -8886,24 +9299,34 @@
 		(uuid "d48a8af4-cae0-43c2-8de1-9cd2c36a047c")
 	)
 	(label "DSTORAGE_IO0"
-		(at 175.26 92.71 0)
+		(at 187.96 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "d7f375af-e1bf-4155-b773-d36fc91a3caa")
 	)
 	(label "TDI"
-		(at 59.69 147.32 0)
+		(at 62.23 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "de910791-d53a-4ad7-bb61-95be4154b159")
+	)
+	(label "BOOT0"
+		(at 247.65 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "de910791-d53a-4ad7-bb61-95be4154b159")
+		(uuid "df5b6583-6313-42cf-8575-211433efed52")
 	)
 	(label "QSTORAGE_IO1"
 		(at 45.72 74.93 0)
@@ -8946,12 +9369,12 @@
 		(uuid "edf18a0d-1870-451b-9f21-a8c55dd394e7")
 	)
 	(label "QSTORAGE_IO2"
-		(at 173.99 80.01 0)
+		(at 187.96 80.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "f0bfa0ad-d8dd-4470-84ec-493c32fd0ede")
 	)
@@ -8976,12 +9399,12 @@
 		(uuid "f4b1b66b-f0b0-4a62-ac8a-4c86d5308b93")
 	)
 	(label "TCK{slash}SWCLK"
-		(at 52.07 144.78 0)
+		(at 62.23 144.78 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "f9156df7-514f-4cc5-8347-ad2d3230250f")
 	)
@@ -9160,6 +9583,187 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "U_PKLCS1212E4001-R1:PKLCS1212E4001-R1")
+		(at 35.56 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "019ac1ac-2698-433a-b3c6-367f966ad6f2")
+		(property "Reference" "LS1"
+			(at 39.37 181.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PKLCS1212E4001-R1"
+			(at 39.37 184.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "U_PKLCS1212E4001-R1:U_PKLCS1212E4001-R1"
+			(at 35.56 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PKLCS1212E4001-R1_Murata.pdf"
+			(at 35.56 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "Buzzers Transducer, Externally Driven Piezo 1.5 V - 4kHz 84dB @ 1.5V, 10cm Surface Mount Solder Pads"
+			(at 35.56 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PKLCS1212E4001-R1_Murata.pdf"
+			(at 35.56 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 35.56 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "3.0 mm"
+			(at 35.56 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "PKLCS1212E4001-R1"
+			(at 35.56 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "January 22, 2018"
+			(at 35.56 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "SMD-2 Murata"
+			(at 35.56 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PKLCS1212E4001-R1/Murata/view-part/"
+			(at 35.56 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 35.56 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "N"
+			(uuid "c2d6015b-ddfa-449c-ae46-dc719e54d23c")
+		)
+		(pin "P"
+			(uuid "932f6e9a-476c-47f6-8d9e-c2d34bd3b5b8")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
+					(reference "LS1")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -9588,8 +10192,8 @@
 		)
 	)
 	(symbol
-		(lib_id "C_CC0603CG100V102JN:CC0603CG100V102JN")
-		(at 57.15 115.57 90)
+		(lib_id "R_RC0402FR:RC0402FR-0710KL")
+		(at 260.35 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9598,31 +10202,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2d0c227a-02a7-4d83-9bc7-2dd2d949b577")
-		(property "Reference" "C15"
-			(at 60.96 110.4899 90)
+		(uuid "2b1febbc-f71f-4fd9-9b97-6efd61671f04")
+		(property "Reference" "R7"
+			(at 266.7 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "1nF"
-			(at 60.96 113.0299 90)
+		(property "Value" "10K"
+			(at 266.7 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "C_CC0603CG100V102JN:C_CC0603CG100V102JN"
-			(at 57.15 115.57 0)
+		(property "Footprint" "R_RC0402FR:R_RC0402FR"
+			(at 260.35 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9633,123 +10235,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/cb1030107ef4ece4b7f957d332c41950.pdf?productCode=C53084479"
-			(at 57.15 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" "1nF ±5% 100V C0G/NP0 0603 ceramic capacitor"
-			(at 57.15 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "TORCH"
-			(at 57.15 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CC0603CG100V102JN"
-			(at 57.15 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C53084479"
-			(at 57.15 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "47e107b0-df17-4a10-a0d2-f1f5cf1c005f")
-		)
-		(pin "1"
-			(uuid "d9ca65c6-0946-4438-befb-b901bd2b9a09")
-		)
-		(instances
-			(project "Condor"
-				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
-					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED_LTST-C193KGKT-5A:LTST-C193KGKT-5A")
-		(at 212.09 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5fef19ab-f94c-4422-b322-e985699a0ac2")
-		(property "Reference" "LED1"
-			(at 218.44 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "LTST-C193KGKT-5A"
-			(at 218.44 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "LED_LTST-C193KGKT-5A:LED_LTST-C193KGKT-5A"
-			(at 212.09 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS22-2007-0094/LTST-C193KGKT-5A.PDF"
-			(at 212.09 76.2 0)
+		(property "Datasheet" "https://www.yageo.com/en/ProductSearch/PartNumberSearch?part_number=RC0402FR-0710KL"
+			(at 260.35 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9761,7 +10248,245 @@
 			)
 		)
 		(property "Description" ""
-			(at 212.09 76.2 0)
+			(at 260.35 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "135fccf2-65bd-498e-b384-ca402ff400c4")
+		)
+		(pin "1"
+			(uuid "25417fda-9bcb-4d55-8f85-6f6e72aec651")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 273.05 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3eac138b-a5d1-46e4-aa59-0e44c098423c")
+		(property "Reference" "#PWR033"
+			(at 273.05 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 273.05 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273.05 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 273.05 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "44d22047-57c5-43c6-8579-6c3f9e078722")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VIN")
+		(at 273.05 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f54ee2c-8bc6-4637-939e-f8bd9515de74")
+		(property "Reference" "#PWR030"
+			(at 273.05 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC_3V3"
+			(at 273.05 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273.05 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VIN\""
+			(at 273.05 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f2e7e61-6db8-4be5-997e-7ab611e8dd15")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_LTST-C193KGKT-5A:LTST-C193KGKT-5A")
+		(at 119.38 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5fef19ab-f94c-4422-b322-e985699a0ac2")
+		(property "Reference" "LED1"
+			(at 125.73 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "LTST-C193KGKT-5A"
+			(at 125.73 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "LED_LTST-C193KGKT-5A:LED_LTST-C193KGKT-5A"
+			(at 119.38 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS22-2007-0094/LTST-C193KGKT-5A.PDF"
+			(at 119.38 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9865,6 +10590,330 @@
 		)
 	)
 	(symbol
+		(lib_id "R_RC0402FR:RC0402FR-0710KL")
+		(at 273.05 36.83 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a93d8f0-6fb6-4943-bd48-b48a8f2ed4f4")
+		(property "Reference" "R5"
+			(at 275.59 29.2099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0"
+			(at 275.59 31.7499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "R_RC0402FR:R_RC0402FR"
+			(at 273.05 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com/en/ProductSearch/PartNumberSearch?part_number=RC0402FR-0710KL"
+			(at 273.05 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 273.05 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "12249766-194a-486f-9277-0ff558eaceb7")
+		)
+		(pin "1"
+			(uuid "17e3a884-aa6e-4a1a-ae96-947bdfcab77a")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VIN")
+		(at 273.05 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6e766f32-20e5-44ab-ad2d-dc432c5dfb22")
+		(property "Reference" "#PWR032"
+			(at 273.05 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC_3V3"
+			(at 273.05 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273.05 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VIN\""
+			(at 273.05 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab122737-e6ca-4269-b4bd-dd2f301ffd7c")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 273.05 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b42b2ce6-11e7-4707-8d52-6d9e477d0f5d")
+		(property "Reference" "#PWR031"
+			(at 273.05 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 273.05 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273.05 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 273.05 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66b9d8c9-24c8-4257-bc18-b786324f0a3a")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R_RC0402FR:RC0402FR-0710KL")
+		(at 273.05 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bf150952-7b4c-4574-94e8-0aa8f0d4dc80")
+		(property "Reference" "R8"
+			(at 275.59 71.1199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0"
+			(at 275.59 73.6599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "R_RC0402FR:R_RC0402FR"
+			(at 273.05 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com/en/ProductSearch/PartNumberSearch?part_number=RC0402FR-0710KL"
+			(at 273.05 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 273.05 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "39a84571-16e0-42d7-a23b-29e8ff0e0ae5")
+		)
+		(pin "1"
+			(uuid "62746152-91e1-43ff-aea3-741d975697c1")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 49.53 111.76 0)
 		(unit 1)
@@ -9943,8 +10992,8 @@
 		)
 	)
 	(symbol
-		(lib_id "LED_LTST-C193KRKT-5A:LTST-C193KRKT-5A")
-		(at 212.09 93.98 0)
+		(lib_id "R_RC0402FR:RC0402FR-0710KL")
+		(at 260.35 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9953,9 +11002,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ce4bfca9-4c17-4162-a360-3c9b095b4ccb")
-		(property "Reference" "LED2"
-			(at 218.44 83.82 0)
+		(uuid "c31034f4-1598-4577-94c0-a5b38f192f7f")
+		(property "Reference" "R4"
+			(at 266.7 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9964,8 +11013,8 @@
 				)
 			)
 		)
-		(property "Value" "LTST-C193KRKT-5A"
-			(at 218.44 86.36 0)
+		(property "Value" "10K"
+			(at 266.7 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9974,8 +11023,8 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_LTST-C193KRKT-5A:LED_LTST-C193KRKT-5A"
-			(at 212.09 93.98 0)
+		(property "Footprint" "R_RC0402FR:R_RC0402FR"
+			(at 260.35 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9986,8 +11035,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS22-2005-077/LTST-C193KRKT-5A.PDF"
-			(at 212.09 93.98 0)
+		(property "Datasheet" "https://www.yageo.com/en/ProductSearch/PartNumberSearch?part_number=RC0402FR-0710KL"
+			(at 260.35 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9999,7 +11048,173 @@
 			)
 		)
 		(property "Description" ""
-			(at 212.09 93.98 0)
+			(at 260.35 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0e2ebb31-23bd-423e-b48c-55fdf4ff7759")
+		)
+		(pin "1"
+			(uuid "326b6fe3-5e32-48f0-80ba-26746184f143")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "C_GRM155R61A106ME11D:GRM155R61A106ME11D")
+		(at 57.15 115.57 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc185e74-d0a8-4929-b96a-07708b2bcd15")
+		(property "Reference" "C17"
+			(at 60.96 110.4899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10uF"
+			(at 60.96 113.0299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "C_GRM155R61A106ME11D:C_GRM155R61A106ME11D"
+			(at 57.15 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM155R61A106ME11%23"
+			(at 57.15 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 57.15 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7b2636d5-a6d6-4afb-9348-0f99250ef88c")
+		)
+		(pin "1"
+			(uuid "43dea703-04af-4126-bdc1-f05db3362fb8")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_LTST-C193KRKT-5A:LTST-C193KRKT-5A")
+		(at 119.38 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ce4bfca9-4c17-4162-a360-3c9b095b4ccb")
+		(property "Reference" "LED2"
+			(at 125.73 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "LTST-C193KRKT-5A"
+			(at 125.73 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "LED_LTST-C193KRKT-5A:LED_LTST-C193KRKT-5A"
+			(at 119.38 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS22-2005-077/LTST-C193KRKT-5A.PDF"
+			(at 119.38 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10019,6 +11234,84 @@
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
 					(reference "LED2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 22.86 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf055349-200b-4c31-a3f5-4ed45ca24446")
+		(property "Reference" "#PWR029"
+			(at 22.86 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 22.86 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 22.86 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 22.86 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d4311a9-f6a7-4d1c-a8d2-01225777bcb2")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -10435,8 +11728,8 @@
 		)
 	)
 	(symbol
-		(lib_id "testpoint:TestPoint_Small")
-		(at 62.23 142.24 0)
+		(lib_id "C_GRM155R61A106ME11D:GRM155R61A106ME11D")
+		(at 26.67 114.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10445,88 +11738,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e3fb7411-e6fa-47db-9c26-20e9f3b471d6")
-		(property "Reference" "TP1"
-			(at 63.5 140.9699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 63.5 143.5099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 67.31 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 62.23 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0b9d15c7-c058-4c27-bfb7-e7706434cd35")
-		)
-		(instances
-			(project "Condor"
-				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
-					(reference "TP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "C_CC0603CG100V102JN:CC0603CG100V102JN")
-		(at 26.67 115.57 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "eac6f815-abcc-480a-8d07-db19b7f6d9b8")
-		(property "Reference" "C14"
-			(at 30.48 110.4899 90)
+		(uuid "e8a0b272-a7a6-4a9b-8304-edd8f40655ac")
+		(property "Reference" "C18"
+			(at 30.48 109.2199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10536,8 +11750,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1nF"
-			(at 30.48 113.0299 90)
+		(property "Value" "10uF"
+			(at 30.48 111.7599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10547,8 +11761,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "C_CC0603CG100V102JN:C_CC0603CG100V102JN"
-			(at 26.67 115.57 0)
+		(property "Footprint" "C_GRM155R61A106ME11D:C_GRM155R61A106ME11D"
+			(at 26.67 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10559,8 +11773,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/cb1030107ef4ece4b7f957d332c41950.pdf?productCode=C53084479"
-			(at 26.67 115.57 0)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM155R61A106ME11%23"
+			(at 26.67 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10571,41 +11785,8 @@
 				)
 			)
 		)
-		(property "Description" "1nF ±5% 100V C0G/NP0 0603 ceramic capacitor"
-			(at 26.67 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "TORCH"
-			(at 26.67 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CC0603CG100V102JN"
-			(at 26.67 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C53084479"
-			(at 26.67 115.57 0)
+		(property "Description" ""
+			(at 26.67 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10616,15 +11797,183 @@
 			)
 		)
 		(pin "2"
-			(uuid "700677bb-52d9-4cd1-a1a0-9936e9e3811a")
+			(uuid "b1c9e728-a8e9-4e63-a32e-fad7376b5ea6")
 		)
 		(pin "1"
-			(uuid "3bd8ee07-f756-4b2e-a69c-c0322fd6d2a7")
+			(uuid "4e3303a4-7bf0-4ed0-97ef-6f78d943104a")
 		)
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
-					(reference "C14")
+					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R_RC0402FR:RC0402FR-0710KL")
+		(at 273.05 52.07 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f0c201b0-969c-4147-a204-c5830921ba80")
+		(property "Reference" "R6"
+			(at 275.59 44.4499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0"
+			(at 275.59 46.9899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "R_RC0402FR:R_RC0402FR"
+			(at 273.05 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com/en/ProductSearch/PartNumberSearch?part_number=RC0402FR-0710KL"
+			(at 273.05 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 273.05 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8e2fa0af-ebb7-4d7a-b779-7af7aa24d213")
+		)
+		(pin "1"
+			(uuid "e17ea3a3-9fd3-41d6-bfd5-53020542c79f")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R_RC0402FR:RC0402FR-0710KL")
+		(at 273.05 93.98 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f4931065-4a3b-4643-80a8-bd5cf01a3112")
+		(property "Reference" "R9"
+			(at 275.59 86.3599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0"
+			(at 275.59 88.8999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "R_RC0402FR:R_RC0402FR"
+			(at 273.05 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com/en/ProductSearch/PartNumberSearch?part_number=RC0402FR-0710KL"
+			(at 273.05 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 273.05 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3c664f2e-96bd-42e7-87f6-fea621b73c1f")
+		)
+		(pin "1"
+			(uuid "5db537ed-a989-4f21-bd8e-683cd55c3dde")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b"
+					(reference "R9")
 					(unit 1)
 				)
 			)

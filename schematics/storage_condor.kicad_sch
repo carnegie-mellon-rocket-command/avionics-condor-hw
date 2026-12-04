@@ -8,6 +8,277 @@
 		(date "2026-10-24")
 	)
 	(lib_symbols
+		(symbol "C_GRM155R61A106ME11D:GRM155R61A106ME11D"
+			(body_styles demorgan)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 3.81 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "10uF"
+				(at 3.81 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "C_GRM155R61A106ME11D:C_GRM155R61A106ME11D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM155R61A106ME11%23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "GRM155R61A106ME11D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CAP_GRM155R61A106ME11_MUR CAP_GRM155R61A106ME11_MUR-M CAP_GRM155R61A106ME11_MUR-L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GRM155R61A106ME11D_1_1"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 3.4798 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.4798 -1.905) (xy 3.4798 1.905)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.1148 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.1148 -1.905) (xy 4.1148 1.905)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "GRM155R61A106ME11D_1_2"
+				(polyline
+					(pts
+						(xy -1.905 -3.4798) (xy 1.905 -3.4798)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -4.1148) (xy 1.905 -4.1148)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -3.4798)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -4.1148) (xy 0 -5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "U_GD5F1GM7UEYIGR:GD5F1GM7UEYIGR"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -544,8 +815,8 @@
 		)
 	)
 	(rectangle
-		(start 140.97 40.64)
-		(end 274.32 96.52)
+		(start 158.75 40.64)
+		(end 261.62 96.52)
 		(stroke
 			(width 0)
 			(type default)
@@ -567,7 +838,7 @@
 		)
 		(uuid "a82412c1-2234-4208-8a6c-9bf8aa82ae79")
 	)
-	(text "QUAD/OCTO STORAGE"
+	(text "QUAD STORAGE (QUAD/OCTO)"
 		(exclude_from_sim no)
 		(at 211.836 36.576 0)
 		(effects
@@ -581,7 +852,7 @@
 	)
 	(text "TO SELECT STORAGE\nPULL LOW"
 		(exclude_from_sim no)
-		(at 212.09 54.356 0)
+		(at 195.58 54.356 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -590,7 +861,7 @@
 		)
 		(uuid "3a1639d6-f31c-4609-85a2-5e9f6b658e61")
 	)
-	(text "FULL DUPLEX STORAGE"
+	(text "DUAL STORAGE (FULL DUPLEX)"
 		(exclude_from_sim no)
 		(at 84.074 35.814 0)
 		(effects
@@ -614,13 +885,19 @@
 		(uuid "fe49a46e-1830-490a-b976-06f4387ffbe3")
 	)
 	(junction
+		(at 245.11 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "51e7f86e-7803-4cc5-afaf-bb0f8230fce8")
+	)
+	(junction
 		(at 121.92 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "68c3bf2b-2240-4861-a360-198865d26c10")
 	)
 	(bus_entry
-		(at 181.61 54.61)
+		(at 165.1 54.61)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -638,7 +915,7 @@
 		(uuid "0b13dab2-c6c6-44c0-bc18-06c33ff91f45")
 	)
 	(bus_entry
-		(at 181.61 57.15)
+		(at 165.1 57.15)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -647,7 +924,7 @@
 		(uuid "36a45f09-9462-45f5-872c-e171f39f167f")
 	)
 	(bus_entry
-		(at 181.61 81.28)
+		(at 165.1 81.28)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -656,7 +933,7 @@
 		(uuid "83a85911-b851-4e8b-b7af-2f9c82479a81")
 	)
 	(bus_entry
-		(at 181.61 78.74)
+		(at 165.1 78.74)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -674,7 +951,7 @@
 		(uuid "ccbeb108-b840-4100-bfe4-f36eefa2b96b")
 	)
 	(bus_entry
-		(at 173.99 63.5)
+		(at 165.1 63.5)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -683,7 +960,7 @@
 		(uuid "d47553e6-e9cc-4011-ab9a-cba99ba73b3b")
 	)
 	(bus_entry
-		(at 173.99 83.82)
+		(at 165.1 83.82)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -721,7 +998,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 57.15) (xy 219.71 60.96)
+			(xy 203.2 57.15) (xy 203.2 60.96)
 		)
 		(stroke
 			(width 0)
@@ -741,7 +1018,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 57.15) (xy 219.71 57.15)
+			(xy 167.64 57.15) (xy 203.2 57.15)
 		)
 		(stroke
 			(width 0)
@@ -751,7 +1028,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 66.04) (xy 264.16 83.82)
+			(xy 247.65 66.04) (xy 247.65 83.82)
 		)
 		(stroke
 			(width 0)
@@ -761,7 +1038,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 81.28) (xy 261.62 81.28)
+			(xy 167.64 81.28) (xy 245.11 81.28)
 		)
 		(stroke
 			(width 0)
@@ -771,7 +1048,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 83.82) (xy 264.16 83.82)
+			(xy 167.64 83.82) (xy 247.65 83.82)
 		)
 		(stroke
 			(width 0)
@@ -781,7 +1058,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 63.5) (xy 266.7 86.36)
+			(xy 250.19 63.5) (xy 250.19 86.36)
 		)
 		(stroke
 			(width 0)
@@ -791,7 +1068,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 63.5) (xy 217.17 63.5)
+			(xy 204.47 63.5) (xy 200.66 63.5)
 		)
 		(stroke
 			(width 0)
@@ -801,7 +1078,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 68.58) (xy 220.98 68.58)
+			(xy 203.2 68.58) (xy 204.47 68.58)
 		)
 		(stroke
 			(width 0)
@@ -811,7 +1088,7 @@
 	)
 	(bus
 		(pts
-			(xy 181.61 48.26) (xy 181.61 90.17)
+			(xy 165.1 48.26) (xy 165.1 90.17)
 		)
 		(stroke
 			(width 0)
@@ -831,7 +1108,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 59.69) (xy 217.17 59.69)
+			(xy 167.64 59.69) (xy 200.66 59.69)
 		)
 		(stroke
 			(width 0)
@@ -861,7 +1138,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 63.5) (xy 266.7 63.5)
+			(xy 245.11 63.5) (xy 250.19 63.5)
 		)
 		(stroke
 			(width 0)
@@ -911,7 +1188,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 66.04) (xy 220.98 66.04)
+			(xy 167.64 66.04) (xy 204.47 66.04)
 		)
 		(stroke
 			(width 0)
@@ -931,7 +1208,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 60.96) (xy 219.71 60.96)
+			(xy 204.47 60.96) (xy 203.2 60.96)
 		)
 		(stroke
 			(width 0)
@@ -941,7 +1218,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 68.58) (xy 261.62 81.28)
+			(xy 245.11 68.58) (xy 245.11 81.28)
 		)
 		(stroke
 			(width 0)
@@ -979,19 +1256,9 @@
 		)
 		(uuid "af502423-a193-4ace-8af0-5006a4d33d47")
 	)
-	(bus
-		(pts
-			(xy 173.99 48.26) (xy 173.99 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b38fd793-2355-400a-93d0-d892db3fa4d1")
-	)
 	(wire
 		(pts
-			(xy 262.89 60.96) (xy 261.62 60.96)
+			(xy 245.11 54.61) (xy 245.11 60.96)
 		)
 		(stroke
 			(width 0)
@@ -1021,7 +1288,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 66.04) (xy 264.16 66.04)
+			(xy 245.11 66.04) (xy 247.65 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1031,7 +1298,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 63.5) (xy 217.17 59.69)
+			(xy 200.66 63.5) (xy 200.66 59.69)
 		)
 		(stroke
 			(width 0)
@@ -1051,7 +1318,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 86.36) (xy 266.7 86.36)
+			(xy 167.64 86.36) (xy 250.19 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1069,7 +1336,7 @@
 		)
 		(uuid "f10fd420-dd90-4422-811b-978d6930516e")
 	)
-	(label "STORAGE_RSPI_SCL"
+	(label "STORAGE_DSPI_SCL"
 		(at 44.45 86.36 0)
 		(effects
 			(font
@@ -1079,7 +1346,7 @@
 		)
 		(uuid "00f48618-5eb1-4182-8ecc-f310ff09f775")
 	)
-	(label "STORAGE_RSPI_CS"
+	(label "STORAGE_DSPI_CS"
 		(at 44.45 57.15 0)
 		(effects
 			(font
@@ -1090,7 +1357,7 @@
 		(uuid "0fc48c71-5a6f-441d-9e2a-a76a93903a13")
 	)
 	(label "STORAGE_QSPI_CS"
-		(at 185.42 57.15 0)
+		(at 168.91 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1100,7 +1367,7 @@
 		(uuid "3e5e2655-7b97-4349-89bd-789c27a3a0d1")
 	)
 	(label "STORAGE_QSPI_SIO3"
-		(at 185.42 86.36 0)
+		(at 168.91 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1109,7 +1376,7 @@
 		)
 		(uuid "441b5de0-e3b6-40e0-96d0-4d12957c1225")
 	)
-	(label "STORAGE_RSPI_SDO"
+	(label "STORAGE_DSPI_SDO"
 		(at 44.45 62.23 0)
 		(effects
 			(font
@@ -1120,7 +1387,7 @@
 		(uuid "7a34acc6-d1d5-4064-8a75-1ba5f48de35c")
 	)
 	(label "STORAGE_QSPI_SIO1"
-		(at 185.42 59.69 0)
+		(at 168.91 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1129,7 +1396,7 @@
 		)
 		(uuid "a6e7d66b-8b6d-4310-8760-e3234d3907b5")
 	)
-	(label "STORAGE_RSPI_SDI"
+	(label "STORAGE_DSPI_SDI"
 		(at 44.45 81.28 0)
 		(effects
 			(font
@@ -1140,7 +1407,7 @@
 		(uuid "aa491ddf-ff01-4e9c-9487-c6a646421925")
 	)
 	(label "STORAGE_QSPI_SIO0"
-		(at 185.42 81.28 0)
+		(at 168.91 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1150,7 +1417,7 @@
 		(uuid "c2bf17f5-2e59-438f-9919-aba4c3e55aa7")
 	)
 	(label "STORAGE_QSPI_SIO2"
-		(at 185.42 66.04 0)
+		(at 168.91 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1160,7 +1427,7 @@
 		(uuid "f05543b8-197a-45af-ae5c-6a05625f30eb")
 	)
 	(label "STORAGE_QSPI_SCL"
-		(at 185.42 83.82 0)
+		(at 168.91 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1169,7 +1436,7 @@
 		)
 		(uuid "f325a7fb-f8b1-47b9-8ffb-e5470c3c6908")
 	)
-	(global_label "STORAGE_SPI"
+	(global_label "DSTORAGE_SPI"
 		(shape input)
 		(at 40.64 48.26 0)
 		(fields_autoplaced yes)
@@ -1181,7 +1448,7 @@
 		)
 		(uuid "05580ff6-ca61-4225-893a-f5c5c221e642")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55.9623 48.26 0)
+			(at 57.2323 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1193,33 +1460,9 @@
 			)
 		)
 	)
-	(global_label "STORAGE_QUADSPI_BUS2"
+	(global_label "QSTORAGE_SPI"
 		(shape input)
-		(at 173.99 48.26 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "110dcb83-9ecd-4073-b603-23b64625bf6b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 147.661 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "STORAGE_QUADSPI_BUS1"
-		(shape input)
-		(at 181.61 48.26 0)
+		(at 165.1 48.26 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1229,7 +1472,7 @@
 		)
 		(uuid "16766d09-ebb2-4d52-87c6-2d13e14b0e5b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 207.939 48.26 0)
+			(at 181.7528 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1243,7 +1486,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 219.71 68.58 0)
+		(at 203.2 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1254,7 +1497,7 @@
 		(fields_autoplaced yes)
 		(uuid "01cdb5b5-5a9b-41d4-a60d-520a2e2fac02")
 		(property "Reference" "#PWR013"
-			(at 219.71 74.93 0)
+			(at 203.2 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1265,7 +1508,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 219.71 73.66 0)
+			(at 203.2 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1275,7 +1518,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 68.58 0)
+			(at 203.2 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1286,7 +1529,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 68.58 0)
+			(at 203.2 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1297,7 +1540,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.71 68.58 0)
+			(at 203.2 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1555,7 +1798,7 @@
 	)
 	(symbol
 		(lib_id "U_GD5F1GM7UEYIGR:GD5F1GM7UEYIGR")
-		(at 241.3 66.04 0)
+		(at 224.79 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1566,7 +1809,7 @@
 		(fields_autoplaced yes)
 		(uuid "3f2f1008-ce4a-4288-bf6c-8a7ab4c53a7a")
 		(property "Reference" "U6"
-			(at 241.3 53.34 0)
+			(at 224.79 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1576,7 +1819,7 @@
 			)
 		)
 		(property "Value" "GD5F1GM7UEYIGR"
-			(at 241.3 55.88 0)
+			(at 224.79 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1586,7 +1829,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:WSON-8_L8.0-W6.0-P1.27-BL-EP-2"
-			(at 241.3 81.28 0)
+			(at 224.79 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1597,7 +1840,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C19193269.pdf"
-			(at 241.3 83.82 0)
+			(at 224.79 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1608,7 +1851,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 241.3 66.04 0)
+			(at 224.79 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1619,7 +1862,7 @@
 			)
 		)
 		(property "Manufacturer" "GigaDevice(兆易创新)"
-			(at 241.3 86.36 0)
+			(at 224.79 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1630,7 +1873,7 @@
 			)
 		)
 		(property "MPN" "GD5F1GM7UEYIGR"
-			(at 241.3 88.9 0)
+			(at 224.79 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1641,7 +1884,7 @@
 			)
 		)
 		(property "LCSC Part" "C19193269"
-			(at 241.3 91.44 0)
+			(at 224.79 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1689,7 +1932,7 @@
 	)
 	(symbol
 		(lib_id "power:VIN")
-		(at 262.89 60.96 0)
+		(at 245.11 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1699,7 +1942,7 @@
 		(dnp no)
 		(uuid "84c7792c-1ca4-4b72-9aed-7d646ea473e8")
 		(property "Reference" "#PWR014"
-			(at 262.89 64.77 0)
+			(at 245.11 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1710,7 +1953,7 @@
 			)
 		)
 		(property "Value" "VCC_3V3"
-			(at 259.08 56.896 0)
+			(at 241.3 50.546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1721,7 +1964,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 262.89 60.96 0)
+			(at 245.11 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1732,7 +1975,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.89 60.96 0)
+			(at 245.11 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1743,7 +1986,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VIN\""
-			(at 262.89 60.96 0)
+			(at 245.11 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1838,6 +2081,88 @@
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/57a4e470-3dc4-4e26-beb8-4c6c4d3cb769"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "C_GRM155R61A106ME11D:GRM155R61A106ME11D")
+		(at 245.11 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "972ccc5d-4b80-4543-b5df-1076960e82c5")
+		(property "Reference" "C16"
+			(at 248.92 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 248.92 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "C_GRM155R61A106ME11D:C_GRM155R61A106ME11D"
+			(at 245.11 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM155R61A106ME11%23"
+			(at 245.11 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 245.11 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5f25a323-dd19-4d4a-b0e5-2f0b566996b9")
+		)
+		(pin "1"
+			(uuid "f5b66b5f-c020-4ad5-9614-8baa725ed94b")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/57a4e470-3dc4-4e26-beb8-4c6c4d3cb769"
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -1979,7 +2304,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 241.3 73.66 0)
+		(at 252.73 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1988,9 +2313,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d175d57a-9ce2-42ab-9c5b-470f85be1757")
-		(property "Reference" "#PWR015"
-			(at 241.3 80.01 0)
+		(uuid "bb804bed-dc29-4011-92aa-1a113a472b9c")
+		(property "Reference" "#PWR034"
+			(at 252.73 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2001,7 +2326,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 241.3 78.74 0)
+			(at 252.73 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2011,7 +2336,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 241.3 73.66 0)
+			(at 252.73 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2022,7 +2347,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 73.66 0)
+			(at 252.73 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2033,7 +2358,85 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 241.3 73.66 0)
+			(at 252.73 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fcb8f03e-b162-4b7b-ba48-a0a7ca1aaf89")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/57a4e470-3dc4-4e26-beb8-4c6c4d3cb769"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 224.79 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d175d57a-9ce2-42ab-9c5b-470f85be1757")
+		(property "Reference" "#PWR015"
+			(at 224.79 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 224.79 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 224.79 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
