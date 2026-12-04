@@ -52,5 +52,6 @@
 	(lib (name "U_TPS552892RYQR") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_TPS552892RYQR/footprints.pretty") (options "") (descr ""))
 	(lib (name "U_TPS61023DRLR") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_TPS61023DRLR/footprints.pretty") (options "") (descr ""))
 	(lib (name "testpoint") (type "KiCad") (uri "${KIPRJMOD}/libraries/testpoint/footprints.pretty") (options "") (descr ""))
+	(lib (name "U_SX2162") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_SX2162") (options "") (descr ""))
 	(lib (name "ul_ADXL375BCCZ-RL7") (type "KiCad") (uri "${KIPRJMOD}/libraries/ul_ADXL375BCCZ-RL7/footprints.pretty") (options "") (descr ""))
 )
