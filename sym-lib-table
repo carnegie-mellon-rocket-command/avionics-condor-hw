@@ -37,6 +37,7 @@
 	(lib (name "U_PKLCS1212E4001-R1") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_PKLCS1212E4001-R1/U_PKLCS1212E4001-R1.kicad_sym") (options "") (descr ""))
 	(lib (name "U_SN74LVC1G07DBVR") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_SN74LVC1G07DBVR/U_SN74LVC1G07DBVR.kicad_sym") (options "") (descr ""))
 	(lib (name "U_STM32F413RGT6") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_STM32F413RGT6/U_STM32F413RGT6.kicad_sym") (options "") (descr ""))
+	(lib (name "U_STM32L475VGT6") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_STM32L475VGT6/U_STM32L475VGT6.kicad_sym") (options "") (descr ""))
 	(lib (name "U_TPS2116DRLR") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_TPS2116DRLR/U_TPS2116DRLR.kicad_sym") (options "") (descr ""))
 	(lib (name "U_TPS61023DRLR") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_TPS61023DRLR/U_TPS61023DRLR.kicad_sym") (options "") (descr ""))
 	(lib (name "power") (type "KiCad") (uri "${KIPRJMOD}/libraries/power/power.kicad_sym") (options "") (descr ""))
