@@ -9,6 +9,7 @@
 		(date "2026-10-24")
 		(rev "0")
 		(company "Avionics @ Carnegie Mellon Rocket Command")
+		(comment 1 "Designed by Avionics @ CMRC")
 	)
 	(lib_symbols)
 	(rectangle
