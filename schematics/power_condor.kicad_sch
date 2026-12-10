@@ -6,6 +6,7 @@
 	(paper "A4")
 	(title_block
 		(date "2026-10-24")
+		(comment 1 "Designed by Avionics @ CMRC")
 	)
 	(lib_symbols)
 )

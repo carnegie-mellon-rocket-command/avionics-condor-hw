@@ -9,6 +9,7 @@
 		(date "2026-10-24")
 		(rev "0")
 		(company "Avionics @ Carnegie Mellon Rocket Command")
+		(comment 1 "Designed by Avionics @ CMRC")
 	)
 	(lib_symbols)
 	(rectangle
@@ -154,8 +155,54 @@
 		)
 	)
 	(sheet
-		(at 93.98 25.4)
-		(size 48.26 22.86)
+		(at 168.91 25.4)
+		(size 39.37 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 255 0.2509803922)
+		)
+		(uuid "2d2725ac-4475-4a11-8c41-701c9a2a521a")
+		(property "Sheetname" "BuckBoost"
+			(at 168.91 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/converter_condor.kicad_sch"
+			(at 168.91 48.8446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 87.63 25.4)
+		(size 39.37 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -170,7 +217,7 @@
 		)
 		(uuid "2d2df43c-d855-4dff-80de-ddb512f0975e")
 		(property "Sheetname" "Power"
-			(at 93.98 24.6884 0)
+			(at 87.63 24.6884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -181,7 +228,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/power_condor.kicad_sch"
-			(at 93.98 48.8446 0)
+			(at 87.63 48.8446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -200,8 +247,8 @@
 		)
 	)
 	(sheet
-		(at 154.94 25.4)
-		(size 48.26 22.86)
+		(at 129.54 25.4)
+		(size 36.83 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -216,7 +263,7 @@
 		)
 		(uuid "3293959d-cfda-426c-8afa-03c1c61701f1")
 		(property "Sheetname" "STM32 Power"
-			(at 154.94 24.6884 0)
+			(at 129.54 24.6884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -227,7 +274,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/stm_power.kicad_sch"
-			(at 154.94 48.8446 0)
+			(at 129.54 48.8446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
