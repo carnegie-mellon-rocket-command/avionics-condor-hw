@@ -6474,7 +6474,7 @@
 				)
 			)
 		)
-		(property "Footprint" "U_MS5611-01BA03:U_MS5611-01BA03"
+		(property "Footprint" "U_STM32F413RGT6:U_STM32F413RGT6"
 			(at 69.85 81.28 0)
 			(hide yes)
 			(show_name no)

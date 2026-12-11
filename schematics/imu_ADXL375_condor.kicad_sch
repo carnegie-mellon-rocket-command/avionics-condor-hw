@@ -2532,7 +2532,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 198.12 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2599,7 +2599,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM155R71C104KA88%23"
 			(at 220.98 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2969,7 +2969,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 99.06 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3047,7 +3047,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 220.98 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
