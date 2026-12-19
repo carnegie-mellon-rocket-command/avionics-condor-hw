@@ -2385,7 +2385,7 @@
 		)
 		(uuid "00e3c805-06c0-41c7-bfd7-2a9a72cc0f4f")
 	)
-	(label "CHUTE_1"
+	(label "CHUTE1"
 		(at 81.28 69.85 0)
 		(effects
 			(font
@@ -2405,7 +2405,7 @@
 		)
 		(uuid "081d2d14-7a4a-434d-8223-e6de4aceab85")
 	)
-	(label "CHUTE_4_CONT"
+	(label "CHUTE4_CONT"
 		(at 81.28 161.29 0)
 		(effects
 			(font
@@ -2415,7 +2415,7 @@
 		)
 		(uuid "114cbdac-c5ae-418d-aae6-5b566685b3e3")
 	)
-	(label "CHUTE_2_CONT"
+	(label "CHUTE2_CONT"
 		(at 81.28 92.71 0)
 		(effects
 			(font
@@ -2425,7 +2425,7 @@
 		)
 		(uuid "1854543c-9a1d-4c18-af45-6c47e62ae76e")
 	)
-	(label "CHUTE_3"
+	(label "CHUTE3"
 		(at 81.28 138.43 0)
 		(effects
 			(font
@@ -2445,7 +2445,7 @@
 		)
 		(uuid "3d4ea2e9-ae23-44d9-9aeb-1d513e1b3dc0")
 	)
-	(label "CHUTE_1_CONT"
+	(label "CHUTE1_CONT"
 		(at 81.28 58.42 0)
 		(effects
 			(font
@@ -2475,7 +2475,7 @@
 		)
 		(uuid "52a03dcc-a773-4191-bc57-04db874eb3e5")
 	)
-	(label "CHUTE_3_CONT"
+	(label "CHUTE3_CONT"
 		(at 81.28 127 0)
 		(effects
 			(font
@@ -2495,7 +2495,7 @@
 		)
 		(uuid "d367c7cd-1ded-42d1-9fdb-cf25e3dd539b")
 	)
-	(label "CHUTE_2"
+	(label "CHUTE2"
 		(at 81.28 104.14 0)
 		(effects
 			(font
@@ -2505,7 +2505,7 @@
 		)
 		(uuid "d3eb5e21-5445-40cf-be2f-541ec81bf390")
 	)
-	(label "CHUTE_4"
+	(label "CHUTE4"
 		(at 81.28 172.72 0)
 		(effects
 			(font

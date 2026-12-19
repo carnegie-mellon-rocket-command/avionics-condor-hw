@@ -1443,9 +1443,42 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction
+		(at 182.88 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "01ac4b8d-57e2-4b0e-9a1f-892af9eb9ea5")
+	)
+	(junction
+		(at 199.39 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30d9e104-aad1-4625-9cfe-445806fdd1c2")
+	)
+	(junction
+		(at 91.44 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df781c34-3a1a-4989-bf2e-dfb4110b2985")
+	)
+	(junction
+		(at 91.44 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9c1902f-dc57-4661-b960-968257cad757")
+	)
 	(no_connect
 		(at 154.94 119.38)
 		(uuid "d0c601aa-7e79-48cf-80a9-2f36e29a53b8")
+	)
+	(bus_entry
+		(at 105.41 92.71)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "323eab6d-7a12-4c42-9e32-33a80b564232")
 	)
 	(bus_entry
 		(at 105.41 87.63)
@@ -1511,6 +1544,16 @@
 		)
 		(uuid "0a615fd8-4e08-48b4-a91c-b7178996bd54")
 	)
+	(wire
+		(pts
+			(xy 83.82 101.6) (xy 83.82 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b0df086-5ffb-407b-a482-5a0d11195a43")
+	)
 	(bus
 		(pts
 			(xy 105.41 81.28) (xy 105.41 85.09)
@@ -1520,6 +1563,16 @@
 			(type default)
 		)
 		(uuid "14bddb2b-4110-4d40-87f6-8be725f31d3d")
+	)
+	(wire
+		(pts
+			(xy 154.94 114.3) (xy 177.8 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15e6c52c-2529-4d28-aec5-416e01afee7c")
 	)
 	(bus
 		(pts
@@ -1563,6 +1616,56 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 114.3) (xy 91.44 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bc38eda-074f-4371-911f-c5e5c7d69fc0")
+	)
+	(wire
+		(pts
+			(xy 119.38 109.22) (xy 132.08 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d4a45c8-4b8c-4169-b0c4-42cfbe0156fd")
+	)
+	(wire
+		(pts
+			(xy 91.44 114.3) (xy 91.44 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52d77ef3-d7be-4733-9e11-0e47aa407bb8")
+	)
+	(wire
+		(pts
+			(xy 99.06 101.6) (xy 99.06 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57e9707b-d370-4e14-b5a5-5bd127999e5e")
+	)
+	(wire
+		(pts
+			(xy 91.44 97.79) (xy 91.44 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57fe010e-e9a3-48e0-b121-93a859f158ae")
+	)
+	(wire
+		(pts
 			(xy 153.67 85.09) (xy 179.07 85.09)
 		)
 		(stroke
@@ -1583,6 +1686,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 111.76) (xy 99.06 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "647e4383-07cc-4632-9fd9-2b976f374c76")
+	)
+	(wire
+		(pts
 			(xy 107.95 87.63) (xy 133.35 87.63)
 		)
 		(stroke
@@ -1600,6 +1713,26 @@
 			(type default)
 		)
 		(uuid "6a5016d1-fefb-47f5-a342-8858c33949b8")
+	)
+	(wire
+		(pts
+			(xy 199.39 104.14) (xy 205.74 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77569b70-bf70-4330-a24e-5b1d7d2c436a")
+	)
+	(wire
+		(pts
+			(xy 182.88 104.14) (xy 185.42 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7929f042-8a7e-4ad3-863f-057257cd6017")
 	)
 	(wire
 		(pts
@@ -1653,13 +1786,13 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 109.22) (xy 132.08 109.22)
+			(xy 107.95 90.17) (xy 133.35 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c532a8e4-d66a-45ce-a3ca-33d316b32983")
+		(uuid "d806bc95-91f5-435c-9922-fa265125f1dc")
 	)
 	(wire
 		(pts
@@ -1673,13 +1806,43 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 104.14) (xy 189.23 104.14)
+			(xy 91.44 114.3) (xy 99.06 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de76ae56-fa2b-4647-8129-cf6246273f06")
+	)
+	(wire
+		(pts
+			(xy 198.12 104.14) (xy 199.39 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e085c2ed-95cc-4746-b803-361e301ee7e9")
+	)
+	(wire
+		(pts
+			(xy 119.38 116.84) (xy 132.08 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e27cb13d-7236-4607-82a4-1a5c8629662e")
+	)
+	(wire
+		(pts
+			(xy 83.82 111.76) (xy 83.82 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e624305b-5f5d-4359-bf4c-3d01038935c1")
 	)
 	(wire
 		(pts
@@ -1693,7 +1856,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 104.14) (xy 168.91 104.14)
+			(xy 154.94 104.14) (xy 182.88 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1721,8 +1884,28 @@
 		)
 		(uuid "fb5f4adc-58b5-4a95-8fab-87948ee703ea")
 	)
-	(label "LoRa SS"
-		(at 121.92 114.3 0)
+	(wire
+		(pts
+			(xy 83.82 101.6) (xy 99.06 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd7f3d1d-8813-462e-b702-96315188ce1c")
+	)
+	(label "VCC"
+		(at 119.38 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1492747d-84d0-46c4-9b8d-c397bc749d55")
+	)
+	(label "LoRa_SS"
+		(at 119.38 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1731,8 +1914,8 @@
 		)
 		(uuid "1a32bdba-7913-47de-b18a-ae10b90d6db6")
 	)
-	(label "LoRa RST"
-		(at 121.92 104.14 0)
+	(label "LoRa_RST"
+		(at 119.38 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1741,107 +1924,137 @@
 		)
 		(uuid "1febe64a-4e4c-4a0b-9ed6-77470718c79c")
 	)
-	(label "SDI"
-		(at 173.99 85.09 0)
+	(label "RF_MOSI"
+		(at 179.07 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "2b2d0d91-c502-4f3f-805b-421de22ab4bd")
 	)
-	(label "SCK"
-		(at 173.99 87.63 0)
+	(label "RF_SCK"
+		(at 179.07 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "362454ba-93a2-41bf-8064-86b7aa164220")
 	)
-	(label "SDI"
-		(at 121.92 109.22 0)
+	(label "LoRa_RST"
+		(at 133.35 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
-		)
-		(uuid "39c386be-39f5-41c9-a7a5-3ef9ca9d805b")
-	)
-	(label "LoRa RST"
-		(at 121.92 85.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "42397895-1e29-4742-baae-cd7e6350d0a2")
 	)
-	(label "LoRa BUSY"
-		(at 166.37 111.76 0)
+	(label "RF_MOSI"
+		(at 119.38 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "4390bafd-8401-4614-b5c6-9121234fbd4e")
+		(uuid "44597fb8-3526-4991-9838-7b2ad78c5035")
 	)
-	(label "SDO"
-		(at 121.92 106.68 0)
+	(label "VCC"
+		(at 91.44 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "4f16def8-ee68-49b6-b608-bcfc25b63238")
+		(uuid "5139b0a4-83a8-427c-8bb4-6eca846ec755")
 	)
-	(label "LoRa SS"
-		(at 121.92 87.63 0)
+	(label "RF_DIO1"
+		(at 133.35 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
+		)
+		(uuid "686cb416-7c0d-4603-aa53-90bdc26b7997")
+	)
+	(label "LoRa_BUSY"
+		(at 177.8 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6ab5a996-269d-433b-999d-28eb6a6e3982")
+	)
+	(label "LoRa_SS"
+		(at 133.35 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
 		)
 		(uuid "a432a2c2-48ff-417a-ab36-05f3ac870ad1")
 	)
-	(label "SDO"
-		(at 173.99 82.55 0)
+	(label "RF_SCK"
+		(at 119.38 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "b10cdf26-3fc6-4cc4-bc76-dd16b8bef9b3")
+		(uuid "d0187e02-b4ac-405f-b44f-428bf1c963b9")
 	)
-	(label "SCK"
-		(at 121.92 111.76 0)
+	(label "RF_MISO"
+		(at 119.38 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "b930853f-8e84-43d9-95d5-df0fc899db1d")
+		(uuid "dfef8769-912f-462d-b6d1-0903eabed930")
 	)
-	(label "LoRa BUSY"
-		(at 121.92 82.55 0)
+	(label "RF_DIO1"
+		(at 177.8 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
+		)
+		(uuid "e6fb61d2-f4b7-415e-97fe-b0823e3338c2")
+	)
+	(label "RF_MISO"
+		(at 179.07 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e9151ece-e01a-4260-95f1-b6efce152806")
+	)
+	(label "LoRa_BUSY"
+		(at 133.35 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
 		)
 		(uuid "f6d57e3d-c473-4f7a-b104-6ecef558b12e")
 	)
-	(global_label "LoRa"
+	(global_label "{LoRa}"
 		(shape input)
 		(at 105.41 81.28 180)
 		(fields_autoplaced yes)
@@ -1853,7 +2066,7 @@
 		)
 		(uuid "8da8bc6b-dada-4ca1-a504-1b184b588291")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 97.8287 81.28 0)
+			(at 96.7895 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1865,31 +2078,7 @@
 			)
 		)
 	)
-	(global_label "DIO1"
-		(shape input)
-		(at 154.94 114.3 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c9c8622f-14ab-4de8-949e-fb8280f7d529")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.34 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "RF_SPI"
+	(global_label "{RF_SPI}"
 		(shape input)
 		(at 151.13 81.28 180)
 		(fields_autoplaced yes)
@@ -1901,7 +2090,7 @@
 		)
 		(uuid "e517ba08-2dc9-4e7d-ae03-854ecead8acf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 141.7343 81.28 0)
+			(at 140.6951 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1925,7 +2114,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09e1bb5e-f1c5-425f-ab6d-759a843c1831")
-		(property "Reference" "C1"
+		(property "Reference" "C1301"
 			(at 87.63 106.6799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2024,7 +2213,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "C1")
+					(reference "C1301")
 					(unit 1)
 				)
 			)
@@ -2032,7 +2221,7 @@
 	)
 	(symbol
 		(lib_id "R_RC0402FR:RC0402FR-071K00L")
-		(at 181.61 104.14 180)
+		(at 198.12 104.14 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2042,8 +2231,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e1572a2-051c-46f4-b2c5-57f6991e65fc")
-		(property "Reference" "R1"
-			(at 175.26 97.79 0)
+		(property "Reference" "R1301"
+			(at 191.77 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2053,7 +2242,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 175.26 100.33 0)
+			(at 191.77 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2063,7 +2252,7 @@
 			)
 		)
 		(property "Footprint" "R_RC0402FR:R_RC0402FR"
-			(at 181.61 104.14 0)
+			(at 198.12 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2075,7 +2264,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com/en/ProductSearch/PartNumberSearch?part_number=RC0402FR-071K00L"
-			(at 181.61 104.14 0)
+			(at 198.12 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2087,7 +2276,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 181.61 104.14 0)
+			(at 198.12 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2106,7 +2295,169 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "R1")
+					(reference "R1301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 91.44 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "302dd7fe-3c73-4959-b712-412ffa42a20b")
+		(property "Reference" "#PWR01302"
+			(at 91.44 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 91.44 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 91.44 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d04ab1ba-051e-4b39-9a12-5dcbd423b2ce")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
+					(reference "#PWR01302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R_RC0402FR:RC0402FR-071K00L")
+		(at 182.88 104.14 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "303c3981-e684-4da5-ad62-ffb29b77711b")
+		(property "Reference" "R1302"
+			(at 185.42 109.2199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DNP"
+			(at 185.42 111.7599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "R_RC0402FR:R_RC0402FR"
+			(at 182.88 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com/en/ProductSearch/PartNumberSearch?part_number=RC0402FR-071K00L"
+			(at 182.88 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 182.88 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "96ba7b24-f57e-452c-bc63-ffb9eda199ec")
+		)
+		(pin "1"
+			(uuid "71ef47b5-349e-4980-a0ca-41ff199b20ab")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
+					(reference "R1302")
 					(unit 1)
 				)
 			)
@@ -2124,7 +2475,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3175ba5d-a416-41f8-b1c0-125af5a0c4c2")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR01306"
 			(at 125.73 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -2185,7 +2536,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "#PWR09")
+					(reference "#PWR01306")
 					(unit 1)
 				)
 			)
@@ -2203,7 +2554,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "36436352-c241-4853-8ebb-8e6d4a226525")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR01308"
 			(at 161.29 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2264,7 +2615,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "#PWR011")
+					(reference "#PWR01308")
 					(unit 1)
 				)
 			)
@@ -2272,7 +2623,7 @@
 	)
 	(symbol
 		(lib_id "U_U.FL-R-SMT-1(10):U.FL-R-SMT-1")
-		(at 194.31 104.14 270)
+		(at 210.82 104.14 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2282,8 +2633,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45591e79-83d4-4bee-a6fa-5f1b526a604a")
-		(property "Reference" "J1"
-			(at 200.66 102.8699 90)
+		(property "Reference" "J1301"
+			(at 217.17 102.8699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2294,7 +2645,7 @@
 			)
 		)
 		(property "Value" "U.FL-R-SMT-1"
-			(at 200.66 105.4099 90)
+			(at 217.17 105.4099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2305,7 +2656,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:ANT-SMD_UFL-R-SMT-1-10"
-			(at 181.61 104.14 0)
+			(at 198.12 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2316,7 +2667,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Connectors_HRS_U-FL-R-SMT-1-10_3310472210-IPE-XBoard-end-IPXConnector-SMD_C88373.html"
-			(at 179.07 104.14 0)
+			(at 195.58 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2327,7 +2678,7 @@
 			)
 		)
 		(property "Description" "3310472210，IPE-X IPX，"
-			(at 194.31 104.14 0)
+			(at 210.82 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2338,7 +2689,7 @@
 			)
 		)
 		(property "Manufacturer" "HRS(广濑)"
-			(at 176.53 104.14 0)
+			(at 193.04 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2349,7 +2700,7 @@
 			)
 		)
 		(property "MPN" "U.FL-R-SMT-1(10)"
-			(at 173.99 104.14 0)
+			(at 190.5 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2360,7 +2711,7 @@
 			)
 		)
 		(property "LCSC Part" "C88373"
-			(at 171.45 104.14 0)
+			(at 187.96 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2382,93 +2733,15 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "J1")
+					(reference "J1301")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:VOUT")
-		(at 99.06 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "74e99011-6d6e-44d7-9824-affa6d749094")
-		(property "Reference" "#PWR07"
-			(at 99.06 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3V3"
-			(at 99.06 99.568 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VOUT\""
-			(at 99.06 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8bc556d9-d62a-4256-b9c0-d3681937945e")
-		)
-		(instances
-			(project "Condor"
-				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 83.82 111.76 0)
+		(lib_id "R_RC0402FR:RC0402FR-071K00L")
+		(at 199.39 104.14 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2477,9 +2750,93 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "81f69c64-2f05-48f7-9825-31fc81537537")
-		(property "Reference" "#PWR04"
-			(at 83.82 118.11 0)
+		(uuid "517d82d2-e414-4297-b362-21d04e8b8d87")
+		(property "Reference" "R1303"
+			(at 201.93 109.2199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DNP"
+			(at 201.93 111.7599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "R_RC0402FR:R_RC0402FR"
+			(at 199.39 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com/en/ProductSearch/PartNumberSearch?part_number=RC0402FR-071K00L"
+			(at 199.39 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 199.39 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f94bedcb-4231-439c-8c0d-1b3a86353b36")
+		)
+		(pin "1"
+			(uuid "59ab2dcc-3639-412b-a187-6f2e92a0257c")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
+					(reference "R1303")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 199.39 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "80c22093-f9d7-4112-a1bb-de4164992045")
+		(property "Reference" "#PWR01304"
+			(at 199.39 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2490,7 +2847,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 83.82 116.84 0)
+			(at 199.39 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2500,7 +2857,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 111.76 0)
+			(at 199.39 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2511,7 +2868,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 111.76 0)
+			(at 199.39 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2522,7 +2879,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 83.82 111.76 0)
+			(at 199.39 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2533,12 +2890,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e2dac4fa-6131-45e3-aa59-71b762891f96")
+			(uuid "04a43b5e-8836-4233-9d48-71f8dd2028e8")
 		)
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "#PWR04")
+					(reference "#PWR01304")
 					(unit 1)
 				)
 			)
@@ -2556,7 +2913,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d326a31-b8fa-40d0-894c-1a43a920068c")
-		(property "Reference" "C2"
+		(property "Reference" "C1302"
 			(at 102.87 106.6799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2655,7 +3012,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "C2")
+					(reference "C1302")
 					(unit 1)
 				)
 			)
@@ -2663,85 +3020,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 99.06 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "acb28256-fd0c-402b-93d8-a9f44bff0661")
-		(property "Reference" "#PWR05"
-			(at 99.06 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 99.06 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 99.06 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a7f1c64d-fbe2-4e30-9947-c12f4b36bdb4")
-		)
-		(instances
-			(project "Condor"
-				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 196.85 116.84 0)
+		(at 213.36 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2751,8 +3030,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aedfb820-6a2b-415e-ac05-65ac4bf4b878")
-		(property "Reference" "#PWR014"
-			(at 196.85 123.19 0)
+		(property "Reference" "#PWR01311"
+			(at 213.36 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2763,7 +3042,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 196.85 121.92 0)
+			(at 213.36 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2773,7 +3052,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.85 116.84 0)
+			(at 213.36 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2784,7 +3063,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 116.84 0)
+			(at 213.36 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2795,7 +3074,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 196.85 116.84 0)
+			(at 213.36 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2811,7 +3090,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "#PWR014")
+					(reference "#PWR01311")
 					(unit 1)
 				)
 			)
@@ -2819,7 +3098,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 196.85 91.44 180)
+		(at 213.36 91.44 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2829,8 +3108,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c3c25972-e02c-40ce-9c1d-b75cfd92afac")
-		(property "Reference" "#PWR013"
-			(at 196.85 85.09 0)
+		(property "Reference" "#PWR01310"
+			(at 213.36 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2841,7 +3120,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 196.85 86.36 0)
+			(at 213.36 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2851,7 +3130,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.85 91.44 0)
+			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2862,7 +3141,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 91.44 0)
+			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2873,7 +3152,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 196.85 91.44 0)
+			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2889,7 +3168,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "#PWR013")
+					(reference "#PWR01310")
 					(unit 1)
 				)
 			)
@@ -2907,7 +3186,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea1c01cb-d9e3-47f6-a8b1-9a436750c325")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR01307"
 			(at 161.29 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2968,7 +3247,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "#PWR010")
+					(reference "#PWR01307")
 					(unit 1)
 				)
 			)
@@ -2976,7 +3255,7 @@
 	)
 	(symbol
 		(lib_id "power:VOUT")
-		(at 83.82 104.14 0)
+		(at 91.44 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2985,8 +3264,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ecde582d-bcda-4c06-9870-e3b7e5a34502")
-		(property "Reference" "#PWR06"
-			(at 83.82 107.95 0)
+		(property "Reference" "#PWR01301"
+			(at 91.44 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2997,7 +3276,7 @@
 			)
 		)
 		(property "Value" "3V3"
-			(at 83.82 99.568 0)
+			(at 91.44 93.218 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3008,7 +3287,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 104.14 0)
+			(at 91.44 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3019,7 +3298,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 104.14 0)
+			(at 91.44 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3030,7 +3309,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VOUT\""
-			(at 83.82 104.14 0)
+			(at 91.44 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3046,7 +3325,85 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "#PWR06")
+					(reference "#PWR01301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 182.88 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ee04eca3-c0dd-424c-bddb-a8126849256d")
+		(property "Reference" "#PWR01303"
+			(at 182.88 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 182.88 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 182.88 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c5e41bc-2422-4745-9a4f-86550b87715b")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
+					(reference "#PWR01303")
 					(unit 1)
 				)
 			)
@@ -3064,7 +3421,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f57c043f-c1fe-4c15-a5e6-47fd4bf8ce9b")
-		(property "Reference" "U4"
+		(property "Reference" "U1301"
 			(at 143.51 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3195,7 +3552,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "U4")
+					(reference "U1301")
 					(unit 1)
 				)
 			)
@@ -3213,7 +3570,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa9e9d4a-d714-4674-adc2-8538ea7a6b63")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR01309"
 			(at 161.29 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -3274,85 +3631,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VOUT")
-		(at 132.08 116.84 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fbb65b9d-44d2-4839-9ef4-073a1d0c3e86")
-		(property "Reference" "#PWR08"
-			(at 135.89 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3V3"
-			(at 124.206 116.84 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 132.08 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VOUT\""
-			(at 132.08 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c1a1c531-df15-4ff9-a4e8-33ae874943ea")
-		)
-		(instances
-			(project "Condor"
-				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "#PWR08")
+					(reference "#PWR01309")
 					(unit 1)
 				)
 			)

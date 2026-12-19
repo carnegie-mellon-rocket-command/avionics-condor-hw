@@ -4345,6 +4345,15 @@
 		)
 		(uuid "9def5491-6d40-4a27-aa4c-92865adeadf4")
 	)
+	(bus_entry
+		(at 33.02 130.81)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d902114c-150b-454f-a7a5-435409cf7667")
+	)
 	(wire
 		(pts
 			(xy 199.39 35.56) (xy 213.36 35.56)
@@ -4484,6 +4493,26 @@
 			(type default)
 		)
 		(uuid "3e308b07-f682-4af8-bf08-79cba0e752a9")
+	)
+	(wire
+		(pts
+			(xy 45.72 114.3) (xy 67.31 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40968721-b432-406b-844b-5e1bc3a17088")
+	)
+	(wire
+		(pts
+			(xy 45.72 109.22) (xy 67.31 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "488ef5d0-1255-4b8a-b712-d66b9bbf197e")
 	)
 	(wire
 		(pts
@@ -4645,6 +4674,16 @@
 		)
 		(uuid "b1ff2db3-fe8c-44c5-af9c-9bfd8937f91b")
 	)
+	(bus
+		(pts
+			(xy 33.02 127) (xy 33.02 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba8c2cbc-aaf1-40fd-8caa-f490724df2e6")
+	)
 	(wire
 		(pts
 			(xy 133.35 113.03) (xy 167.64 113.03)
@@ -4654,16 +4693,6 @@
 			(type default)
 		)
 		(uuid "c0c61c5e-9548-4526-ad0d-f64aae485b2a")
-	)
-	(wire
-		(pts
-			(xy 45.72 109.22) (xy 67.31 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c43b5e8e-a1e6-4d58-b690-bc470b567a3b")
 	)
 	(wire
 		(pts
@@ -4694,6 +4723,16 @@
 			(type default)
 		)
 		(uuid "d2c05712-8af9-45b3-9451-727ccaa65814")
+	)
+	(wire
+		(pts
+			(xy 35.56 133.35) (xy 50.8 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9d4c300-f46b-4153-94e7-8b2a9f1f1506")
 	)
 	(wire
 		(pts
@@ -4795,7 +4834,7 @@
 		)
 		(uuid "5899d1cc-36a7-4912-89f9-af1b72ecf6b0")
 	)
-	(label "GPS_UART_RX"
+	(label "GPS_RX"
 		(at 35.56 104.14 0)
 		(effects
 			(font
@@ -4816,12 +4855,12 @@
 		(uuid "9a2f8e0c-25d7-4df2-9ace-d1763d8d62c3")
 	)
 	(label "GNSS_ANT_SHORT_N"
-		(at 64.77 109.22 180)
+		(at 45.72 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "b897941b-dfcf-4d9c-a801-f04b44862697")
 	)
@@ -4845,7 +4884,17 @@
 		)
 		(uuid "c6011273-58fd-4c74-8d1d-52fec99b8455")
 	)
-	(label "GPS_UART_TX"
+	(label "GPS_RESET"
+		(at 50.8 133.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cbb1a726-8454-4e0d-8d7e-636cd57aadb3")
+	)
+	(label "GPS_TX"
 		(at 35.56 106.68 0)
 		(effects
 			(font
@@ -4875,6 +4924,16 @@
 		)
 		(uuid "f868743f-1785-4960-aadd-61e8c8af72d4")
 	)
+	(label "GPS_RESET"
+		(at 45.72 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9945231-1a2b-4447-94bd-39bb847e40b7")
+	)
 	(global_label "{GPS_UART}"
 		(shape input)
 		(at 33.02 99.06 180)
@@ -4901,7 +4960,7 @@
 	)
 	(global_label "{GPS_RESET}"
 		(shape input)
-		(at 67.31 114.3 180)
+		(at 33.02 127 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4911,7 +4970,7 @@
 		)
 		(uuid "83f1cc3d-6d1b-4a43-a36b-65712d67f81f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 52.1692 114.3 0)
+			(at 17.8792 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4934,7 +4993,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c40992a-e181-471e-aa64-b5568fc51f6b")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR01004"
 			(at 157.48 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4994,7 +5053,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "#PWR02")
+					(reference "#PWR01004")
 					(unit 1)
 				)
 			)
@@ -5011,7 +5070,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d32dcf6-f76c-4abb-9fe4-9d449ab69a41")
-		(property "Reference" "L1"
+		(property "Reference" "L1001"
 			(at 170.18 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5108,7 +5167,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "L1")
+					(reference "L1001")
 					(unit 1)
 				)
 			)
@@ -5125,7 +5184,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2551bb1e-5911-44a9-ac48-895900d118f4")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR01005"
 			(at 187.96 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5185,7 +5244,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "#PWR03")
+					(reference "#PWR01005")
 					(unit 1)
 				)
 			)
@@ -5203,7 +5262,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "265b7a8f-74db-4f95-8d64-417e7108dd0d")
-		(property "Reference" "U3"
+		(property "Reference" "U1001"
 			(at 100.33 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5315,7 +5374,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "U3")
+					(reference "U1001")
 					(unit 1)
 				)
 			)
@@ -5332,7 +5391,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34c65a54-fb55-4a60-8def-57c592965138")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR01007"
 			(at 204.47 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5392,7 +5451,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "#PWR07")
+					(reference "#PWR01007")
 					(unit 1)
 				)
 			)
@@ -5409,7 +5468,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "546d40f5-5f95-41fb-9111-eb652157d509")
-		(property "Reference" "U4"
+		(property "Reference" "U1002"
 			(at 245.11 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5513,7 +5572,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "U4")
+					(reference "U1002")
 					(unit 1)
 				)
 			)
@@ -5530,7 +5589,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "551284be-4a51-4060-8924-fb69ab5c0748")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR01008"
 			(at 240.03 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5590,7 +5649,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "#PWR08")
+					(reference "#PWR01008")
 					(unit 1)
 				)
 			)
@@ -5608,7 +5667,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59b49efb-40be-42b2-8684-d709259c4a80")
-		(property "Reference" "C5"
+		(property "Reference" "C1002"
 			(at 231.14 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5674,7 +5733,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "C5")
+					(reference "C1002")
 					(unit 1)
 				)
 			)
@@ -5691,7 +5750,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ee26f6d-a5ee-4a4d-8c7a-e170c033f0f3")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR01001"
 			(at 59.69 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -5752,7 +5811,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "#PWR06")
+					(reference "#PWR01001")
 					(unit 1)
 				)
 			)
@@ -5769,7 +5828,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6029c1ee-cb73-4e87-b548-b0f763597220")
-		(property "Reference" "D1"
+		(property "Reference" "D1001"
 			(at 186.055 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5866,7 +5925,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "D1")
+					(reference "D1001")
 					(unit 1)
 				)
 			)
@@ -5884,7 +5943,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b743732-a0cd-4e68-a71a-73c497170785")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR01009"
 			(at 242.57 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -5945,7 +6004,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "#PWR05")
+					(reference "#PWR01009")
 					(unit 1)
 				)
 			)
@@ -5962,7 +6021,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6cf61de5-0ced-4278-829b-a5f710a09094")
-		(property "Reference" "C2"
+		(property "Reference" "C1005"
 			(at 265.43 38.735 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6028,7 +6087,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "C2")
+					(reference "C1005")
 					(unit 1)
 				)
 			)
@@ -6045,7 +6104,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b8bc622-a93c-448e-aa62-84ba46afc9eb")
-		(property "Reference" "J1"
+		(property "Reference" "J1001"
 			(at 203.2 107.315 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6141,7 +6200,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "J1")
+					(reference "J1001")
 					(unit 1)
 				)
 			)
@@ -6158,7 +6217,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7dfd31b8-99aa-4ab0-8afd-43ffdaf27df4")
-		(property "Reference" "C1"
+		(property "Reference" "C1001"
 			(at 160.655 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6257,7 +6316,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "C1")
+					(reference "C1001")
 					(unit 1)
 				)
 			)
@@ -6275,7 +6334,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7ed08036-6296-4c9f-82c0-6ffa1964b98f")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR01002"
 			(at 67.31 127 0)
 			(hide yes)
 			(show_name no)
@@ -6336,7 +6395,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "#PWR010")
+					(reference "#PWR01002")
 					(unit 1)
 				)
 			)
@@ -6354,7 +6413,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a19f816-eb02-4002-9be7-a9606e4b5a20")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR01010"
 			(at 242.57 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -6415,7 +6474,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "#PWR01")
+					(reference "#PWR01010")
 					(unit 1)
 				)
 			)
@@ -6433,7 +6492,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ddb9152-c0a3-4f3e-81b1-c3769238bba1")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR01003"
 			(at 133.35 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6494,7 +6553,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "#PWR011")
+					(reference "#PWR01003")
 					(unit 1)
 				)
 			)
@@ -6511,7 +6570,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ade7d25d-a33e-4732-9ce4-9d922695e223")
-		(property "Reference" "Q2"
+		(property "Reference" "Q1001"
 			(at 196.85 65.405 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6646,7 +6705,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "Q2")
+					(reference "Q1001")
 					(unit 1)
 				)
 			)
@@ -6664,7 +6723,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7546646-758f-45f3-bd8b-9c5edf5a1659")
-		(property "Reference" "Q1"
+		(property "Reference" "Q1002"
 			(at 217.17 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6902,7 +6961,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "Q1")
+					(reference "Q1002")
 					(unit 1)
 				)
 			)
@@ -6919,7 +6978,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b834ebc6-22a0-46e5-be50-120072266379")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR01006"
 			(at 203.2 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -6979,7 +7038,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "#PWR04")
+					(reference "#PWR01006")
 					(unit 1)
 				)
 			)
@@ -6997,7 +7056,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bcad8824-8126-4751-8ac5-e5a4e72e3097")
-		(property "Reference" "C3"
+		(property "Reference" "C1004"
 			(at 259.08 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7063,7 +7122,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "C3")
+					(reference "C1004")
 					(unit 1)
 				)
 			)
@@ -7080,7 +7139,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce39474c-5e56-485e-87e2-1f43fa393cd4")
-		(property "Reference" "R2"
+		(property "Reference" "R1002"
 			(at 196.85 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7144,7 +7203,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "R2")
+					(reference "R1002")
 					(unit 1)
 				)
 			)
@@ -7162,7 +7221,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e814042a-f680-455e-aebc-63c9480561f9")
-		(property "Reference" "C4"
+		(property "Reference" "C1003"
 			(at 246.38 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7228,7 +7287,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "C4")
+					(reference "C1003")
 					(unit 1)
 				)
 			)
@@ -7245,7 +7304,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1dc88f3-70d1-483f-a2b9-7adff487cb55")
-		(property "Reference" "R1"
+		(property "Reference" "R1001"
 			(at 148.59 93.345 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7340,7 +7399,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "R1")
+					(reference "R1001")
 					(unit 1)
 				)
 			)
@@ -7357,7 +7416,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa05ba87-76b5-4eb8-8d85-90fbeee48c28")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR01011"
 			(at 262.89 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7417,7 +7476,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/4c665f37-224e-4c8e-ad56-2645428a4b9e"
-					(reference "#PWR09")
+					(reference "#PWR01011")
 					(unit 1)
 				)
 			)

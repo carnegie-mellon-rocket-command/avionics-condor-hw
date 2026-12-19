@@ -936,22 +936,10 @@
 		)
 	)
 	(junction
-		(at 91.44 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4f044933-f544-4300-9f04-17e54f136fbe")
-	)
-	(junction
 		(at 91.44 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "635b9b05-2f0e-4e76-88c3-c631579e8714")
-	)
-	(junction
-		(at 91.44 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a7432d01-882d-46a1-8a46-59f8b99744d7")
 	)
 	(junction
 		(at 100.33 109.22)
@@ -1069,16 +1057,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 114.3) (xy 91.44 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "408f2273-d14b-4984-9fc7-8c30313f4aa6")
-	)
-	(wire
-		(pts
 			(xy 91.44 109.22) (xy 91.44 114.3)
 		)
 		(stroke
@@ -1179,7 +1157,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 82.55) (xy 96.52 82.55)
+			(xy 81.28 82.55) (xy 93.98 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1187,8 +1165,8 @@
 		)
 		(uuid "ff57a73b-fa54-474a-a00d-73b21408219e")
 	)
-	(label "IMU_SPI1_MISO"
-		(at 96.52 82.55 180)
+	(label "IMU1-1_MISO"
+		(at 93.98 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1197,7 +1175,7 @@
 		)
 		(uuid "1b61a0cd-0acf-43b1-b384-0eef4ee500d8")
 	)
-	(label "IMU_SPI1_CS"
+	(label "IMU1-1_NCS"
 		(at 81.28 86.36 0)
 		(effects
 			(font
@@ -1207,17 +1185,7 @@
 		)
 		(uuid "3599b2a1-8ff4-4e38-9c7f-5a6fdf399024")
 	)
-	(label "IMU_SPI1_SD0"
-		(at 170.18 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7966cc0a-cb86-43a0-bda1-e911536e5a3d")
-	)
-	(label "IMU_SPI1_SCL"
+	(label "IMU1-1_SCK"
 		(at 81.28 91.44 0)
 		(effects
 			(font
@@ -1227,7 +1195,7 @@
 		)
 		(uuid "a5dbb57d-7c5d-4d41-8791-b53c64e7dc1e")
 	)
-	(label "IMU_SPI1_MOSI"
+	(label "IMU1-1_MOSI"
 		(at 81.28 96.52 0)
 		(effects
 			(font
@@ -1237,7 +1205,17 @@
 		)
 		(uuid "b3c9b102-7b86-480c-8dad-0546fe0187fe")
 	)
-	(global_label "{IMU_SPI1}"
+	(label "IMU1-1_MISO"
+		(at 170.18 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b90fd989-f79a-47ee-9d2b-35cf64dcaecb")
+	)
+	(global_label "{IMU1_SPI}"
 		(shape input)
 		(at 78.74 76.2 0)
 		(fields_autoplaced yes)
@@ -1249,7 +1227,7 @@
 		)
 		(uuid "9862c97b-c171-4481-8920-8e200f2a0b11")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.0667 76.2 0)
+			(at 91.4125 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1273,7 +1251,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2d3dd94e-a5d7-4f88-a373-8b3bafd2de7a")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR0505"
 			(at 99.06 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -1334,7 +1312,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/0a2ef9d1-01fa-4ebe-bda6-b281c88e5853"
-					(reference "#PWR04")
+					(reference "#PWR0505")
 					(unit 1)
 				)
 			)
@@ -1352,7 +1330,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3087e8ff-50e0-4c34-b780-a44a6d39dde4")
-		(property "Reference" "U1"
+		(property "Reference" "U501"
 			(at 130.81 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1452,7 +1430,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/0a2ef9d1-01fa-4ebe-bda6-b281c88e5853"
-					(reference "U1")
+					(reference "U501")
 					(unit 1)
 				)
 			)
@@ -1470,7 +1448,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75f1c98b-3dcd-40d8-9397-7f2a80b889dd")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR0504"
 			(at 99.06 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -1531,7 +1509,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/0a2ef9d1-01fa-4ebe-bda6-b281c88e5853"
-					(reference "#PWR05")
+					(reference "#PWR0504")
 					(unit 1)
 				)
 			)
@@ -1549,7 +1527,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e1afd5e-3c65-4428-abef-844b723e8356")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR0502"
 			(at 91.44 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -1609,7 +1587,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/0a2ef9d1-01fa-4ebe-bda6-b281c88e5853"
-					(reference "#PWR03")
+					(reference "#PWR0502")
 					(unit 1)
 				)
 			)
@@ -1626,7 +1604,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc617916-05d5-49a7-8091-37ff16586146")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR0501"
 			(at 91.44 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -1686,7 +1664,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/0a2ef9d1-01fa-4ebe-bda6-b281c88e5853"
-					(reference "#PWR02")
+					(reference "#PWR0501")
 					(unit 1)
 				)
 			)
@@ -1704,7 +1682,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ccc7a0a9-ef12-48d7-b65f-44fa46461b19")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR0503"
 			(at 102.87 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -1764,7 +1742,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/0a2ef9d1-01fa-4ebe-bda6-b281c88e5853"
-					(reference "#PWR01")
+					(reference "#PWR0503")
 					(unit 1)
 				)
 			)
@@ -1781,7 +1759,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d6717bd0-1403-4cdc-8a1c-85c89f34a643")
-		(property "Reference" "C1"
+		(property "Reference" "C501"
 			(at 86.106 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1847,7 +1825,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/0a2ef9d1-01fa-4ebe-bda6-b281c88e5853"
-					(reference "C1")
+					(reference "C501")
 					(unit 1)
 				)
 			)

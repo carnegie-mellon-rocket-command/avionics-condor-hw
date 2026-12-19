@@ -862,125 +862,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Kingfisher-altium-import:VBUS_BAR"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VBUS"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name 'VBUS'"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "VBUS_BAR_0_0"
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy 1.27 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 0)
-					(length 0)
-					(hide yes)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -1096,46 +977,145 @@
 			)
 			(embedded_fonts no)
 		)
-	)
-	(text "USB_DP"
-		(exclude_from_sim no)
-		(at 104.394 90.678 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(symbol "power:VIN"
+			(power global)
+			(pin_numbers
+				(hide yes)
 			)
-		)
-		(uuid "2929559d-b954-4da8-ac2c-c46010745e2f")
-	)
-	(text "USB_DN"
-		(exclude_from_sim no)
-		(at 104.394 88.138 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+			(pin_names
+				(offset 0)
+				(hide yes)
 			)
-		)
-		(uuid "2e4423a1-cbca-42c1-ac42-a8968e55d54d")
-	)
-	(text "USB_DN"
-		(exclude_from_sim no)
-		(at 104.394 85.598 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
-		)
-		(uuid "a2c4f45e-311b-492d-8691-499598e18a23")
-	)
-	(text "USB_DP"
-		(exclude_from_sim no)
-		(at 104.394 93.218 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+			(property "Value" "VIN"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VIN\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VIN_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VIN_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
 		)
-		(uuid "cf82f243-c8f0-4968-8e1c-4430eb92eadc")
 	)
 	(junction
 		(at 83.82 114.3)
@@ -1150,6 +1130,24 @@
 	(no_connect
 		(at 99.06 104.14)
 		(uuid "a329a84c-32d2-4e74-abc3-8652bb9e3b76")
+	)
+	(bus_entry
+		(at 149.86 78.74)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9c38c5b-9664-46c6-bc48-56652b638c9d")
+	)
+	(bus_entry
+		(at 149.86 74.93)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deff1ba6-cf84-4640-93f0-a55c9422ca11")
 	)
 	(wire
 		(pts
@@ -1203,6 +1201,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 77.47) (xy 161.29 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a8469a5-747f-4b29-a67b-2900cb9c8c55")
+	)
+	(wire
+		(pts
 			(xy 99.06 86.36) (xy 107.95 86.36)
 		)
 		(stroke
@@ -1241,6 +1249,16 @@
 		)
 		(uuid "b0784e4a-87ff-4f48-b330-92123beb9427")
 	)
+	(bus
+		(pts
+			(xy 149.86 72.39) (xy 149.86 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b796a8e7-69c2-493f-adf9-6b2bac89c3a7")
+	)
 	(wire
 		(pts
 			(xy 99.06 78.74) (xy 130.81 78.74)
@@ -1260,6 +1278,16 @@
 			(type default)
 		)
 		(uuid "cdc6e083-443c-4933-960b-6583cb60e874")
+	)
+	(wire
+		(pts
+			(xy 152.4 81.28) (xy 161.29 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfdbaf03-ecc1-49e2-b35e-10c7a5266874")
 	)
 	(wire
 		(pts
@@ -1301,6 +1329,90 @@
 		)
 		(uuid "ec86fe5f-0e67-4165-bd6b-c805441edbcb")
 	)
+	(label "USB_DP"
+		(at 107.95 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1d8c09fc-8dfa-40f2-9efb-090cb7605a5d")
+	)
+	(label "USB_DP"
+		(at 107.95 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a132dfd5-0260-46a8-ba62-c8ef76fa4d6a")
+	)
+	(label "USB_DP"
+		(at 161.29 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b75d0628-a79d-4fe3-9ab0-cecbe1c35237")
+	)
+	(label "USB_DN"
+		(at 107.95 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dea1ee83-22b1-4156-9c90-028356bbb6dd")
+	)
+	(label "USB_DN"
+		(at 107.95 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "df68abaa-8126-4545-a646-36efea614fff")
+	)
+	(label "USB_DN"
+		(at 161.29 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e41cb68d-4016-46ef-abcf-1fc48050bf56")
+	)
+	(global_label "{USB}"
+		(shape input)
+		(at 149.86 72.39 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c94b46f1-1bec-4eaf-b235-985995bcf8fc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.0256 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
 		(at 83.82 88.9 0)
@@ -1313,7 +1425,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "124fa05c-0c9c-411c-9240-31cf4569fe64")
-		(property "Reference" "J1"
+		(property "Reference" "J1101"
 			(at 83.82 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1420,7 +1532,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/09ed57fe-d75d-4ac2-9ba5-8ebed7c830bc"
-					(reference "J1")
+					(reference "J1101")
 					(unit 1)
 				)
 			)
@@ -1438,7 +1550,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "235ac224-74ca-4d9c-8b1f-cd1a34e1955b")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR01104"
 			(at 130.81 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -1498,7 +1610,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/09ed57fe-d75d-4ac2-9ba5-8ebed7c830bc"
-					(reference "#PWR02")
+					(reference "#PWR01104")
 					(unit 1)
 				)
 			)
@@ -1516,7 +1628,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32bafa7b-3860-4030-88a6-7b729a251c1e")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR01101"
 			(at 83.82 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -1576,81 +1688,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/09ed57fe-d75d-4ac2-9ba5-8ebed7c830bc"
-					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Kingfisher-altium-import:VBUS_BAR")
-		(at 107.95 73.66 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "37749ca0-5dbc-4aa5-9312-d25f9704475c")
-		(property "Reference" "#PWR015"
-			(at 107.95 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 107.95 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 107.95 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 107.95 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 107.95 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "a21dae73-d368-459a-9dca-38510c721576")
-		)
-		(instances
-			(project "Condor"
-				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/09ed57fe-d75d-4ac2-9ba5-8ebed7c830bc"
-					(reference "#PWR015")
+					(reference "#PWR01101")
 					(unit 1)
 				)
 			)
@@ -1668,7 +1706,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "700cba3c-9e01-497a-a674-07d96ab66726")
-		(property "Reference" "R1"
+		(property "Reference" "R1101"
 			(at 121.92 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1732,7 +1770,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/09ed57fe-d75d-4ac2-9ba5-8ebed7c830bc"
-					(reference "R1")
+					(reference "R1101")
 					(unit 1)
 				)
 			)
@@ -1750,7 +1788,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7577891c-972b-468f-a128-97d5b182645d")
-		(property "Reference" "R2"
+		(property "Reference" "R1102"
 			(at 133.35 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1814,7 +1852,84 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/09ed57fe-d75d-4ac2-9ba5-8ebed7c830bc"
-					(reference "R2")
+					(reference "R1102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VIN")
+		(at 107.95 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "92f448ce-b5b3-4207-8f9d-9e47ff08aa16")
+		(property "Reference" "#PWR01102"
+			(at 107.95 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 107.696 69.596 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VIN\""
+			(at 107.95 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14b82fd1-57c8-49dc-9dd1-eb5a25f7e885")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/09ed57fe-d75d-4ac2-9ba5-8ebed7c830bc"
+					(reference "#PWR01102")
 					(unit 1)
 				)
 			)
@@ -1832,7 +1947,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8e520f3-b523-4132-be59-4c3e9cf665a3")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR01103"
 			(at 119.38 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -1892,7 +2007,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/09ed57fe-d75d-4ac2-9ba5-8ebed7c830bc"
-					(reference "#PWR01")
+					(reference "#PWR01103")
 					(unit 1)
 				)
 			)
