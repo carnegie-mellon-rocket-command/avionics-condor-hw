@@ -550,95 +550,38 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "J_61300411121:61300411121"
+		(symbol "J_5600200220:5600200220"
 			(pin_names
-				(offset 0.254)
+				(offset 1.016)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J2"
-				(at 13.97 -2.5399 0)
+			(property "Reference" "J"
+				(at 4.1656 5.3086 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "2Pin Molex Connector"
-				(at 13.97 -5.0799 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "J_61300411121:J_61300411121"
-				(at -0.254 5.842 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.we-online.com/catalog/datasheet/61300411121.pdf"
-				(at -1.778 6.096 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" "2Pin Molex Connector, Header, 4 Position, 2.54mm Pitch, Through Hole"
-				(at -0.254 4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left bottom)
 				)
 			)
-			(property "MF" "Wurth Elektronik"
-				(at -1.016 5.08 0)
+			(property "Value" "5600200220"
+				(at 4.8006 -6.1214 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left bottom)
 				)
 			)
-			(property "MP" "61300411121"
-				(at -1.016 5.842 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "61300411121"
+			(property "Footprint" "J_5600200220:CONN_SD-560020-001_02_MOL"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -647,9 +590,10 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 				)
 			)
-			(property "ki_fp_filters" "J_61300411121"
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/5600200220_Molex,_LLC.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -658,29 +602,88 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 				)
 			)
-			(symbol "61300411121_0_1"
-				(polyline
-					(pts
-						(xy 12.7 2.54) (xy 13.97 2.54) (xy 13.97 -10.16) (xy 12.7 -10.16)
+			(property "Description" "DuraClik Wire-to-Board Header, Single Row, Vertical, 2 Circuits, Tin (Sn) Over Nickel, Natural"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
+					(justify bottom)
 				)
 			)
-			(symbol "61300411121_1_1"
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/5600200220_Molex,_LLC.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Molex"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MFR_NAME" "Molex"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "5600200220"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/5600200220/Molex/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "5600200220_0_0"
 				(polyline
 					(pts
 						(xy 5.08 2.54) (xy 5.08 -10.16)
 					)
 					(stroke
-						(width 0.127)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -692,7 +695,7 @@
 						(xy 5.08 -10.16) (xy 12.7 -10.16)
 					)
 					(stroke
-						(width 0.127)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -704,7 +707,7 @@
 						(xy 12.7 2.54) (xy 5.08 2.54)
 					)
 					(stroke
-						(width 0.127)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -713,84 +716,84 @@
 				)
 				(polyline
 					(pts
-						(xy 13.97 -10.16) (xy 13.97 2.54)
+						(xy 12.7 -10.16) (xy 12.7 2.54)
 					)
 					(stroke
-						(width 0.127)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 0 0 0)
 					(length 5.08)
-					(name "1"
+					(name ""
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 0 -2.54 0)
 					(length 5.08)
-					(name "2"
+					(name ""
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
-				(pin no_connect line
-					(at 0 -6.35 0)
+				(pin passive line
+					(at 0 -5.08 0)
 					(length 5.08)
-					(name "Mount_1"
+					(name ""
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
-					(number "3"
+					(number "MNT1"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
-				(pin no_connect line
-					(at 0 -8.89 0)
+				(pin passive line
+					(at 0 -7.62 0)
 					(length 5.08)
-					(name "Mount_2"
+					(name ""
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
-					(number "4"
+					(number "MNT2"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -3025,6 +3028,14 @@
 		(color 0 0 0 0)
 		(uuid "d0d0b556-e15b-4084-8c5d-231abac6e0b2")
 	)
+	(no_connect
+		(at 156.21 54.61)
+		(uuid "20c76c47-05f9-401c-ba4c-9a39ee2f95c7")
+	)
+	(no_connect
+		(at 156.21 52.07)
+		(uuid "8612325e-e0ad-495a-bb5b-24b05c247d6b")
+	)
 	(wire
 		(pts
 			(xy 86.36 58.42) (xy 86.36 60.96)
@@ -4301,7 +4312,7 @@
 		)
 	)
 	(symbol
-		(lib_id "J_61300411121:61300411121")
+		(lib_id "J_5600200220:5600200220")
 		(at 156.21 46.99 0)
 		(unit 1)
 		(body_style 1)
@@ -4323,43 +4334,43 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2Pin Molex Connector"
+		(property "Value" "5600200220"
 			(at 170.18 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 				)
 				(justify left)
 			)
 		)
-		(property "Footprint" "J_61300411121:J_61300411121"
-			(at 155.956 41.148 0)
+		(property "Footprint" "J_5600200220:CONN_SD-560020-001_02_MOL"
+			(at 156.21 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/61300411121.pdf"
-			(at 154.432 40.894 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/5600200220_Molex,_LLC.pdf"
+			(at 156.21 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Description" "2Pin Molex Connector, Header, 4 Position, 2.54mm Pitch, Through Hole"
-			(at 155.956 42.926 0)
+		(property "Description" "DuraClik Wire-to-Board Header, Single Row, Vertical, 2 Circuits, Tin (Sn) Over Nickel, Natural"
+			(at 156.21 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4367,6 +4378,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
 		(property "MF" "Wurth Elektronik"
@@ -4391,13 +4403,73 @@
 				)
 			)
 		)
-		(pin "4"
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/5600200220_Molex,_LLC.pdf"
+			(at 156.21 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Molex"
+			(at 156.21 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MFR_NAME" "Molex"
+			(at 156.21 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "5600200220"
+			(at 156.21 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/5600200220/Molex/view-part/"
+			(at 156.21 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "MNT2"
 			(uuid "d3cd6f35-4523-48be-a808-079e48f1478b")
 		)
 		(pin "2"
 			(uuid "d4ec75a4-95fd-4ea4-a060-4d90b0a15a6c")
 		)
-		(pin "3"
+		(pin "MNT1"
 			(uuid "801aa95d-6dfb-4e29-93a5-c300543608b2")
 		)
 		(pin "1"

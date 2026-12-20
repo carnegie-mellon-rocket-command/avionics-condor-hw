@@ -33,7 +33,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "J_61300411121:J_61300411121"
+		(property "Footprint" "J_5600200220:CONN_SD-560020-001_02_MOL"
 			(at -0.254 5.842 0)
 			(show_name no)
 			(do_not_autoplace no)
