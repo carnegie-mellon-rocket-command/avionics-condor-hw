@@ -60,12 +60,12 @@
         "Meant to be like this"
       ],
       [
-        "lib_symbol_mismatch|1638300|609600|79806a0b-b7aa-459d-8865-2e66cac9ed84|00000000-0000-0000-0000-000000000000|||",
-        "It's fine"
-      ],
-      [
         "multiple_net_names|1206500|914400|6ab9d777-9a70-4881-b06c-06e53d3761e4|d1db6389-92bf-4076-bcf5-532e25aa6e71|/4a4947c5-540a-4852-b2fa-01bf36e5263c/ba7a89e9-dc0f-4a03-96d7-3315f9030d9f|/4a4947c5-540a-4852-b2fa-01bf36e5263c/ba7a89e9-dc0f-4a03-96d7-3315f9030d9f|/4a4947c5-540a-4852-b2fa-01bf36e5263c/ba7a89e9-dc0f-4a03-96d7-3315f9030d9f",
         "Jason's doing for easier reading"
+      ],
+      [
+        "multiple_net_names|152400|520700|d31b39c2-36f6-40b8-b611-d491eef00450|255f80ca-69f0-43fd-8703-7fda61e77c37|/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b|/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b|/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b",
+        "So the local label thingy would work"
       ],
       [
         "multiple_net_names|1562100|736600|bf4e8a5f-5fd3-4dc6-9921-261cccbaca6c|edc4e14b-20c1-402a-8c5f-44bf0001c6da|/4a4947c5-540a-4852-b2fa-01bf36e5263c/b0cac369-a40e-410e-881d-5538a03f6094|/4a4947c5-540a-4852-b2fa-01bf36e5263c/b0cac369-a40e-410e-881d-5538a03f6094|/4a4947c5-540a-4852-b2fa-01bf36e5263c/b0cac369-a40e-410e-881d-5538a03f6094",
@@ -76,8 +76,24 @@
         "Jason's doing for easier reading"
       ],
       [
+        "multiple_net_names|1778000|838200|6ab9d777-9a70-4881-b06c-06e53d3761e4|6f63dc5c-3af8-44f7-ac1f-071ea24ecbe1|/4a4947c5-540a-4852-b2fa-01bf36e5263c/ba7a89e9-dc0f-4a03-96d7-3315f9030d9f|/4a4947c5-540a-4852-b2fa-01bf36e5263c/ba7a89e9-dc0f-4a03-96d7-3315f9030d9f|/4a4947c5-540a-4852-b2fa-01bf36e5263c/ba7a89e9-dc0f-4a03-96d7-3315f9030d9f",
+        "It's fine"
+      ],
+      [
+        "multiple_net_names|1917700|876300|bf4e8a5f-5fd3-4dc6-9921-261cccbaca6c|4ba7be63-d2d6-4054-8dbf-8b643e1e0fdd|/4a4947c5-540a-4852-b2fa-01bf36e5263c/b0cac369-a40e-410e-881d-5538a03f6094|/4a4947c5-540a-4852-b2fa-01bf36e5263c/b0cac369-a40e-410e-881d-5538a03f6094|/4a4947c5-540a-4852-b2fa-01bf36e5263c/b0cac369-a40e-410e-881d-5538a03f6094",
+        "It's fine"
+      ],
+      [
+        "multiple_net_names|2095500|825500|055595a4-9704-4fda-bcab-0537818813b2|d39e7a45-d7bb-4467-beab-0b1d45eeefc0|/4a4947c5-540a-4852-b2fa-01bf36e5263c/dbe9459c-dd4a-4f27-b50d-45cdaa1db3a3|/4a4947c5-540a-4852-b2fa-01bf36e5263c/dbe9459c-dd4a-4f27-b50d-45cdaa1db3a3|/4a4947c5-540a-4852-b2fa-01bf36e5263c/dbe9459c-dd4a-4f27-b50d-45cdaa1db3a3",
+        "It's fine"
+      ],
+      [
         "multiple_net_names|2222500|1524000|d31b39c2-36f6-40b8-b611-d491eef00450|11a07411-9320-46d2-9885-af4cd2a624c6|/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b|/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b|/4a4947c5-540a-4852-b2fa-01bf36e5263c/8f1778f3-bd19-480b-9779-2f0757c2265b",
         "It's fine, didn't wanna mess up formatting"
+      ],
+      [
+        "multiple_net_names|2336800|825500|6077eeb4-2112-48d1-b3e1-489c70ced9e6|bdd677c4-48c3-4a7e-8816-23234f7f4571|/4a4947c5-540a-4852-b2fa-01bf36e5263c/dbe9459c-dd4a-4f27-b50d-45cdaa1db3a3|/4a4947c5-540a-4852-b2fa-01bf36e5263c/dbe9459c-dd4a-4f27-b50d-45cdaa1db3a3|/4a4947c5-540a-4852-b2fa-01bf36e5263c/dbe9459c-dd4a-4f27-b50d-45cdaa1db3a3",
+        "It's fine"
       ],
       [
         "multiple_net_names|825500|889000|055595a4-9704-4fda-bcab-0537818813b2|efce748f-38e1-49a2-96b7-5acecaf911f0|/4a4947c5-540a-4852-b2fa-01bf36e5263c/dbe9459c-dd4a-4f27-b50d-45cdaa1db3a3|/4a4947c5-540a-4852-b2fa-01bf36e5263c/dbe9459c-dd4a-4f27-b50d-45cdaa1db3a3|/4a4947c5-540a-4852-b2fa-01bf36e5263c/dbe9459c-dd4a-4f27-b50d-45cdaa1db3a3",
@@ -274,7 +290,7 @@
       "extra_units": "error",
       "field_name_whitespace": "warning",
       "footprint_filter": "ignore",
-      "footprint_link_issues": "ignore",
+      "footprint_link_issues": "error",
       "four_way_junction": "warning",
       "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
@@ -582,7 +598,7 @@
         "uuid": "4a4947c5-540a-4852-b2fa-01bf36e5263c"
       }
     ],
-    "used_designators": "#PWR1-91,#PWR301-306,#PWR401-435,#PWR501-505,#PWR601-607,#PWR701-705,#PWR801-804,#PWR901-905,#PWR1001-1011,#PWR1101-1104,#PWR1201-1208,#PWR1301-1311,#PWR1401-1409,#PWR1501-1505,D1,D1001,L1-2,L1001,L1501,C1-39,C401-402,C501,C601-602,C701-703,C801,C901-903,C1001-1005,C1201-1202,C1301-1302,C1401-1409,LED1-2,LED401-420,J1-7,J301-304,J1001,J1101,J1301,J1501,R1-28,R301-314,R401-429,R701,R1001-1002,R1101-1102,R1301-1303,Q1-8,Q301-305,Q1001-1002,Q1501,U1-13,U401-402,U501,U601,U701,U801,U901,U1001-1002,U1201-1202,U1301,U1401,U1501,LS401,TP401-420,Y401",
+    "used_designators": "#PWR1-91,#PWR301-306,#PWR401-435,#PWR501-505,#PWR601-607,#PWR701-705,#PWR801-804,#PWR901-905,#PWR1001-1011,#PWR1101-1104,#PWR1201-1208,#PWR1301-1311,#PWR1401-1409,#PWR1501-1508,D1,D1001,L1-2,L1001,L1501,C1-39,C401-402,C501,C601-602,C701-703,C801,C901-903,C1001-1005,C1201-1202,C1301-1302,C1401-1409,C1501-1503,LED1-2,LED401-420,J1-7,J301-304,J1001,J1101,J1301,J1501,R1-28,R301-314,R401-429,R701,R1001-1002,R1101-1102,R1301-1303,R1501-1502,Q1-8,Q301-305,Q1001-1002,Q1501,U1-13,U401-402,U501,U601,U701,U801,U901,U1001-1002,U1201-1202,U1301,U1401,U1501,LS401,TP401-420,Y401",
     "variants": []
   },
   "sheets": [

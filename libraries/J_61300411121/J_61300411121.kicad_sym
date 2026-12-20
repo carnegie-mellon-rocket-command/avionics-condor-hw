@@ -11,28 +11,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J"
-			(at 8.89 6.35 0)
+		(property "Reference" "J1501"
+			(at 13.97 -2.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "2Pin Molex Connector"
-			(at 0 0 0)
+			(at 13.97 -5.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "J_61300411121:J_61300411121"
-			(at 0 0 0)
+			(at -0.254 5.842 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -44,7 +46,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/61300411121.pdf"
-			(at 0 0 0)
+			(at -1.778 6.096 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -56,7 +58,7 @@
 			)
 		)
 		(property "Description" "2Pin Molex Connector, Header, 4 Position, 2.54mm Pitch, Through Hole"
-			(at 0 0 0)
+			(at -0.254 4.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -67,7 +69,7 @@
 			)
 		)
 		(property "MF" "Wurth Elektronik"
-			(at 0 0 0)
+			(at -1.016 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -78,7 +80,7 @@
 			)
 		)
 		(property "MP" "61300411121"
-			(at 0 0 0)
+			(at -1.016 5.842 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -110,6 +112,20 @@
 				)
 			)
 		)
+		(symbol "61300411121_0_1"
+			(polyline
+				(pts
+					(xy 12.7 2.54) (xy 13.97 2.54) (xy 13.97 -10.16) (xy 12.7 -10.16)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
 		(symbol "61300411121_1_1"
 			(polyline
 				(pts
@@ -137,150 +153,6 @@
 			)
 			(polyline
 				(pts
-					(xy 10.16 0) (xy 5.08 0)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 0) (xy 8.89 0.8467)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 0) (xy 8.89 -0.8467)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 -2.54) (xy 5.08 -2.54)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 -2.54) (xy 8.89 -1.6933)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 -2.54) (xy 8.89 -3.3867)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 -5.08) (xy 5.08 -5.08)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 -5.08) (xy 8.89 -4.2333)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 -5.08) (xy 8.89 -5.9267)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 -7.62) (xy 5.08 -7.62)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 -7.62) (xy 8.89 -6.7733)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 -7.62) (xy 8.89 -8.4667)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy 12.7 2.54) (xy 5.08 2.54)
 				)
 				(stroke
@@ -293,7 +165,7 @@
 			)
 			(polyline
 				(pts
-					(xy 12.7 -10.16) (xy 12.7 2.54)
+					(xy 13.97 -10.16) (xy 13.97 2.54)
 				)
 				(stroke
 					(width 0.127)
@@ -303,7 +175,7 @@
 					(type none)
 				)
 			)
-			(pin passive line
+			(pin bidirectional line
 				(at 0 0 0)
 				(length 5.08)
 				(name "1"
@@ -321,7 +193,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin bidirectional line
 				(at 0 -2.54 0)
 				(length 5.08)
 				(name "2"
@@ -339,8 +211,8 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 0 -5.08 0)
+			(pin no_connect line
+				(at 0 -6.35 0)
 				(length 5.08)
 				(name "Mount_1"
 					(effects
@@ -357,8 +229,8 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 0 -7.62 0)
+			(pin no_connect line
+				(at 0 -8.89 0)
 				(length 5.08)
 				(name "Mount_2"
 					(effects

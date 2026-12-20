@@ -306,7 +306,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:WSON-8_L8.0-W6.0-P1.27-BL-EP-2"
+			(property "Footprint" "U_GD5F1GM7UEYIGR:U_GD5F1GM7UEYIGR"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2037,7 +2037,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:WSON-8_L8.0-W6.0-P1.27-BL-EP-2"
+		(property "Footprint" "U_GD5F1GM7UEYIGR:U_GD5F1GM7UEYIGR"
 			(at 214.63 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2487,7 +2487,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:WSON-8_L8.0-W6.0-P1.27-BL-EP-2"
+		(property "Footprint" "U_GD5F1GM7UEYIGR:U_GD5F1GM7UEYIGR"
 			(at 105.41 106.68 0)
 			(hide yes)
 			(show_name no)
