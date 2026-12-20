@@ -9353,7 +9353,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14910,7 +14910,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -15145,7 +15145,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -15364,26 +15364,28 @@
 		(fields_autoplaced yes)
 		(uuid "29b2a09f-e8f8-4d0d-8450-32da45ae2857")
 		(property "Reference" "TP419"
-			(at 163.83 155.448 90)
+			(at 161.29 154.1779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 161.29 155.448 90)
+			(at 161.29 156.7179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 163.83 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -15951,7 +15953,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -16165,26 +16167,28 @@
 		(fields_autoplaced yes)
 		(uuid "3ce41bd5-bbb6-4987-883c-2945f6981bfe")
 		(property "Reference" "TP418"
-			(at 163.83 110.998 90)
+			(at 161.29 109.7279 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 161.29 110.998 90)
+			(at 161.29 112.2679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 163.83 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -16261,7 +16265,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -16977,7 +16981,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -17382,7 +17386,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -18023,7 +18027,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -18405,26 +18409,28 @@
 		(fields_autoplaced yes)
 		(uuid "7837c73a-e7b1-433b-9ae6-7a08213379b9")
 		(property "Reference" "TP417"
-			(at 163.83 66.548 90)
+			(at 161.29 65.2779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 161.29 66.548 90)
+			(at 161.29 67.8179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 163.83 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -18910,7 +18916,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -19151,7 +19157,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -19389,7 +19395,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -19608,26 +19614,28 @@
 		(fields_autoplaced yes)
 		(uuid "9f2a9f4e-44b4-46ba-ba1a-f075c48da976")
 		(property "Reference" "TP416"
-			(at 163.83 22.098 90)
+			(at 161.29 20.8279 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 161.29 22.098 90)
+			(at 161.29 23.3679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 163.83 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -20080,7 +20088,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -20479,7 +20487,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -20802,7 +20810,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -22173,7 +22181,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -22581,7 +22589,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
 			(at 118.11 107.95 0)
 			(hide yes)
 			(show_name no)
