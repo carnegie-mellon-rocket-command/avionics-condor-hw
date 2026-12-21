@@ -1,0 +1,622 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4a4947c5-540a-4852-b2fa-01bf36e5263c")
+	(paper "A4")
+	(title_block
+		(title "Condor")
+		(date "2026-10-24")
+		(rev "0")
+		(company "Avionics @ Carnegie Mellon Rocket Command")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 213.36 25.4)
+		(end 271.78 154.94)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "50837a05-b7c4-4f7c-8ac6-b610bad0e6ad")
+	)
+	(rectangle
+		(start 25.4 25.4)
+		(end 83.82 176.53)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e31f17a9-76f3-4087-8fae-e4454314c4f9")
+	)
+	(text "Sensors"
+		(exclude_from_sim no)
+		(at 26.67 28.194 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "757537a9-53a7-4c27-ace7-cdec2c79dab5")
+	)
+	(text "Interfaces"
+		(exclude_from_sim no)
+		(at 214.63 28.194 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "88f54ce9-69a8-4144-a253-9c789f87d6a7")
+	)
+	(sheet
+		(at 217.17 34.29)
+		(size 50.8 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 0.25)
+		)
+		(uuid "09ed57fe-d75d-4ac2-9ba5-8ebed7c830bc")
+		(property "Sheetname" "USB"
+			(at 217.17 33.5784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/usb_condor.kicad_sch"
+			(at 217.17 66.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 29.21 34.29)
+		(size 50.8 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 255 0 0.25)
+		)
+		(uuid "0a2ef9d1-01fa-4ebe-bda6-b281c88e5853")
+		(property "Sheetname" "IMU LSM6DSV320X"
+			(at 29.21 33.5784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/imu_LSM6DSV320X_condor.kicad_sch"
+			(at 29.21 51.3846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 93.98 25.4)
+		(size 109.22 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 255 0.25)
+		)
+		(uuid "2d2df43c-d855-4dff-80de-ddb512f0975e")
+		(property "Sheetname" "Power"
+			(at 93.98 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/power_condor.kicad_sch"
+			(at 93.98 48.8446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 29.21 154.94)
+		(size 50.8 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 255 0 0.25)
+		)
+		(uuid "4c665f37-224e-4c8e-ad56-2645428a4b9e")
+		(property "Sheetname" "GPS"
+			(at 29.21 154.2284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/gps_condor.kicad_sch"
+			(at 29.21 172.0346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 217.17 76.2)
+		(size 50.8 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 0.25)
+		)
+		(uuid "57a4e470-3dc4-4e26-beb8-4c6c4d3cb769")
+		(property "Sheetname" "Storage"
+			(at 217.17 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/storage_condor.kicad_sch"
+			(at 217.17 108.5346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 217.17 118.11)
+		(size 50.8 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 0.25)
+		)
+		(uuid "5c93a936-3cff-4f1f-94db-807a3003df75")
+		(property "Sheetname" "RF"
+			(at 217.17 117.3984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/rf_condor.kicad_sch"
+			(at 217.17 150.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 93.98 57.15)
+		(size 109.22 66.04)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 0 255 0.25)
+		)
+		(uuid "8f1778f3-bd19-480b-9779-2f0757c2265b")
+		(property "Sheetname" "MCU"
+			(at 93.98 56.4384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/mcu_condor.kicad_sch"
+			(at 93.98 123.7746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 29.21 106.68)
+		(size 50.8 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 255 0 0.25)
+		)
+		(uuid "9e78c2f4-a213-4c4f-921f-e1db8d5f504c")
+		(property "Sheetname" "Barometer"
+			(at 29.21 105.9684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/barometer_condor.kicad_sch"
+			(at 29.21 123.7746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 29.21 58.42)
+		(size 50.8 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 255 0 0.25)
+		)
+		(uuid "b0cac369-a40e-410e-881d-5538a03f6094")
+		(property "Sheetname" "IMU BMI088"
+			(at 29.21 57.7084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/imu_BMI088_condor.kicad_sch"
+			(at 29.21 75.5146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 29.21 130.81)
+		(size 50.8 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 255 0 0.25)
+		)
+		(uuid "ba7a89e9-dc0f-4a03-96d7-3315f9030d9f")
+		(property "Sheetname" "Magnetometer"
+			(at 29.21 130.0984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/magnetometer_condor.kicad_sch"
+			(at 29.21 147.9046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 93.98 133.35)
+		(size 72.39 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 0 0 0.2509803922)
+		)
+		(uuid "bae38806-aa30-4cfb-a989-d69003fc2427")
+		(property "Sheetname" "Pyros"
+			(at 93.98 132.6384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/pyros_condor.kicad_sch"
+			(at 93.98 177.1146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 29.21 82.55)
+		(size 50.8 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 255 0 0.25)
+		)
+		(uuid "dbe9459c-dd4a-4f27-b50d-45cdaa1db3a3")
+		(property "Sheetname" "IMU ADXL375"
+			(at 29.21 81.8384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/imu_ADXL375_condor.kicad_sch"
+			(at 29.21 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

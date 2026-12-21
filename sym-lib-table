@@ -1,6 +1,5 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "2026-11-01_21-11-24") (type "KiCad") (uri "${KIPRJMOD}/libraries/ul_STM32F413RGT6/2026-11-01_21-11-24.kicad_sym") (options "") (descr ""))
 	(lib (name "C_CC0603CG100V102JN") (type "KiCad") (uri "${KIPRJMOD}/libraries/C_CC0603CG100V102JN/C_CC0603CG100V102JN.kicad_sym") (options "") (descr ""))
 	(lib (name "C_CL05B103KO5NNNC") (type "KiCad") (uri "${KIPRJMOD}/libraries/C_CL05B103KO5NNNC/C_CL05B103KO5NNNC.kicad_sym") (options "") (descr ""))
 	(lib (name "C_GRM155R61A105KE15D") (type "KiCad") (uri "${KIPRJMOD}/libraries/C_GRM155R61A105KE15D/C_GRM155R61A105KE15D.kicad_sym") (options "") (descr ""))
@@ -23,9 +22,11 @@
 	(lib (name "SW_PTS526SK15SMTR2LFS") (type "KiCad") (uri "${KIPRJMOD}/libraries/SW_PTS526SK15SMTR2LFS/SW_PTS526SK15SMTR2LFS.kicad_sym") (options "") (descr ""))
 	(lib (name "U_BQ24074RGTT") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_BQ24074RGTT/U_BQ24074RGTT.kicad_sym") (options "") (descr ""))
 	(lib (name "U_LSM6DSV320XTR") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_LSM6DSV320XTR/U_LSM6DSV320XTR.kicad_sym") (options "") (descr ""))
+	(lib (name "U_MP2632GR") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_MP2632GR/U_MP2632GR.kicad_sym") (options "") (descr ""))
 	(lib (name "U_STM32F413RGT6") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_STM32F413RGT6/U_STM32F413RGT6.kicad_sym") (options "") (descr ""))
 	(lib (name "U_TPS2116DRLR") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_TPS2116DRLR/U_TPS2116DRLR.kicad_sym") (options "") (descr ""))
 	(lib (name "U_TPS61023DRLR") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_TPS61023DRLR/U_TPS61023DRLR.kicad_sym") (options "") (descr ""))
+	(lib (name "U_TPS63021DSJR") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_TPS63021DSJR/U_TPS63021DSJR.kicad_sym") (options "") (descr ""))
 	(lib (name "power") (type "KiCad") (uri "${KIPRJMOD}/libraries/power/power.kicad_sym") (options "") (descr ""))
 	(lib (name "testpoint") (type "KiCad") (uri "${KIPRJMOD}/libraries/testpoint/testpoint.kicad_sym") (options "") (descr ""))
 )
