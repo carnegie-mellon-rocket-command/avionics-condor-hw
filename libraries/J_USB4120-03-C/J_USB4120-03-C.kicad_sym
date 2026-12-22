@@ -117,8 +117,26 @@
 					(type background)
 				)
 			)
+			(pin passive line
+				(at -12.7 -24.13 0)
+				(length 5.08)
+				(name "SHIELD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin power_in line
-				(at -12.7 16.51 0)
+				(at -12.7 -13.97 0)
 				(length 5.08)
 				(name "GND1"
 					(effects
@@ -135,26 +153,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -12.7 13.97 0)
-				(length 5.08)
-				(name "GND2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin power_out line
-				(at -12.7 11.43 0)
+				(at -12.7 16.51 0)
 				(length 5.08)
 				(name "VBUS1"
 					(effects
@@ -164,24 +164,6 @@
 					)
 				)
 				(number "A4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -12.7 8.89 0)
-				(length 5.08)
-				(name "VBUS2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -200,24 +182,6 @@
 					)
 				)
 				(number "A5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -12.7 3.81 0)
-				(length 5.08)
-				(name "CC2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -244,7 +208,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -12.7 -1.27 0)
+				(at -12.7 -3.81 0)
 				(length 5.08)
 				(name "DN1"
 					(effects
@@ -261,8 +225,116 @@
 					)
 				)
 			)
+			(pin no_connect line
+				(at -12.7 -8.89 0)
+				(length 5.08)
+				(name "SBU1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at -12.7 11.43 0)
+				(length 5.08)
+				(name "VBUS3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 -19.05 0)
+				(length 5.08)
+				(name "GND3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 -16.51 0)
+				(length 5.08)
+				(name "GND2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 13.97 0)
+				(length 5.08)
+				(name "VBUS2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 3.81 0)
+				(length 5.08)
+				(name "CC2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin bidirectional line
-				(at -12.7 -3.81 0)
+				(at -12.7 -1.27 0)
 				(length 5.08)
 				(name "DP2"
 					(effects
@@ -298,24 +370,6 @@
 				)
 			)
 			(pin no_connect line
-				(at -12.7 -8.89 0)
-				(length 5.08)
-				(name "SBU1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "A8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin no_connect line
 				(at -12.7 -11.43 0)
 				(length 5.08)
 				(name "SBU2"
@@ -333,26 +387,8 @@
 					)
 				)
 			)
-			(pin power_out line
-				(at -12.7 -13.97 0)
-				(length 5.08)
-				(name "VBUS3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "A9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin passive line
-				(at -12.7 -16.51 0)
+				(at -12.7 8.89 0)
 				(length 5.08)
 				(name "VBUS4"
 					(effects
@@ -362,24 +398,6 @@
 					)
 				)
 				(number "B9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -12.7 -19.05 0)
-				(length 5.08)
-				(name "GND3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "A12"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -398,24 +416,6 @@
 					)
 				)
 				(number "B12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -12.7 -24.13 0)
-				(length 5.08)
-				(name "SHIELD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "0"
 					(effects
 						(font
 							(size 1.27 1.27)
