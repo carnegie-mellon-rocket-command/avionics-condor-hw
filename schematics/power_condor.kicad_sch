@@ -551,6 +551,195 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "J_XT60:XT60_YELLOW"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at -2.5638 2.5579 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "XT60_YELLOW"
+				(at -2.5747 -7.6027 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "J_XT60:AMASS_XT60PB-M"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Robot.access: power connector; Colour: yellow; PIN:2; 65A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Pololu"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "15.9 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "XT60 YELLOW"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "1.2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/XT60%20YELLOW/Pololu/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "IPC 2222A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "XT60_YELLOW_0_0"
+				(rectangle
+					(start -2.54 -5.08)
+					(end 2.54 2.54)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "LED_SZYY0402YG:SZYY0402YG"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2039,7 +2228,7 @@
 					)
 				)
 			)
-			(property "Footprint" "QFN-4x4_MP2632_MNP"
+			(property "Footprint" "U_MP2632GR:U_MP2632GR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2901,6 +3090,16 @@
 		)
 		(uuid "49e3f0c4-8c31-44a8-b4f6-05e05018f2b1")
 	)
+	(text "1 pin is the square pin\n2 pin is the circle pin\n(on footpirnt)\n"
+		(exclude_from_sim no)
+		(at 154.94 151.384 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4a2ac2ba-6600-4254-b29e-9208bdc015cf")
+	)
 	(text "LED Matrix \n(BC having this on the schematic \nmakes it diffcult to read)"
 		(exclude_from_sim no)
 		(at 116.078 127.254 0)
@@ -2953,7 +3152,7 @@
 	)
 	(text "Battery Connector"
 		(exclude_from_sim no)
-		(at 160.782 136.144 0)
+		(at 154.94 133.858 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2986,12 +3185,6 @@
 		(uuid "6e7f40ed-560a-436a-a554-bd79e895b50b")
 	)
 	(junction
-		(at 149.86 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a620a345-771b-466d-a8c1-6e9593e62cf8")
-	)
-	(junction
 		(at 171.45 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3020,12 +3213,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dd5efcbd-5712-4636-86c7-75986a4a718b")
-	)
-	(junction
-		(at 163.83 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dd771ebd-ca6c-42f0-a6da-a9fd7c2a1648")
 	)
 	(junction
 		(at 101.6 140.97)
@@ -3083,26 +3270,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 163.83) (xy 149.86 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0dc00aab-8a67-47c8-adc6-b6fde02c56ee")
-	)
-	(wire
-		(pts
-			(xy 168.91 162.56) (xy 168.91 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ac829fb-006d-439e-8160-49c8c19027ac")
-	)
-	(wire
-		(pts
 			(xy 144.78 74.93) (xy 151.13 74.93)
 		)
 		(stroke
@@ -3120,16 +3287,6 @@
 			(type default)
 		)
 		(uuid "3b259400-10fa-4526-abc7-7814346e62d2")
-	)
-	(wire
-		(pts
-			(xy 163.83 162.56) (xy 168.91 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b46dd30-9149-4c46-b1ce-2d0b2de6dbb2")
 	)
 	(wire
 		(pts
@@ -3293,16 +3450,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 143.51) (xy 143.51 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a80deb15-98d4-480b-adee-b7c9d4cce948")
-	)
-	(wire
-		(pts
 			(xy 104.14 77.47) (xy 104.14 80.01)
 		)
 		(stroke
@@ -3400,16 +3547,6 @@
 			(type default)
 		)
 		(uuid "ca12195c-2928-472f-8f61-1c222775ae11")
-	)
-	(wire
-		(pts
-			(xy 143.51 162.56) (xy 163.83 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb36e081-32e6-44fb-8fb0-f50d79a019e3")
 	)
 	(wire
 		(pts
@@ -3580,16 +3717,6 @@
 			(type default)
 		)
 		(uuid "f8de61de-a6ee-467d-aa86-12c05724ff4d")
-	)
-	(wire
-		(pts
-			(xy 143.51 143.51) (xy 168.91 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa1edc65-6b9e-41e0-811b-a4001bd94504")
 	)
 	(wire
 		(pts
@@ -3772,7 +3899,7 @@
 		(uuid "e8b4353f-6c5d-481f-93d2-025fdd2f6907")
 	)
 	(label "LED3"
-		(at 132.6239 166.37 180)
+		(at 132.08 166.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3836,8 +3963,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 163.83 162.56 0)
+		(lib_id "J_XT60:XT60_YELLOW")
+		(at 153.67 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3846,9 +3973,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "00cd7644-e6b5-42c3-abf6-c43644e9b786")
-		(property "Reference" "#PWR06"
-			(at 163.83 168.91 0)
+		(uuid "00adae79-9827-4567-bb5d-74917310614b")
+		(property "Reference" "Q201"
+			(at 157.48 140.9699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "XT60_YELLOW"
+			(at 157.48 143.5099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "J_XT60:AMASS_XT60PB-M"
+			(at 153.67 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3856,31 +4005,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Value" "GND"
-			(at 163.83 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 163.83 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(justify bottom)
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 162.56 0)
+			(at 153.67 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3890,8 +4019,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 163.83 162.56 0)
+		(property "Description" "Robot.access: power connector; Colour: yellow; PIN:2; 65A"
+			(at 153.67 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3899,15 +4028,91 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
+		)
+		(property "MANUFACTURER" "Pololu"
+			(at 153.67 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "15.9 mm"
+			(at 153.67 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "XT60 YELLOW"
+			(at 153.67 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.2"
+			(at 153.67 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/XT60%20YELLOW/Pololu/view-part/"
+			(at 153.67 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "IPC 2222A"
+			(at 153.67 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "9722e4fd-3b01-4673-aee7-43d9ed802e48")
 		)
 		(pin "1"
-			(uuid "13de97fd-31d5-4e1f-9bcd-1328f1001169")
+			(uuid "a6a6f4df-8c16-4977-a78d-5f531a189995")
 		)
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR06")
+					(reference "Q201")
 					(unit 1)
 				)
 			)
@@ -3926,7 +4131,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "04dade15-7511-4219-b785-afe486f0ba9b")
-		(property "Reference" "LED7"
+		(property "Reference" "LED204"
 			(at 120.14 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4021,7 +4226,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "LED7")
+					(reference "LED204")
 					(unit 1)
 				)
 			)
@@ -4039,7 +4244,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1911fd50-7a69-4adc-8cea-78a8522d8bc4")
-		(property "Reference" "C?"
+		(property "Reference" "C201"
 			(at 48.26 163.8299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4105,7 +4310,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "C?")
+					(reference "C201")
 					(unit 1)
 				)
 			)
@@ -4123,7 +4328,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ae39bd1-5cd6-4272-b283-7471b984e1c2")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR0205"
 			(at 58.42 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4183,7 +4388,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR015")
+					(reference "#PWR0205")
 					(unit 1)
 				)
 			)
@@ -4201,7 +4406,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "206beb43-a1ef-431d-ba68-a217f4c0e962")
-		(property "Reference" "R?"
+		(property "Reference" "R201"
 			(at 69.85 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4265,7 +4470,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "R?")
+					(reference "R201")
 					(unit 1)
 				)
 			)
@@ -4283,7 +4488,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2086803a-ec89-46a9-bee5-dc30f206b818")
-		(property "Reference" "L?"
+		(property "Reference" "L201"
 			(at 86.33 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4378,7 +4583,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "L?")
+					(reference "L201")
 					(unit 1)
 				)
 			)
@@ -4397,7 +4602,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29464535-d4e3-48d1-b26e-4e960cc64be7")
-		(property "Reference" "LED3"
+		(property "Reference" "LED201"
 			(at 120.14 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4492,7 +4697,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "LED3")
+					(reference "LED201")
 					(unit 1)
 				)
 			)
@@ -4509,7 +4714,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "302d2613-9dd9-429c-b28b-1b97e7bea079")
-		(property "Reference" "R?"
+		(property "Reference" "R208"
 			(at 161.29 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4573,7 +4778,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "R?")
+					(reference "R208")
 					(unit 1)
 				)
 			)
@@ -4591,7 +4796,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32ad3958-9ae1-4636-8baa-ea7640f6c84f")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR0216"
 			(at 168.91 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4651,7 +4856,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR07")
+					(reference "#PWR0216")
 					(unit 1)
 				)
 			)
@@ -4669,7 +4874,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c9571c6-0ee7-488f-86e2-741348f4a82d")
-		(property "Reference" "C?"
+		(property "Reference" "C206"
 			(at 172.72 100.3299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4735,7 +4940,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "C?")
+					(reference "C206")
 					(unit 1)
 				)
 			)
@@ -4754,7 +4959,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4cff0ca9-a0f6-407d-a792-7c9946220b55")
-		(property "Reference" "R4"
+		(property "Reference" "R206"
 			(at 107.95 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4818,7 +5023,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "R4")
+					(reference "R206")
 					(unit 1)
 				)
 			)
@@ -4836,7 +5041,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ed0a43f-600c-4017-bff5-61555c38f28d")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR0211"
 			(at 151.13 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4897,85 +5102,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VIN")
-		(at 149.86 163.83 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5d0a1d95-1f84-45cb-b193-b0eb51acb461")
-		(property "Reference" "#PWR019"
-			(at 149.86 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBAT"
-			(at 149.86 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 149.86 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VIN\""
-			(at 149.86 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e5ebce31-3b83-4e91-992d-816eadb44e55")
-		)
-		(instances
-			(project "Condor"
-				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR019")
+					(reference "#PWR0211")
 					(unit 1)
 				)
 			)
@@ -4992,7 +5119,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e79b347-c65c-4c31-9392-5fd71c94bee5")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR0207"
 			(at 81.28 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5053,7 +5180,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR08")
+					(reference "#PWR0207")
 					(unit 1)
 				)
 			)
@@ -5071,7 +5198,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6185174c-9405-4a66-8c6d-ad0a433876b5")
-		(property "Reference" "R?"
+		(property "Reference" "R210"
 			(at 184.15 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5135,7 +5262,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "R?")
+					(reference "R210")
 					(unit 1)
 				)
 			)
@@ -5153,7 +5280,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7219876e-e222-4dd1-a7e2-3e3be3dbf8fa")
-		(property "Reference" "C?"
+		(property "Reference" "C202"
 			(at 59.69 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5219,7 +5346,86 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "C?")
+					(reference "C202")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 148.59 143.51 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "73a3ac65-3dcb-4700-82e7-0c06f5c5d0e0")
+		(property "Reference" "#PWR0214"
+			(at 142.24 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 144.78 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 148.59 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "edcc1cf9-bdcd-42b2-87c2-8392936ce9a7")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
+					(reference "#PWR0214")
 					(unit 1)
 				)
 			)
@@ -5237,7 +5443,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "741ffcc6-4acf-40c9-80da-33bad0389d09")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR0206"
 			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -5297,7 +5503,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR02")
+					(reference "#PWR0206")
 					(unit 1)
 				)
 			)
@@ -5315,7 +5521,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7db923f3-e949-478d-91f2-8faf9981f493")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR0202"
 			(at 44.45 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -5375,7 +5581,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR014")
+					(reference "#PWR0202")
 					(unit 1)
 				)
 			)
@@ -5394,7 +5600,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "89b2d287-4ebd-4878-9129-d8baf0ec1d5c")
-		(property "Reference" "R2"
+		(property "Reference" "R204"
 			(at 107.95 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5458,7 +5664,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "R2")
+					(reference "R204")
 					(unit 1)
 				)
 			)
@@ -5476,7 +5682,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8fd39e15-ef20-463a-91e2-806df8c48f50")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR0208"
 			(at 100.33 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5536,7 +5742,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR09")
+					(reference "#PWR0208")
 					(unit 1)
 				)
 			)
@@ -5555,7 +5761,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9373b2cc-8ac2-4b9a-9fda-b0c95d6b0e42")
-		(property "Reference" "R1"
+		(property "Reference" "R203"
 			(at 107.95 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5619,7 +5825,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "R1")
+					(reference "R203")
 					(unit 1)
 				)
 			)
@@ -5638,7 +5844,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9968d748-7e8b-443d-973a-8c49a8738b93")
-		(property "Reference" "R3"
+		(property "Reference" "R205"
 			(at 107.95 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5702,7 +5908,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "R3")
+					(reference "R205")
 					(unit 1)
 				)
 			)
@@ -5721,7 +5927,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c12ea6f-e456-4e9e-a273-cc097227fc78")
-		(property "Reference" "LED4"
+		(property "Reference" "LED202"
 			(at 120.14 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5816,7 +6022,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "LED4")
+					(reference "LED202")
 					(unit 1)
 				)
 			)
@@ -5834,7 +6040,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1e27c12-d214-43c0-87c9-07173b8d3447")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR0215"
 			(at 154.94 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5894,7 +6100,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR011")
+					(reference "#PWR0215")
 					(unit 1)
 				)
 			)
@@ -5912,7 +6118,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a4e25cc7-3c4e-4f3c-b9d3-6a7b4553ef96")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR0217"
 			(at 194.31 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -5972,7 +6178,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR05")
+					(reference "#PWR0217")
 					(unit 1)
 				)
 			)
@@ -5989,7 +6195,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab36a658-4116-4493-ad26-30e88e18d757")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR0212"
 			(at 144.78 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6049,7 +6255,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR010")
+					(reference "#PWR0212")
 					(unit 1)
 				)
 			)
@@ -6067,7 +6273,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "adef2c94-f6f5-44a0-9c1e-c033c0d4e9ce")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR0203"
 			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -6127,7 +6333,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR01")
+					(reference "#PWR0203")
 					(unit 1)
 				)
 			)
@@ -6146,7 +6352,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b0cec72f-0b75-48d5-992c-21439090b3c3")
-		(property "Reference" "LED5"
+		(property "Reference" "LED203"
 			(at 120.14 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6241,7 +6447,86 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "LED5")
+					(reference "LED203")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VIN")
+		(at 148.59 140.97 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b7a4218a-73e0-4728-a182-e8ab8ff2613e")
+		(property "Reference" "#PWR0213"
+			(at 152.4 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBAT"
+			(at 144.78 140.9699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VIN\""
+			(at 148.59 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "973d16dd-0c88-4308-b220-cfb2e950ed9f")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
+					(reference "#PWR0213")
 					(unit 1)
 				)
 			)
@@ -6259,7 +6544,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4b2b978-abe5-4214-967a-777f5e53303d")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR0204"
 			(at 58.42 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6319,7 +6604,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR016")
+					(reference "#PWR0204")
 					(unit 1)
 				)
 			)
@@ -6336,7 +6621,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9ba13ca-ca0e-482a-8881-117e850a22cf")
-		(property "Reference" "R?"
+		(property "Reference" "R207"
 			(at 147.32 107.9499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6402,7 +6687,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "R?")
+					(reference "R207")
 					(unit 1)
 				)
 			)
@@ -6419,7 +6704,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9f42d8f-6b24-43c1-a63b-8fb0bc921069")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR0201"
 			(at 44.45 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -6479,7 +6764,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR013")
+					(reference "#PWR0201")
 					(unit 1)
 				)
 			)
@@ -6497,7 +6782,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc350a9d-80cb-4a14-b837-0476ca32cbc0")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR0210"
 			(at 140.97 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -6558,7 +6843,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR017")
+					(reference "#PWR0210")
 					(unit 1)
 				)
 			)
@@ -6575,7 +6860,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d25a2ec3-a26e-4dae-8592-942251d92d9d")
-		(property "Reference" "R?"
+		(property "Reference" "R202"
 			(at 93.472 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6639,7 +6924,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "R?")
+					(reference "R202")
 					(unit 1)
 				)
 			)
@@ -6657,7 +6942,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d5f1b4fd-256d-4bee-b0ca-1659064e9cc6")
-		(property "Reference" "U?"
+		(property "Reference" "U201"
 			(at 124.46 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6677,7 +6962,7 @@
 				)
 			)
 		)
-		(property "Footprint" "QFN-4x4_MP2632_MNP"
+		(property "Footprint" "U_MP2632GR:U_MP2632GR"
 			(at 104.14 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -6793,7 +7078,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "U?")
+					(reference "U201")
 					(unit 1)
 				)
 			)
@@ -6810,7 +7095,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d6b22139-a72c-46f5-b68b-aeec0dcd6b43")
-		(property "Reference" "C1"
+		(property "Reference" "C203"
 			(at 49.276 76.962 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6876,7 +7161,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "C1")
+					(reference "C203")
 					(unit 1)
 				)
 			)
@@ -6894,7 +7179,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "daa3ea1e-3122-44ff-88c2-f41310e9056a")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR0209"
 			(at 97.79 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -6955,7 +7240,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "#PWR012")
+					(reference "#PWR0209")
 					(unit 1)
 				)
 			)
@@ -6973,7 +7258,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e5c961a7-69ee-461b-a68a-30f64d4915d3")
-		(property "Reference" "R?"
+		(property "Reference" "R209"
 			(at 157.48 107.9499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7039,7 +7324,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "R?")
+					(reference "R209")
 					(unit 1)
 				)
 			)
@@ -7057,7 +7342,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ebb740ba-b787-4211-90f5-321719838667")
-		(property "Reference" "C?"
+		(property "Reference" "C204"
 			(at 74.93 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7123,7 +7408,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "C?")
+					(reference "C204")
 					(unit 1)
 				)
 			)
@@ -7141,7 +7426,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eeb99cfb-ccdd-40b0-85be-5fcbcf198416")
-		(property "Reference" "C?"
+		(property "Reference" "C205"
 			(at 104.14 105.4099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7207,7 +7492,7 @@
 		(instances
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/2d2df43c-d855-4dff-80de-ddb512f0975e"
-					(reference "C?")
+					(reference "C205")
 					(unit 1)
 				)
 			)
