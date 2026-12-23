@@ -36,4 +36,15 @@
   (fp_text user "-" (at 7.6 -0.7) (layer F.SilkS)
     (effects (font (size 1.0 1.0) (thickness 0.15)))
   )
+	(model "${KIPRJMOD}/libraries/U_PKLCS1212E4001-R1/BUZ-SMD_2P-L12.0-W12.0-H3.0.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

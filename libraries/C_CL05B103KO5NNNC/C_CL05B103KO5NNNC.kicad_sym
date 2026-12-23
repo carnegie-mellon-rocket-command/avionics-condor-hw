@@ -1,16 +1,21 @@
 (kicad_symbol_lib
-	(version 20241209)
+	(version 20251024)
 	(generator "kicad_symbol_editor")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(symbol "CL05B103KO5NNNC"
+		(body_styles demorgan)
 		(pin_names
 			(offset 0.254)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "C"
 			(at 3.81 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -19,6 +24,8 @@
 		)
 		(property "Value" "10nF"
 			(at 3.81 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -27,82 +34,99 @@
 		)
 		(property "Footprint" "C_CL05B103KO5NNNC:C_CL05B103KO5NNNC"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 					(italic yes)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/41a015f3bd6eee417cc7fa790e5ff570.pdf?productCode=C318577"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 					(italic yes)
 				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "CL05B103KO5NNNC"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C318577"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(property "Description" "10nF ±10% 16V X7R 0402 ceramic capacitor"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B103KO5NNNC"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "ki_keywords" "CL05B103KO5NNNC"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "ki_fp_filters" "C_CL05B103KO5NNNC"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "LCSC Part #" "C318577"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "CL05B103KO5NNNC_1_1"
 			(polyline
 				(pts
-					(xy 2.54 0) (xy 3.4798 0)
+					(xy 2.54 0)
+					(xy 3.4798 0)
 				)
 				(stroke
 					(width 0.2032)
@@ -114,7 +138,8 @@
 			)
 			(polyline
 				(pts
-					(xy 3.4798 -1.905) (xy 3.4798 1.905)
+					(xy 3.4798 -1.905)
+					(xy 3.4798 1.905)
 				)
 				(stroke
 					(width 0.2032)
@@ -126,7 +151,8 @@
 			)
 			(polyline
 				(pts
-					(xy 4.1148 0) (xy 5.08 0)
+					(xy 4.1148 0)
+					(xy 5.08 0)
 				)
 				(stroke
 					(width 0.2032)
@@ -138,7 +164,8 @@
 			)
 			(polyline
 				(pts
-					(xy 4.1148 -1.905) (xy 4.1148 1.905)
+					(xy 4.1148 -1.905)
+					(xy 4.1148 1.905)
 				)
 				(stroke
 					(width 0.2032)
@@ -188,7 +215,8 @@
 		(symbol "CL05B103KO5NNNC_1_2"
 			(polyline
 				(pts
-					(xy -1.905 -3.4798) (xy 1.905 -3.4798)
+					(xy -1.905 -3.4798)
+					(xy 1.905 -3.4798)
 				)
 				(stroke
 					(width 0.2032)
@@ -200,7 +228,8 @@
 			)
 			(polyline
 				(pts
-					(xy -1.905 -4.1148) (xy 1.905 -4.1148)
+					(xy -1.905 -4.1148)
+					(xy 1.905 -4.1148)
 				)
 				(stroke
 					(width 0.2032)
@@ -212,7 +241,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 -3.4798)
+					(xy 0 -2.54)
+					(xy 0 -3.4798)
 				)
 				(stroke
 					(width 0.2032)
@@ -224,7 +254,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -4.1148) (xy 0 -5.08)
+					(xy 0 -4.1148)
+					(xy 0 -5.08)
 				)
 				(stroke
 					(width 0.2032)

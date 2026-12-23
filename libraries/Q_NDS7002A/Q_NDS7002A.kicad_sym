@@ -132,10 +132,35 @@
 				)
 			)
 		)
+		(property "Manufacturer" "onsemi"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "LCSC Part #" "C74715"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
 		(symbol "NDS7002A_0_1"
 			(polyline
 				(pts
-					(xy 2.54 0) (xy 4.445 0)
+					(xy 2.54 0)
+					(xy 4.445 0)
 				)
 				(stroke
 					(width 0.2032)
@@ -147,7 +172,8 @@
 			)
 			(polyline
 				(pts
-					(xy 4.572 -2.54) (xy 4.572 2.54)
+					(xy 4.572 -2.54)
+					(xy 4.572 2.54)
 				)
 				(stroke
 					(width 0.2032)
@@ -159,7 +185,8 @@
 			)
 			(polyline
 				(pts
-					(xy 5.08 2.032) (xy 6.858 2.032)
+					(xy 5.08 2.032)
+					(xy 6.858 2.032)
 				)
 				(stroke
 					(width 0.2032)
@@ -171,7 +198,8 @@
 			)
 			(polyline
 				(pts
-					(xy 5.08 1.524) (xy 5.08 2.54)
+					(xy 5.08 1.524)
+					(xy 5.08 2.54)
 				)
 				(stroke
 					(width 0.2032)
@@ -183,7 +211,8 @@
 			)
 			(polyline
 				(pts
-					(xy 5.08 -0.508) (xy 5.08 0.508)
+					(xy 5.08 -0.508)
+					(xy 5.08 0.508)
 				)
 				(stroke
 					(width 0.2032)
@@ -195,7 +224,8 @@
 			)
 			(polyline
 				(pts
-					(xy 5.08 -2.032) (xy 6.858 -2.032)
+					(xy 5.08 -2.032)
+					(xy 6.858 -2.032)
 				)
 				(stroke
 					(width 0.2032)
@@ -207,7 +237,8 @@
 			)
 			(polyline
 				(pts
-					(xy 5.08 -2.54) (xy 5.08 -1.524)
+					(xy 5.08 -2.54)
+					(xy 5.08 -1.524)
 				)
 				(stroke
 					(width 0.2032)
@@ -219,7 +250,9 @@
 			)
 			(polyline
 				(pts
-					(xy 6.35 0.508) (xy 5.08 0) (xy 6.35 -0.508)
+					(xy 6.35 0.508)
+					(xy 5.08 0)
+					(xy 6.35 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -231,7 +264,8 @@
 			)
 			(polyline
 				(pts
-					(xy 6.35 0) (xy 6.858 0)
+					(xy 6.35 0)
+					(xy 6.858 0)
 				)
 				(stroke
 					(width 0.2032)
@@ -243,7 +277,8 @@
 			)
 			(polyline
 				(pts
-					(xy 6.858 2.54) (xy 8.382 2.54)
+					(xy 6.858 2.54)
+					(xy 8.382 2.54)
 				)
 				(stroke
 					(width 0.2032)
@@ -255,7 +290,8 @@
 			)
 			(polyline
 				(pts
-					(xy 6.858 2.032) (xy 6.858 2.54)
+					(xy 6.858 2.032)
+					(xy 6.858 2.54)
 				)
 				(stroke
 					(width 0.2032)
@@ -278,7 +314,8 @@
 			)
 			(polyline
 				(pts
-					(xy 6.858 -2.54) (xy 6.858 0)
+					(xy 6.858 -2.54)
+					(xy 6.858 0)
 				)
 				(stroke
 					(width 0.2032)
@@ -290,7 +327,8 @@
 			)
 			(polyline
 				(pts
-					(xy 6.858 -2.54) (xy 8.382 -2.54)
+					(xy 6.858 -2.54)
+					(xy 8.382 -2.54)
 				)
 				(stroke
 					(width 0.2032)
@@ -324,7 +362,8 @@
 			)
 			(polyline
 				(pts
-					(xy 8.382 0.508) (xy 8.382 2.54)
+					(xy 8.382 0.508)
+					(xy 8.382 2.54)
 				)
 				(stroke
 					(width 0.2032)
@@ -336,7 +375,8 @@
 			)
 			(polyline
 				(pts
-					(xy 8.382 -2.54) (xy 8.382 -0.762)
+					(xy 8.382 -2.54)
+					(xy 8.382 -0.762)
 				)
 				(stroke
 					(width 0.2032)
@@ -348,7 +388,8 @@
 			)
 			(polyline
 				(pts
-					(xy 9.144 0.508) (xy 7.62 0.508)
+					(xy 9.144 0.508)
+					(xy 7.62 0.508)
 				)
 				(stroke
 					(width 0.2032)
@@ -360,7 +401,9 @@
 			)
 			(polyline
 				(pts
-					(xy 9.144 -0.762) (xy 7.62 -0.762) (xy 8.382 0.508)
+					(xy 9.144 -0.762)
+					(xy 7.62 -0.762)
+					(xy 8.382 0.508)
 				)
 				(stroke
 					(width 0)

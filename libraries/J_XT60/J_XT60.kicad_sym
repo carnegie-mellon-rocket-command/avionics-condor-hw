@@ -45,7 +45,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C431092.html"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -140,12 +140,24 @@
 				(justify bottom)
 			)
 		)
+		(property "LCSC Part #" "C431092"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
 		(symbol "XT60_YELLOW_0_0"
 			(rectangle
 				(start -2.54 -5.08)
 				(end 2.54 2.54)
 				(stroke
-					(width 0.127)
+					(width 0.254)
 					(type default)
 				)
 				(fill

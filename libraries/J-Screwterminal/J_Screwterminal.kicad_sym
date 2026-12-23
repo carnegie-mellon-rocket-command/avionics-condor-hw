@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "MX126-5.0-GN01-02P-CU-S-A"
+	(symbol "KF128-2.54-2P"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -18,7 +18,7 @@
 				)
 			)
 		)
-		(property "Value" "MX126-5.0"
+		(property "Value" "KF128-2.54-2P"
 			(at 0 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28,7 +28,7 @@
 				)
 			)
 		)
-		(property "Footprint" "J-Screwterminal:CONN-TH_2P-P5.00_MX126-5.0-GN01-02P-CU-S-A"
+		(property "Footprint" "J-Screwterminal:CONN-TH_P2.54_KF128-2.54-2P"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39,7 +39,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C5188434.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C474920.pdf"
 			(at 0 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61,7 +61,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "MAX(迈旭)"
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 0 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72,19 +72,8 @@
 				)
 			)
 		)
-		(property "MPN" "MX126-5.0-02P-GN01-Cu-S-A"
+		(property "MPN" "KF128-2.54-2P"
 			(at 0 -16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C5188434"
-			(at 0 -19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -105,12 +94,23 @@
 				)
 			)
 		)
-		(symbol "MX126-5.0-GN01-02P-CU-S-A_0_1"
+		(property "LCSC Part #" "C474920"
+			(at 0 -13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "KF128-2.54-2P_0_1"
 			(rectangle
 				(start -1.27 3.81)
 				(end 3.81 -3.81)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
@@ -121,11 +121,11 @@
 				(center 0 2.54)
 				(radius 0.38)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 			(pin unspecified line

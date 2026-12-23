@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20241209)
-	(generator "kicad-mcp")
-	(generator_version "9.0")
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
 	(symbol "RC1206FR-0710RL"
 		(pin_numbers
 			(hide yes)
@@ -56,6 +56,17 @@
 				)
 			)
 		)
+		(property "Description" "10R ±1% 0.25W thick film resistor 1206"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(show_name no)
@@ -68,28 +79,6 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0710RL"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C108080"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10R ±1% 0.25W thick film resistor 1206"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -122,12 +111,29 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C108080"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "RC1206FR-0710RL_0_1"
-			(rectangle
-				(start -1.016 -2.54)
-				(end 1.016 2.54)
+			(polyline
+				(pts
+					(xy 0 2.54)
+					(xy 1.016 1.905)
+					(xy -1.016 0.635)
+					(xy 1.016 -0.635)
+					(xy -1.016 -1.905)
+					(xy 0 -2.54)
+				)
 				(stroke
-					(width 0.254)
+					(width 0.2032)
 					(type default)
 				)
 				(fill

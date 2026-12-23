@@ -126,4 +126,15 @@
       (xy 0.025 1.0)
     ) (layer F.Mask) (width 0)
   )
+	(model "${KIPRJMOD}/libraries/LIS3MDL/LGA-12_L2.0-W2.0-H1.0-P0.50.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

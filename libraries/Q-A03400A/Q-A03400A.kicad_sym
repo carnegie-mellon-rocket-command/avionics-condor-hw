@@ -70,6 +70,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Alpha & Omega Semicon"
+			(at 5.08 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "ki_keywords" "N-Channel MOSFET"
 			(at 0 0 0)
 			(show_name no)
@@ -92,10 +104,23 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C20917"
+			(at 5.08 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(symbol "AO3400A_0_1"
 			(polyline
 				(pts
-					(xy 0.254 1.905) (xy 0.254 -1.905)
+					(xy 0.254 1.905)
+					(xy 0.254 -1.905)
 				)
 				(stroke
 					(width 0.254)
@@ -107,7 +132,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0.254 0) (xy -2.54 0)
+					(xy 0.254 0)
+					(xy -2.54 0)
 				)
 				(stroke
 					(width 0)
@@ -119,7 +145,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0.762 2.286) (xy 0.762 1.27)
+					(xy 0.762 2.286)
+					(xy 0.762 1.27)
 				)
 				(stroke
 					(width 0.254)
@@ -131,7 +158,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0.762 0.508) (xy 0.762 -0.508)
+					(xy 0.762 0.508)
+					(xy 0.762 -0.508)
 				)
 				(stroke
 					(width 0.254)
@@ -143,7 +171,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0.762 -1.27) (xy 0.762 -2.286)
+					(xy 0.762 -1.27)
+					(xy 0.762 -2.286)
 				)
 				(stroke
 					(width 0.254)
@@ -155,7 +184,10 @@
 			)
 			(polyline
 				(pts
-					(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					(xy 0.762 -1.778)
+					(xy 3.302 -1.778)
+					(xy 3.302 1.778)
+					(xy 0.762 1.778)
 				)
 				(stroke
 					(width 0)
@@ -167,7 +199,10 @@
 			)
 			(polyline
 				(pts
-					(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					(xy 1.016 0)
+					(xy 2.032 0.381)
+					(xy 2.032 -0.381)
+					(xy 1.016 0)
 				)
 				(stroke
 					(width 0)
@@ -185,12 +220,13 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 			(polyline
 				(pts
-					(xy 2.54 2.54) (xy 2.54 1.778)
+					(xy 2.54 2.54)
+					(xy 2.54 1.778)
 				)
 				(stroke
 					(width 0)
@@ -224,7 +260,9 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					(xy 2.54 -2.54)
+					(xy 2.54 0)
+					(xy 0.762 0)
 				)
 				(stroke
 					(width 0)
@@ -236,7 +274,8 @@
 			)
 			(polyline
 				(pts
-					(xy 2.921 0.381) (xy 3.683 0.381)
+					(xy 2.921 0.381)
+					(xy 3.683 0.381)
 				)
 				(stroke
 					(width 0)
@@ -248,14 +287,17 @@
 			)
 			(polyline
 				(pts
-					(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					(xy 3.302 0.381)
+					(xy 2.921 -0.254)
+					(xy 3.683 -0.254)
+					(xy 3.302 0.381)
 				)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)

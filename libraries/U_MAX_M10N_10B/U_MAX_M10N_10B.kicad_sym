@@ -66,6 +66,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "u-blox"
+			(at -4.318 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
 		(property "ki_locked" ""
 			(at 0 0 0)
 			(show_name no)
@@ -98,10 +110,47 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C53161691"
+			(at -4.318 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
 		(symbol "MAX-M10N-10B_0_1"
 			(polyline
 				(pts
-					(xy 7.62 5.08) (xy 7.62 -25.4)
+					(xy 7.62 5.08)
+					(xy 7.62 -25.4)
+				)
+				(stroke
+					(width 0.127)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 7.62 5.08)
+				(end 58.42 -25.4)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 7.62 -25.4)
+					(xy 58.42 -25.4)
 				)
 				(stroke
 					(width 0.127)
@@ -113,7 +162,8 @@
 			)
 			(polyline
 				(pts
-					(xy 7.62 -25.4) (xy 58.42 -25.4)
+					(xy 58.42 5.08)
+					(xy 7.62 5.08)
 				)
 				(stroke
 					(width 0.127)
@@ -125,19 +175,8 @@
 			)
 			(polyline
 				(pts
-					(xy 58.42 5.08) (xy 7.62 5.08)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 58.42 -25.4) (xy 58.42 5.08)
+					(xy 58.42 -25.4)
+					(xy 58.42 5.08)
 				)
 				(stroke
 					(width 0.127)

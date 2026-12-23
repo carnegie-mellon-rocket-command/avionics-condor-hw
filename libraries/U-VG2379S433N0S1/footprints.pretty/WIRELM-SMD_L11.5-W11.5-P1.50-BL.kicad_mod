@@ -46,9 +46,15 @@
 	(fp_line (start -5.76 -5.75) (end 5.74 -5.75) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 5.74 -5.75) (end 5.74 5.75) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 5.74 5.75) (end -5.76 5.75) (layer F.CrtYd) (width 0.05))
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/WIRELM-SMD_L11.5-W11.5-P1.50-BL.wrl"
-		(offset (xyz 0.000 0.000 0.000))
-		(scale (xyz 1 1 1))
-		(rotate (xyz 0 0 0))
+	(model "${KIPRJMOD}/libraries/U-VG2379S433N0S1/WIRELM-SMD_L11.5-W11.5-P1.50-BL.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
 	)
 )

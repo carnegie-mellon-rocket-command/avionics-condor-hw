@@ -66,6 +66,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Analog Devices"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
 		(property "ki_locked" ""
 			(at 0 0 0)
 			(show_name no)
@@ -98,10 +110,47 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C481898"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
 		(symbol "ADXL375BCCZ-RL7_0_1"
 			(polyline
 				(pts
-					(xy 7.62 7.62) (xy 7.62 -45.72)
+					(xy 7.62 7.62)
+					(xy 7.62 -45.72)
+				)
+				(stroke
+					(width 0.127)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 7.62 7.62)
+				(end 63.5 -45.72)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 7.62 -45.72)
+					(xy 63.5 -45.72)
 				)
 				(stroke
 					(width 0.127)
@@ -113,7 +162,8 @@
 			)
 			(polyline
 				(pts
-					(xy 7.62 -45.72) (xy 63.5 -45.72)
+					(xy 63.5 7.62)
+					(xy 7.62 7.62)
 				)
 				(stroke
 					(width 0.127)
@@ -125,19 +175,8 @@
 			)
 			(polyline
 				(pts
-					(xy 63.5 7.62) (xy 7.62 7.62)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 63.5 -45.72) (xy 63.5 7.62)
+					(xy 63.5 -45.72)
+					(xy 63.5 7.62)
 				)
 				(stroke
 					(width 0.127)

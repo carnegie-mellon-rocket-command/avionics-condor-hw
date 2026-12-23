@@ -83,8 +83,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2848393"
-			(at 0 -25.4 0)
+		(property "LCSC Part #" "C2848393"
+			(at 0 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -99,7 +99,7 @@
 				(start -8.89 10.16)
 				(end 8.89 -10.16)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
@@ -110,11 +110,11 @@
 				(center -7.62 8.89)
 				(radius 0.38)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 			(pin unspecified line

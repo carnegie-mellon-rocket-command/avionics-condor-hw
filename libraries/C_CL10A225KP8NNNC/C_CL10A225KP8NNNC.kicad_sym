@@ -67,6 +67,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
 		(property "ki_locked" ""
 			(at 0 0 0)
 			(show_name no)
@@ -99,10 +111,23 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C1607"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
 		(symbol "CL10A225KP8NNNC_1_1"
 			(polyline
 				(pts
-					(xy 2.54 0) (xy 3.4798 0)
+					(xy 2.54 0)
+					(xy 3.4798 0)
 				)
 				(stroke
 					(width 0.2032)
@@ -114,7 +139,8 @@
 			)
 			(polyline
 				(pts
-					(xy 3.4798 -1.905) (xy 3.4798 1.905)
+					(xy 3.4798 -1.905)
+					(xy 3.4798 1.905)
 				)
 				(stroke
 					(width 0.2032)
@@ -126,7 +152,8 @@
 			)
 			(polyline
 				(pts
-					(xy 4.1148 0) (xy 5.08 0)
+					(xy 4.1148 0)
+					(xy 5.08 0)
 				)
 				(stroke
 					(width 0.2032)
@@ -138,7 +165,8 @@
 			)
 			(polyline
 				(pts
-					(xy 4.1148 -1.905) (xy 4.1148 1.905)
+					(xy 4.1148 -1.905)
+					(xy 4.1148 1.905)
 				)
 				(stroke
 					(width 0.2032)
@@ -188,7 +216,8 @@
 		(symbol "CL10A225KP8NNNC_1_2"
 			(polyline
 				(pts
-					(xy -1.905 -3.4798) (xy 1.905 -3.4798)
+					(xy -1.905 -3.4798)
+					(xy 1.905 -3.4798)
 				)
 				(stroke
 					(width 0.2032)
@@ -200,7 +229,8 @@
 			)
 			(polyline
 				(pts
-					(xy -1.905 -4.1148) (xy 1.905 -4.1148)
+					(xy -1.905 -4.1148)
+					(xy 1.905 -4.1148)
 				)
 				(stroke
 					(width 0.2032)
@@ -212,7 +242,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 -3.4798)
+					(xy 0 -2.54)
+					(xy 0 -3.4798)
 				)
 				(stroke
 					(width 0.2032)
@@ -224,7 +255,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -4.1148) (xy 0 -5.08)
+					(xy 0 -4.1148)
+					(xy 0 -5.08)
 				)
 				(stroke
 					(width 0.2032)

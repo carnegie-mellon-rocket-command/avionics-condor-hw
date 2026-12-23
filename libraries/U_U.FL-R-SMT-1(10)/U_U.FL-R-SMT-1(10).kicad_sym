@@ -83,8 +83,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C88373"
-			(at 0 -22.86 0)
+		(property "ki_keywords" "RF Connectors / Coaxial Connectors"
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -94,8 +94,8 @@
 				)
 			)
 		)
-		(property "ki_keywords" "RF Connectors / Coaxial Connectors"
-			(at 0 0 0)
+		(property "LCSC Part #" "C88373"
+			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -110,7 +110,7 @@
 				(start -7.62 5.08)
 				(end 7.62 0)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill

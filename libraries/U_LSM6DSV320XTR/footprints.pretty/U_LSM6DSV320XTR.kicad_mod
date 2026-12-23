@@ -1057,4 +1057,15 @@
 		(uuid "955acc7d-c8a3-41f9-80a5-0d8f24625175")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/U_LSM6DSV320XTR/LGA-14_L2.5-W3.0-H0.9-P0.50.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

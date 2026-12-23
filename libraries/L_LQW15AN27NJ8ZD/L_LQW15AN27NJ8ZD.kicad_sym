@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20241209)
-	(generator "kicad-mcp")
-	(generator_version "9.0")
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
 	(symbol "LQW15AN27NJ8ZD"
 		(pin_numbers
 			(hide yes)
@@ -57,6 +57,17 @@
 				)
 			)
 		)
+		(property "Description" "27nH ±5% 680mA wirewound RF inductor, SRF 4.0GHz, 0402"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "muRata"
 			(at 0 0 0)
 			(show_name no)
@@ -79,28 +90,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2043861"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "27nH ±5% 680mA wirewound RF inductor, SRF 4.0GHz, 0402"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "ki_keywords" "inductor RF wirewound LQW15AN27NJ8ZD"
 			(at 0 0 0)
 			(show_name no)
@@ -113,6 +102,17 @@
 			)
 		)
 		(property "ki_fp_filters" "L_LQW15AN27NJ8ZD"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2043861"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

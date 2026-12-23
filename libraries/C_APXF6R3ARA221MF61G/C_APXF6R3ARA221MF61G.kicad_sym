@@ -127,11 +127,11 @@
 					(xy 2.54 0) (xy 3.048 0)
 				)
 				(stroke
-					(width 0.1524)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 			(polyline

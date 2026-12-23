@@ -95,4 +95,15 @@
 		(uuid "8a03cd79-fadf-4c81-9b59-724c470e191a")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/testpoint/TestPoint_Pad_D1.5mm.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

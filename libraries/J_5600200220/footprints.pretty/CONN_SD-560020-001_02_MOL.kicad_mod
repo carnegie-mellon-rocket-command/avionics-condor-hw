@@ -29,4 +29,15 @@
   (fp_arc (start 0.9906 -4.6736) (end 1.3716 -4.6736) (angle -180.0) (layer F.Fab) (width 0.508))
   (fp_arc (start 6.6548 -4.6736) (end 6.2738 -4.6736) (angle -180.0) (layer B.SilkS) (width 0.508))
   (fp_arc (start 6.6548 -4.6736) (end 7.0358 -4.6736) (angle -180.0) (layer B.SilkS) (width 0.508))
+	(model "${KIPRJMOD}/libraries/J_5600200220/CONN_SD-560020-001_02_MOL.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

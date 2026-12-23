@@ -386,4 +386,15 @@
 		(uuid "11388add-26b8-4086-8d3a-49b440593c87")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/U_MAX_M10N_10B/MAX_ublox_AP214.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

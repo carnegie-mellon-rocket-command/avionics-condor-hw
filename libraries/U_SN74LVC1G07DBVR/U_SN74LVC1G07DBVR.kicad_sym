@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20241209)
-	(generator "kicad-mcp")
-	(generator_version "9.0")
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
 	(symbol "SN74LVC1G07DBVR"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -50,6 +50,17 @@
 				)
 			)
 		)
+		(property "Description" "Single buffer, open-drain output, 1.65-5.5V, SOT-23-5 (DBV)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 0)
 			(show_name no)
@@ -62,28 +73,6 @@
 			)
 		)
 		(property "MPN" "SN74LVC1G07DBVR"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C7829"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single buffer, open-drain output, 1.65-5.5V, SOT-23-5 (DBV)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -116,10 +105,24 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C7829"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "SN74LVC1G07DBVR_0_1"
 			(polyline
 				(pts
-					(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
+					(xy -7.62 6.35)
+					(xy -7.62 -6.35)
+					(xy 5.08 0)
+					(xy -7.62 6.35)
 				)
 				(stroke
 					(width 0.254)
@@ -131,7 +134,8 @@
 			)
 			(polyline
 				(pts
-					(xy -3.81 -1.27) (xy -1.27 -1.27)
+					(xy -3.81 -1.27)
+					(xy -1.27 -1.27)
 				)
 				(stroke
 					(width 0.254)
@@ -143,7 +147,11 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.27) (xy -3.81 0) (xy -2.54 -1.27) (xy -1.27 0) (xy -2.54 1.27)
+					(xy -2.54 1.27)
+					(xy -3.81 0)
+					(xy -2.54 -1.27)
+					(xy -1.27 0)
+					(xy -2.54 1.27)
 				)
 				(stroke
 					(width 0.254)

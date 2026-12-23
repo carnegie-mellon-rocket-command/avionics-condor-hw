@@ -3569,6 +3569,17 @@
 					(type none)
 				)
 			)
+			(rectangle
+				(start 7.62 5.08)
+				(end 58.42 -22.86)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
 					(xy 7.62 -22.86) (xy 58.42 -22.86)

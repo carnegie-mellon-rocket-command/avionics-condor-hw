@@ -1,0 +1,6 @@
+#VRML V2.0 utf8
+# placeholder body 1.80x2.12x0.60 mm for ['U1501']
+Transform { scale 0.3937 0.3937 0.3937 children [
+Transform { translation 0.0000 -0.0000 0.3000 children [
+Shape { appearance Appearance { material Material { diffuseColor 0.15 0.15 0.15 } }
+geometry Box { size 1.7960 2.1160 0.6000 } } ] } ] }

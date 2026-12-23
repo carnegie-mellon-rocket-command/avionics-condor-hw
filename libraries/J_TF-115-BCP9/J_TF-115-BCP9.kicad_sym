@@ -110,7 +110,7 @@
 				(start -7.62 17.78)
 				(end 10.16 -17.78)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
@@ -121,11 +121,11 @@
 				(center -6.35 16.51)
 				(radius 0.38)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 			(pin passive line

@@ -13,8 +13,8 @@
 	)
 	(lib_symbols)
 	(rectangle
-		(start 213.36 25.4)
-		(end 271.78 154.94)
+		(start 208.28 25.4)
+		(end 271.78 125.73)
 		(stroke
 			(width 0)
 			(type default)
@@ -26,7 +26,7 @@
 	)
 	(rectangle
 		(start 25.4 25.4)
-		(end 83.82 176.53)
+		(end 88.9 158.75)
 		(stroke
 			(width 0)
 			(type default)
@@ -51,7 +51,7 @@
 	)
 	(text "Interfaces"
 		(exclude_from_sim no)
-		(at 214.63 28.194 0)
+		(at 209.55 28.194 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -63,8 +63,8 @@
 		(uuid "88f54ce9-69a8-4144-a253-9c789f87d6a7")
 	)
 	(sheet
-		(at 217.17 34.29)
-		(size 50.8 31.75)
+		(at 212.09 34.29)
+		(size 55.88 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -79,7 +79,7 @@
 		)
 		(uuid "09ed57fe-d75d-4ac2-9ba5-8ebed7c830bc")
 		(property "Sheetname" "USB"
-			(at 217.17 33.5784 0)
+			(at 212.09 33.5784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -90,7 +90,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/usb_condor.kicad_sch"
-			(at 217.17 66.6246 0)
+			(at 212.09 55.2146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -110,7 +110,7 @@
 	)
 	(sheet
 		(at 29.21 34.29)
-		(size 50.8 16.51)
+		(size 55.88 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -124,7 +124,7 @@
 			(color 0 255 0 0.25)
 		)
 		(uuid "0a2ef9d1-01fa-4ebe-bda6-b281c88e5853")
-		(property "Sheetname" "IMU LSM6DSV320X"
+		(property "Sheetname" "IMU"
 			(at 29.21 33.5784 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -135,8 +135,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "schematics/imu_LSM6DSV320X_condor.kicad_sch"
-			(at 29.21 51.3846 0)
+		(property "Sheetfile" "schematics/imu_condor.kicad_sch"
+			(at 29.21 55.2146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -155,54 +155,8 @@
 		)
 	)
 	(sheet
-		(at 168.91 25.4)
-		(size 39.37 22.86)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 255 0.2509803922)
-		)
-		(uuid "2d2725ac-4475-4a11-8c41-701c9a2a521a")
-		(property "Sheetname" "BuckBoost"
-			(at 168.91 24.6884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "schematics/converter_condor.kicad_sch"
-			(at 168.91 48.8446 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Condor"
-				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
-					(page "15")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 87.63 25.4)
-		(size 39.37 22.86)
+		(at 101.6 34.29)
+		(size 93.98 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -217,7 +171,7 @@
 		)
 		(uuid "2d2df43c-d855-4dff-80de-ddb512f0975e")
 		(property "Sheetname" "Power"
-			(at 87.63 24.6884 0)
+			(at 101.6 33.5784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -228,7 +182,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/power_condor.kicad_sch"
-			(at 87.63 48.8446 0)
+			(at 101.6 55.2146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -247,54 +201,8 @@
 		)
 	)
 	(sheet
-		(at 129.54 25.4)
-		(size 36.83 22.86)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 255 0.2509803922)
-		)
-		(uuid "3293959d-cfda-426c-8afa-03c1c61701f1")
-		(property "Sheetname" "STM32 Power"
-			(at 129.54 24.6884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "schematics/stm_power.kicad_sch"
-			(at 129.54 48.8446 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Condor"
-				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
-					(page "14")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 29.21 154.94)
-		(size 50.8 16.51)
+		(at 29.21 133.35)
+		(size 55.88 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -309,7 +217,7 @@
 		)
 		(uuid "4c665f37-224e-4c8e-ad56-2645428a4b9e")
 		(property "Sheetname" "GPS"
-			(at 29.21 154.2284 0)
+			(at 29.21 132.6384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -320,7 +228,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/gps_condor.kicad_sch"
-			(at 29.21 172.0346 0)
+			(at 29.21 154.2746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -339,8 +247,8 @@
 		)
 	)
 	(sheet
-		(at 217.17 76.2)
-		(size 50.8 31.75)
+		(at 212.09 67.31)
+		(size 55.88 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -355,7 +263,7 @@
 		)
 		(uuid "57a4e470-3dc4-4e26-beb8-4c6c4d3cb769")
 		(property "Sheetname" "Storage"
-			(at 217.17 75.4884 0)
+			(at 212.09 66.5984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -366,7 +274,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/storage_condor.kicad_sch"
-			(at 217.17 108.5346 0)
+			(at 212.09 88.2346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -385,8 +293,8 @@
 		)
 	)
 	(sheet
-		(at 217.17 118.11)
-		(size 50.8 31.75)
+		(at 212.09 100.33)
+		(size 55.88 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -401,7 +309,7 @@
 		)
 		(uuid "5c93a936-3cff-4f1f-94db-807a3003df75")
 		(property "Sheetname" "RF"
-			(at 217.17 117.3984 0)
+			(at 212.09 99.6184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -412,7 +320,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/rf_condor.kicad_sch"
-			(at 217.17 150.4446 0)
+			(at 212.09 121.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -431,8 +339,8 @@
 		)
 	)
 	(sheet
-		(at 93.98 57.15)
-		(size 109.22 66.04)
+		(at 101.6 67.31)
+		(size 93.98 53.34)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -447,7 +355,7 @@
 		)
 		(uuid "8f1778f3-bd19-480b-9779-2f0757c2265b")
 		(property "Sheetname" "MCU"
-			(at 93.98 56.4384 0)
+			(at 101.6 66.5984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -458,7 +366,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/mcu_condor.kicad_sch"
-			(at 93.98 123.7746 0)
+			(at 101.6 121.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -477,8 +385,8 @@
 		)
 	)
 	(sheet
-		(at 29.21 106.68)
-		(size 50.8 16.51)
+		(at 29.21 67.31)
+		(size 55.88 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -493,7 +401,7 @@
 		)
 		(uuid "9e78c2f4-a213-4c4f-921f-e1db8d5f504c")
 		(property "Sheetname" "Barometer"
-			(at 29.21 105.9684 0)
+			(at 29.21 66.5984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -504,7 +412,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/barometer_condor.kicad_sch"
-			(at 29.21 123.7746 0)
+			(at 29.21 88.2346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -523,54 +431,8 @@
 		)
 	)
 	(sheet
-		(at 29.21 58.42)
-		(size 50.8 16.51)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 255 0 0.25)
-		)
-		(uuid "b0cac369-a40e-410e-881d-5538a03f6094")
-		(property "Sheetname" "IMU BMI088"
-			(at 29.21 57.7084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "schematics/imu_BMI088_condor.kicad_sch"
-			(at 29.21 75.5146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Condor"
-				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
-					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 29.21 130.81)
-		(size 50.8 16.51)
+		(at 29.21 100.33)
+		(size 55.88 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -585,7 +447,7 @@
 		)
 		(uuid "ba7a89e9-dc0f-4a03-96d7-3315f9030d9f")
 		(property "Sheetname" "Magnetometer"
-			(at 29.21 130.0984 0)
+			(at 29.21 99.6184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -596,7 +458,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/magnetometer_condor.kicad_sch"
-			(at 29.21 147.9046 0)
+			(at 29.21 121.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -615,8 +477,8 @@
 		)
 	)
 	(sheet
-		(at 93.98 133.35)
-		(size 72.39 43.18)
+		(at 101.6 132.08)
+		(size 93.98 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -631,7 +493,7 @@
 		)
 		(uuid "bae38806-aa30-4cfb-a989-d69003fc2427")
 		(property "Sheetname" "Pyros"
-			(at 93.98 132.6384 0)
+			(at 101.6 131.3684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -642,7 +504,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/pyros_condor.kicad_sch"
-			(at 93.98 177.1146 0)
+			(at 101.6 153.0046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -656,52 +518,6 @@
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
 					(page "3")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 29.21 82.55)
-		(size 50.8 16.51)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 255 0 0.25)
-		)
-		(uuid "dbe9459c-dd4a-4f27-b50d-45cdaa1db3a3")
-		(property "Sheetname" "IMU ADXL375"
-			(at 29.21 81.8384 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "schematics/imu_ADXL375_condor.kicad_sch"
-			(at 29.21 99.6446 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Condor"
-				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c"
-					(page "7")
 				)
 			)
 		)

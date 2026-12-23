@@ -165,10 +165,23 @@
 				(justify bottom)
 			)
 		)
+		(property "LCSC Part #" "C4748717"
+			(at -35.306 28.956 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
 		(symbol "SI2333-HXY_0_0"
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 2.54)
+					(xy 0 -2.54)
+					(xy 0 2.54)
 				)
 				(stroke
 					(width 0.254)
@@ -180,7 +193,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0.762 2.54) (xy 0.762 3.175)
+					(xy 0.762 2.54)
+					(xy 0.762 3.175)
 				)
 				(stroke
 					(width 0.254)
@@ -192,7 +206,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0.762 1.905) (xy 0.762 2.54)
+					(xy 0.762 1.905)
+					(xy 0.762 2.54)
 				)
 				(stroke
 					(width 0.254)
@@ -204,7 +219,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0.762 0) (xy 0.762 0.762)
+					(xy 0.762 0)
+					(xy 0.762 0.762)
 				)
 				(stroke
 					(width 0.254)
@@ -216,7 +232,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0.762 0) (xy 2.54 0)
+					(xy 0.762 0)
+					(xy 2.54 0)
 				)
 				(stroke
 					(width 0.1524)
@@ -228,7 +245,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0.762 -0.762) (xy 0.762 0)
+					(xy 0.762 -0.762)
+					(xy 0.762 0)
 				)
 				(stroke
 					(width 0.254)
@@ -240,7 +258,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0.762 -2.54) (xy 0.762 -1.905)
+					(xy 0.762 -2.54)
+					(xy 0.762 -1.905)
 				)
 				(stroke
 					(width 0.254)
@@ -252,7 +271,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0.762 -2.54) (xy 3.81 -2.54)
+					(xy 0.762 -2.54)
+					(xy 3.81 -2.54)
 				)
 				(stroke
 					(width 0.1524)
@@ -264,7 +284,8 @@
 			)
 			(polyline
 				(pts
-					(xy 0.762 -3.175) (xy 0.762 -2.54)
+					(xy 0.762 -3.175)
+					(xy 0.762 -2.54)
 				)
 				(stroke
 					(width 0.254)
@@ -276,7 +297,8 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 2.54) (xy 0.762 2.54)
+					(xy 2.54 2.54)
+					(xy 0.762 2.54)
 				)
 				(stroke
 					(width 0.1524)
@@ -288,7 +310,8 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 2.54) (xy 3.81 2.54)
+					(xy 2.54 2.54)
+					(xy 3.81 2.54)
 				)
 				(stroke
 					(width 0.1524)
@@ -311,7 +334,8 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 0) (xy 2.54 2.54)
+					(xy 2.54 0)
+					(xy 2.54 2.54)
 				)
 				(stroke
 					(width 0.1524)
@@ -323,7 +347,10 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 0) (xy 1.524 0.762) (xy 1.524 -0.762) (xy 2.54 0)
+					(xy 2.54 0)
+					(xy 1.524 0.762)
+					(xy 1.524 -0.762)
+					(xy 2.54 0)
 				)
 				(stroke
 					(width 0.1524)
@@ -337,16 +364,17 @@
 				(center 2.54 -2.54)
 				(radius 0.3592)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 			(polyline
 				(pts
-					(xy 3.048 0.762) (xy 3.302 0.508)
+					(xy 3.048 0.762)
+					(xy 3.302 0.508)
 				)
 				(stroke
 					(width 0.1524)
@@ -358,7 +386,8 @@
 			)
 			(polyline
 				(pts
-					(xy 3.302 0.508) (xy 3.81 0.508)
+					(xy 3.302 0.508)
+					(xy 3.81 0.508)
 				)
 				(stroke
 					(width 0.1524)
@@ -370,7 +399,8 @@
 			)
 			(polyline
 				(pts
-					(xy 3.81 0.508) (xy 3.81 2.54)
+					(xy 3.81 0.508)
+					(xy 3.81 2.54)
 				)
 				(stroke
 					(width 0.1524)
@@ -382,7 +412,8 @@
 			)
 			(polyline
 				(pts
-					(xy 3.81 0.508) (xy 4.318 0.508)
+					(xy 3.81 0.508)
+					(xy 4.318 0.508)
 				)
 				(stroke
 					(width 0.1524)
@@ -394,7 +425,10 @@
 			)
 			(polyline
 				(pts
-					(xy 3.81 0.508) (xy 4.318 -0.254) (xy 3.302 -0.254) (xy 3.81 0.508)
+					(xy 3.81 0.508)
+					(xy 4.318 -0.254)
+					(xy 3.302 -0.254)
+					(xy 3.81 0.508)
 				)
 				(stroke
 					(width 0.1524)
@@ -406,7 +440,8 @@
 			)
 			(polyline
 				(pts
-					(xy 3.81 -2.54) (xy 3.81 0.508)
+					(xy 3.81 -2.54)
+					(xy 3.81 0.508)
 				)
 				(stroke
 					(width 0.1524)
@@ -418,7 +453,8 @@
 			)
 			(polyline
 				(pts
-					(xy 4.318 0.508) (xy 4.572 0.254)
+					(xy 4.318 0.508)
+					(xy 4.572 0.254)
 				)
 				(stroke
 					(width 0.1524)

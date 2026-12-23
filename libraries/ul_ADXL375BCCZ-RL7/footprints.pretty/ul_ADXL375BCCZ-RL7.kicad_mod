@@ -130,4 +130,15 @@
   (pad "12" smd rect (at 1.370901 -1.2 90) (size 0.4492 1.1178) (layers "F.Cu" "F.Paste" "F.Mask"))
   (pad "13" smd rect (at 1.370901 -1.999999 90) (size 0.4492 1.1178) (layers "F.Cu" "F.Paste" "F.Mask"))
   (pad "14" smd rect (at 0 -1.718498) (size 0.5 0.813) (layers "F.Cu" "F.Paste" "F.Mask"))
+	(model "${KIPRJMOD}/libraries/ul_ADXL375BCCZ-RL7/LGA-14_L3.0-W5.0-H1.0-P0.80.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
