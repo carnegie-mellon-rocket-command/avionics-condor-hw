@@ -96,6 +96,17 @@
 					)
 				)
 			)
+			(property "LCSC Part #" "C318577"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "CL05B103KO5NNNC"
 				(at 0 0 0)
 				(show_name no)
@@ -118,22 +129,10 @@
 					)
 				)
 			)
-			(property "LCSC Part #" "C318577"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "CL05B103KO5NNNC_1_1"
 				(polyline
 					(pts
-						(xy 2.54 0)
-						(xy 3.4798 0)
+						(xy 2.54 0) (xy 3.4798 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -145,8 +144,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.4798 -1.905)
-						(xy 3.4798 1.905)
+						(xy 3.4798 -1.905) (xy 3.4798 1.905)
 					)
 					(stroke
 						(width 0.2032)
@@ -158,8 +156,7 @@
 				)
 				(polyline
 					(pts
-						(xy 4.1148 0)
-						(xy 5.08 0)
+						(xy 4.1148 0) (xy 5.08 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -171,8 +168,7 @@
 				)
 				(polyline
 					(pts
-						(xy 4.1148 -1.905)
-						(xy 4.1148 1.905)
+						(xy 4.1148 -1.905) (xy 4.1148 1.905)
 					)
 					(stroke
 						(width 0.2032)
@@ -222,8 +218,7 @@
 			(symbol "CL05B103KO5NNNC_1_2"
 				(polyline
 					(pts
-						(xy -1.905 -3.4798)
-						(xy 1.905 -3.4798)
+						(xy -1.905 -3.4798) (xy 1.905 -3.4798)
 					)
 					(stroke
 						(width 0.2032)
@@ -235,8 +230,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.905 -4.1148)
-						(xy 1.905 -4.1148)
+						(xy -1.905 -4.1148) (xy 1.905 -4.1148)
 					)
 					(stroke
 						(width 0.2032)
@@ -248,8 +242,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -3.4798)
+						(xy 0 -2.54) (xy 0 -3.4798)
 					)
 					(stroke
 						(width 0.2032)
@@ -261,8 +254,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -4.1148)
-						(xy 0 -5.08)
+						(xy 0 -4.1148) (xy 0 -5.08)
 					)
 					(stroke
 						(width 0.2032)
@@ -388,6 +380,18 @@
 					)
 				)
 			)
+			(property "LCSC Part #" "C408132"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
 			(property "ki_locked" ""
 				(at 0 0 0)
 				(show_name no)
@@ -420,23 +424,10 @@
 					)
 				)
 			)
-			(property "LCSC Part #" "C408132"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
 			(symbol "GRM155R61A106ME11D_1_1"
 				(polyline
 					(pts
-						(xy 2.54 0)
-						(xy 3.4798 0)
+						(xy 2.54 0) (xy 3.4798 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -448,8 +439,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.4798 -1.905)
-						(xy 3.4798 1.905)
+						(xy 3.4798 -1.905) (xy 3.4798 1.905)
 					)
 					(stroke
 						(width 0.2032)
@@ -461,8 +451,7 @@
 				)
 				(polyline
 					(pts
-						(xy 4.1148 0)
-						(xy 5.08 0)
+						(xy 4.1148 0) (xy 5.08 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -474,8 +463,7 @@
 				)
 				(polyline
 					(pts
-						(xy 4.1148 -1.905)
-						(xy 4.1148 1.905)
+						(xy 4.1148 -1.905) (xy 4.1148 1.905)
 					)
 					(stroke
 						(width 0.2032)
@@ -525,8 +513,7 @@
 			(symbol "GRM155R61A106ME11D_1_2"
 				(polyline
 					(pts
-						(xy -1.905 -3.4798)
-						(xy 1.905 -3.4798)
+						(xy -1.905 -3.4798) (xy 1.905 -3.4798)
 					)
 					(stroke
 						(width 0.2032)
@@ -538,8 +525,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.905 -4.1148)
-						(xy 1.905 -4.1148)
+						(xy -1.905 -4.1148) (xy 1.905 -4.1148)
 					)
 					(stroke
 						(width 0.2032)
@@ -551,8 +537,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -3.4798)
+						(xy 0 -2.54) (xy 0 -3.4798)
 					)
 					(stroke
 						(width 0.2032)
@@ -564,8 +549,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -4.1148)
-						(xy 0 -5.08)
+						(xy 0 -4.1148) (xy 0 -5.08)
 					)
 					(stroke
 						(width 0.2032)
@@ -691,6 +675,18 @@
 					)
 				)
 			)
+			(property "LCSC Part #" "C71629"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
 			(property "ki_locked" ""
 				(at 0 0 0)
 				(show_name no)
@@ -723,23 +719,10 @@
 					)
 				)
 			)
-			(property "LCSC Part #" "C71629"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
 			(symbol "GRM155R71C104KA88D_1_1"
 				(polyline
 					(pts
-						(xy 2.54 0)
-						(xy 3.4798 0)
+						(xy 2.54 0) (xy 3.4798 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -751,8 +734,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.4798 -1.905)
-						(xy 3.4798 1.905)
+						(xy 3.4798 -1.905) (xy 3.4798 1.905)
 					)
 					(stroke
 						(width 0.2032)
@@ -764,8 +746,7 @@
 				)
 				(polyline
 					(pts
-						(xy 4.1148 0)
-						(xy 5.08 0)
+						(xy 4.1148 0) (xy 5.08 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -777,8 +758,7 @@
 				)
 				(polyline
 					(pts
-						(xy 4.1148 -1.905)
-						(xy 4.1148 1.905)
+						(xy 4.1148 -1.905) (xy 4.1148 1.905)
 					)
 					(stroke
 						(width 0.2032)
@@ -828,8 +808,7 @@
 			(symbol "GRM155R71C104KA88D_1_2"
 				(polyline
 					(pts
-						(xy -1.905 -3.4798)
-						(xy 1.905 -3.4798)
+						(xy -1.905 -3.4798) (xy 1.905 -3.4798)
 					)
 					(stroke
 						(width 0.2032)
@@ -841,8 +820,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.905 -4.1148)
-						(xy 1.905 -4.1148)
+						(xy -1.905 -4.1148) (xy 1.905 -4.1148)
 					)
 					(stroke
 						(width 0.2032)
@@ -854,8 +832,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -3.4798)
+						(xy 0 -2.54) (xy 0 -3.4798)
 					)
 					(stroke
 						(width 0.2032)
@@ -867,8 +844,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -4.1148)
-						(xy 0 -5.08)
+						(xy 0 -4.1148) (xy 0 -5.08)
 					)
 					(stroke
 						(width 0.2032)
@@ -900,6 +876,225 @@
 					(at 0 -7.62 90)
 					(length 2.54)
 					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "J_132289:132289"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0.254 3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "132289"
+				(at 2.921 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "J_132289:J_132289"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.amphenolrf.com/library/download/link/link_id/595984/parent/132289/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "SMA end-launch PCB jack, 50 Ohm, 0.062in board, gold"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Amphenol RF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "132289"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part #" "C3172723"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "SMA coaxial end-launch jack 132289"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "J_132289"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "132289_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.778 0)
+					(mid 0.222 -1.8079)
+					(end -1.778 -0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.778 0.508)
+					(mid 0.2221 1.8084)
+					(end 1.778 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "132289_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "In"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "Ext"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -994,6 +1189,18 @@
 					)
 				)
 			)
+			(property "LCSC Part #" "C125102"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
 			(property "ki_locked" ""
 				(at 0 0 0)
 				(show_name no)
@@ -1026,23 +1233,10 @@
 					)
 				)
 			)
-			(property "LCSC Part #" "C125102"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
 			(symbol "LTST-C193KGKT-5A_1_1"
 				(polyline
 					(pts
-						(xy 2.54 0)
-						(xy 3.4798 0)
+						(xy 2.54 0) (xy 3.4798 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -1054,8 +1248,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.175 0)
-						(xy 3.81 0)
+						(xy 3.175 0) (xy 3.81 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -1067,8 +1260,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.81 1.905)
-						(xy 3.81 -1.905)
+						(xy 3.81 1.905) (xy 3.81 -1.905)
 					)
 					(stroke
 						(width 0.2032)
@@ -1080,8 +1272,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.81 -1.905)
-						(xy 6.35 0)
+						(xy 3.81 -1.905) (xy 6.35 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -1093,8 +1284,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.08 3.175)
-						(xy 6.35 4.445)
+						(xy 5.08 3.175) (xy 6.35 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -1106,8 +1296,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.35 4.445)
-						(xy 6.985 3.81)
+						(xy 6.35 4.445) (xy 6.985 3.81)
 					)
 					(stroke
 						(width 0.2032)
@@ -1119,8 +1308,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.35 0)
-						(xy 3.81 1.905)
+						(xy 6.35 0) (xy 3.81 1.905)
 					)
 					(stroke
 						(width 0.2032)
@@ -1132,8 +1320,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.35 0)
-						(xy 7.62 0)
+						(xy 6.35 0) (xy 7.62 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -1145,8 +1332,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.35 -1.905)
-						(xy 6.35 1.905)
+						(xy 6.35 -1.905) (xy 6.35 1.905)
 					)
 					(stroke
 						(width 0.2032)
@@ -1158,8 +1344,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.985 3.81)
-						(xy 8.255 5.08)
+						(xy 6.985 3.81) (xy 8.255 5.08)
 					)
 					(stroke
 						(width 0.2032)
@@ -1171,8 +1356,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.985 2.54)
-						(xy 8.255 3.81)
+						(xy 6.985 2.54) (xy 8.255 3.81)
 					)
 					(stroke
 						(width 0.2032)
@@ -1184,8 +1368,7 @@
 				)
 				(polyline
 					(pts
-						(xy 7.62 5.08)
-						(xy 8.255 4.445)
+						(xy 7.62 5.08) (xy 8.255 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -1197,8 +1380,7 @@
 				)
 				(polyline
 					(pts
-						(xy 8.255 5.08)
-						(xy 7.62 5.08)
+						(xy 8.255 5.08) (xy 7.62 5.08)
 					)
 					(stroke
 						(width 0.2032)
@@ -1210,8 +1392,7 @@
 				)
 				(polyline
 					(pts
-						(xy 8.255 4.445)
-						(xy 8.255 5.08)
+						(xy 8.255 4.445) (xy 8.255 5.08)
 					)
 					(stroke
 						(width 0.2032)
@@ -1223,8 +1404,7 @@
 				)
 				(polyline
 					(pts
-						(xy 8.255 3.81)
-						(xy 8.89 3.175)
+						(xy 8.255 3.81) (xy 8.89 3.175)
 					)
 					(stroke
 						(width 0.2032)
@@ -1236,8 +1416,7 @@
 				)
 				(polyline
 					(pts
-						(xy 8.89 3.175)
-						(xy 10.16 4.445)
+						(xy 8.89 3.175) (xy 10.16 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -1249,8 +1428,7 @@
 				)
 				(polyline
 					(pts
-						(xy 9.525 4.445)
-						(xy 10.16 3.81)
+						(xy 9.525 4.445) (xy 10.16 3.81)
 					)
 					(stroke
 						(width 0.2032)
@@ -1262,8 +1440,7 @@
 				)
 				(polyline
 					(pts
-						(xy 10.16 4.445)
-						(xy 9.525 4.445)
+						(xy 10.16 4.445) (xy 9.525 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -1275,8 +1452,7 @@
 				)
 				(polyline
 					(pts
-						(xy 10.16 3.81)
-						(xy 10.16 4.445)
+						(xy 10.16 3.81) (xy 10.16 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -1326,8 +1502,7 @@
 			(symbol "LTST-C193KGKT-5A_1_2"
 				(polyline
 					(pts
-						(xy -5.08 8.255)
-						(xy -5.08 7.62)
+						(xy -5.08 8.255) (xy -5.08 7.62)
 					)
 					(stroke
 						(width 0.2032)
@@ -1339,8 +1514,7 @@
 				)
 				(polyline
 					(pts
-						(xy -5.08 7.62)
-						(xy -4.445 8.255)
+						(xy -5.08 7.62) (xy -4.445 8.255)
 					)
 					(stroke
 						(width 0.2032)
@@ -1352,8 +1526,7 @@
 				)
 				(polyline
 					(pts
-						(xy -4.445 10.16)
-						(xy -4.445 9.525)
+						(xy -4.445 10.16) (xy -4.445 9.525)
 					)
 					(stroke
 						(width 0.2032)
@@ -1365,8 +1538,7 @@
 				)
 				(polyline
 					(pts
-						(xy -4.445 9.525)
-						(xy -3.81 10.16)
+						(xy -4.445 9.525) (xy -3.81 10.16)
 					)
 					(stroke
 						(width 0.2032)
@@ -1378,8 +1550,7 @@
 				)
 				(polyline
 					(pts
-						(xy -4.445 8.255)
-						(xy -5.08 8.255)
+						(xy -4.445 8.255) (xy -5.08 8.255)
 					)
 					(stroke
 						(width 0.2032)
@@ -1391,8 +1562,7 @@
 				)
 				(polyline
 					(pts
-						(xy -4.445 6.35)
-						(xy -3.81 6.985)
+						(xy -4.445 6.35) (xy -3.81 6.985)
 					)
 					(stroke
 						(width 0.2032)
@@ -1404,8 +1574,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.81 10.16)
-						(xy -4.445 10.16)
+						(xy -3.81 10.16) (xy -4.445 10.16)
 					)
 					(stroke
 						(width 0.2032)
@@ -1417,8 +1586,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.81 8.255)
-						(xy -3.175 8.89)
+						(xy -3.81 8.255) (xy -3.175 8.89)
 					)
 					(stroke
 						(width 0.2032)
@@ -1430,8 +1598,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.81 6.985)
-						(xy -5.08 8.255)
+						(xy -3.81 6.985) (xy -5.08 8.255)
 					)
 					(stroke
 						(width 0.2032)
@@ -1443,8 +1610,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.175 8.89)
-						(xy -4.445 10.16)
+						(xy -3.175 8.89) (xy -4.445 10.16)
 					)
 					(stroke
 						(width 0.2032)
@@ -1456,8 +1622,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.175 5.08)
-						(xy -4.445 6.35)
+						(xy -3.175 5.08) (xy -4.445 6.35)
 					)
 					(stroke
 						(width 0.2032)
@@ -1469,8 +1634,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 6.985)
-						(xy -3.81 8.255)
+						(xy -2.54 6.985) (xy -3.81 8.255)
 					)
 					(stroke
 						(width 0.2032)
@@ -1482,8 +1646,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.905 3.81)
-						(xy 1.905 3.81)
+						(xy -1.905 3.81) (xy 1.905 3.81)
 					)
 					(stroke
 						(width 0.2032)
@@ -1495,8 +1658,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 6.35)
-						(xy -1.905 3.81)
+						(xy 0 6.35) (xy -1.905 3.81)
 					)
 					(stroke
 						(width 0.2032)
@@ -1508,8 +1670,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 6.35)
-						(xy 0 7.62)
+						(xy 0 6.35) (xy 0 7.62)
 					)
 					(stroke
 						(width 0.2032)
@@ -1521,8 +1682,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 3.175)
-						(xy 0 3.81)
+						(xy 0 3.175) (xy 0 3.81)
 					)
 					(stroke
 						(width 0.2032)
@@ -1534,8 +1694,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 3.4798)
+						(xy 0 2.54) (xy 0 3.4798)
 					)
 					(stroke
 						(width 0.2032)
@@ -1547,8 +1706,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.905 6.35)
-						(xy -1.905 6.35)
+						(xy 1.905 6.35) (xy -1.905 6.35)
 					)
 					(stroke
 						(width 0.2032)
@@ -1560,8 +1718,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.905 3.81)
-						(xy 0 6.35)
+						(xy 1.905 3.81) (xy 0 6.35)
 					)
 					(stroke
 						(width 0.2032)
@@ -1687,6 +1844,18 @@
 					)
 				)
 			)
+			(property "LCSC Part #" "C125103"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
 			(property "ki_locked" ""
 				(at 0 0 0)
 				(show_name no)
@@ -1719,23 +1888,10 @@
 					)
 				)
 			)
-			(property "LCSC Part #" "C125103"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
 			(symbol "LTST-C193TBKT-5A_1_1"
 				(polyline
 					(pts
-						(xy 2.54 0)
-						(xy 3.4798 0)
+						(xy 2.54 0) (xy 3.4798 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -1747,8 +1903,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.175 0)
-						(xy 3.81 0)
+						(xy 3.175 0) (xy 3.81 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -1760,8 +1915,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.81 1.905)
-						(xy 3.81 -1.905)
+						(xy 3.81 1.905) (xy 3.81 -1.905)
 					)
 					(stroke
 						(width 0.2032)
@@ -1773,8 +1927,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.81 -1.905)
-						(xy 6.35 0)
+						(xy 3.81 -1.905) (xy 6.35 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -1786,8 +1939,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.08 3.175)
-						(xy 6.35 4.445)
+						(xy 5.08 3.175) (xy 6.35 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -1799,8 +1951,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.35 4.445)
-						(xy 6.985 3.81)
+						(xy 6.35 4.445) (xy 6.985 3.81)
 					)
 					(stroke
 						(width 0.2032)
@@ -1812,8 +1963,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.35 0)
-						(xy 3.81 1.905)
+						(xy 6.35 0) (xy 3.81 1.905)
 					)
 					(stroke
 						(width 0.2032)
@@ -1825,8 +1975,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.35 0)
-						(xy 7.62 0)
+						(xy 6.35 0) (xy 7.62 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -1838,8 +1987,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.35 -1.905)
-						(xy 6.35 1.905)
+						(xy 6.35 -1.905) (xy 6.35 1.905)
 					)
 					(stroke
 						(width 0.2032)
@@ -1851,8 +1999,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.985 3.81)
-						(xy 8.255 5.08)
+						(xy 6.985 3.81) (xy 8.255 5.08)
 					)
 					(stroke
 						(width 0.2032)
@@ -1864,8 +2011,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.985 2.54)
-						(xy 8.255 3.81)
+						(xy 6.985 2.54) (xy 8.255 3.81)
 					)
 					(stroke
 						(width 0.2032)
@@ -1877,8 +2023,7 @@
 				)
 				(polyline
 					(pts
-						(xy 7.62 5.08)
-						(xy 8.255 4.445)
+						(xy 7.62 5.08) (xy 8.255 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -1890,8 +2035,7 @@
 				)
 				(polyline
 					(pts
-						(xy 8.255 5.08)
-						(xy 7.62 5.08)
+						(xy 8.255 5.08) (xy 7.62 5.08)
 					)
 					(stroke
 						(width 0.2032)
@@ -1903,8 +2047,7 @@
 				)
 				(polyline
 					(pts
-						(xy 8.255 4.445)
-						(xy 8.255 5.08)
+						(xy 8.255 4.445) (xy 8.255 5.08)
 					)
 					(stroke
 						(width 0.2032)
@@ -1916,8 +2059,7 @@
 				)
 				(polyline
 					(pts
-						(xy 8.255 3.81)
-						(xy 8.89 3.175)
+						(xy 8.255 3.81) (xy 8.89 3.175)
 					)
 					(stroke
 						(width 0.2032)
@@ -1929,8 +2071,7 @@
 				)
 				(polyline
 					(pts
-						(xy 8.89 3.175)
-						(xy 10.16 4.445)
+						(xy 8.89 3.175) (xy 10.16 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -1942,8 +2083,7 @@
 				)
 				(polyline
 					(pts
-						(xy 9.525 4.445)
-						(xy 10.16 3.81)
+						(xy 9.525 4.445) (xy 10.16 3.81)
 					)
 					(stroke
 						(width 0.2032)
@@ -1955,8 +2095,7 @@
 				)
 				(polyline
 					(pts
-						(xy 10.16 4.445)
-						(xy 9.525 4.445)
+						(xy 10.16 4.445) (xy 9.525 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -1968,8 +2107,7 @@
 				)
 				(polyline
 					(pts
-						(xy 10.16 3.81)
-						(xy 10.16 4.445)
+						(xy 10.16 3.81) (xy 10.16 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -2019,8 +2157,7 @@
 			(symbol "LTST-C193TBKT-5A_1_2"
 				(polyline
 					(pts
-						(xy -5.08 8.255)
-						(xy -5.08 7.62)
+						(xy -5.08 8.255) (xy -5.08 7.62)
 					)
 					(stroke
 						(width 0.2032)
@@ -2032,8 +2169,7 @@
 				)
 				(polyline
 					(pts
-						(xy -5.08 7.62)
-						(xy -4.445 8.255)
+						(xy -5.08 7.62) (xy -4.445 8.255)
 					)
 					(stroke
 						(width 0.2032)
@@ -2045,8 +2181,7 @@
 				)
 				(polyline
 					(pts
-						(xy -4.445 10.16)
-						(xy -4.445 9.525)
+						(xy -4.445 10.16) (xy -4.445 9.525)
 					)
 					(stroke
 						(width 0.2032)
@@ -2058,8 +2193,7 @@
 				)
 				(polyline
 					(pts
-						(xy -4.445 9.525)
-						(xy -3.81 10.16)
+						(xy -4.445 9.525) (xy -3.81 10.16)
 					)
 					(stroke
 						(width 0.2032)
@@ -2071,8 +2205,7 @@
 				)
 				(polyline
 					(pts
-						(xy -4.445 8.255)
-						(xy -5.08 8.255)
+						(xy -4.445 8.255) (xy -5.08 8.255)
 					)
 					(stroke
 						(width 0.2032)
@@ -2084,8 +2217,7 @@
 				)
 				(polyline
 					(pts
-						(xy -4.445 6.35)
-						(xy -3.81 6.985)
+						(xy -4.445 6.35) (xy -3.81 6.985)
 					)
 					(stroke
 						(width 0.2032)
@@ -2097,8 +2229,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.81 10.16)
-						(xy -4.445 10.16)
+						(xy -3.81 10.16) (xy -4.445 10.16)
 					)
 					(stroke
 						(width 0.2032)
@@ -2110,8 +2241,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.81 8.255)
-						(xy -3.175 8.89)
+						(xy -3.81 8.255) (xy -3.175 8.89)
 					)
 					(stroke
 						(width 0.2032)
@@ -2123,8 +2253,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.81 6.985)
-						(xy -5.08 8.255)
+						(xy -3.81 6.985) (xy -5.08 8.255)
 					)
 					(stroke
 						(width 0.2032)
@@ -2136,8 +2265,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.175 8.89)
-						(xy -4.445 10.16)
+						(xy -3.175 8.89) (xy -4.445 10.16)
 					)
 					(stroke
 						(width 0.2032)
@@ -2149,8 +2277,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.175 5.08)
-						(xy -4.445 6.35)
+						(xy -3.175 5.08) (xy -4.445 6.35)
 					)
 					(stroke
 						(width 0.2032)
@@ -2162,8 +2289,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 6.985)
-						(xy -3.81 8.255)
+						(xy -2.54 6.985) (xy -3.81 8.255)
 					)
 					(stroke
 						(width 0.2032)
@@ -2175,8 +2301,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.905 3.81)
-						(xy 1.905 3.81)
+						(xy -1.905 3.81) (xy 1.905 3.81)
 					)
 					(stroke
 						(width 0.2032)
@@ -2188,8 +2313,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 6.35)
-						(xy -1.905 3.81)
+						(xy 0 6.35) (xy -1.905 3.81)
 					)
 					(stroke
 						(width 0.2032)
@@ -2201,8 +2325,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 6.35)
-						(xy 0 7.62)
+						(xy 0 6.35) (xy 0 7.62)
 					)
 					(stroke
 						(width 0.2032)
@@ -2214,8 +2337,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 3.175)
-						(xy 0 3.81)
+						(xy 0 3.175) (xy 0 3.81)
 					)
 					(stroke
 						(width 0.2032)
@@ -2227,8 +2349,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 3.4798)
+						(xy 0 2.54) (xy 0 3.4798)
 					)
 					(stroke
 						(width 0.2032)
@@ -2240,8 +2361,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.905 6.35)
-						(xy -1.905 6.35)
+						(xy 1.905 6.35) (xy -1.905 6.35)
 					)
 					(stroke
 						(width 0.2032)
@@ -2253,8 +2373,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.905 3.81)
-						(xy 0 6.35)
+						(xy 1.905 3.81) (xy 0 6.35)
 					)
 					(stroke
 						(width 0.2032)
@@ -2380,6 +2499,18 @@
 					)
 				)
 			)
+			(property "LCSC Part #" "C106231"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
 			(property "ki_locked" ""
 				(at 0 0 0)
 				(show_name no)
@@ -2412,23 +2543,10 @@
 					)
 				)
 			)
-			(property "LCSC Part #" "C106231"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
 			(symbol "RC0402FR-070RL_1_1"
 				(polyline
 					(pts
-						(xy 2.54 0)
-						(xy 3.175 1.27)
+						(xy 2.54 0) (xy 3.175 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -2440,8 +2558,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.175 1.27)
-						(xy 4.445 -1.27)
+						(xy 3.175 1.27) (xy 4.445 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -2453,8 +2570,7 @@
 				)
 				(polyline
 					(pts
-						(xy 4.445 -1.27)
-						(xy 5.715 1.27)
+						(xy 4.445 -1.27) (xy 5.715 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -2466,8 +2582,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.715 1.27)
-						(xy 6.985 -1.27)
+						(xy 5.715 1.27) (xy 6.985 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -2479,8 +2594,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.985 -1.27)
-						(xy 8.255 1.27)
+						(xy 6.985 -1.27) (xy 8.255 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -2492,8 +2606,7 @@
 				)
 				(polyline
 					(pts
-						(xy 8.255 1.27)
-						(xy 9.525 -1.27)
+						(xy 8.255 1.27) (xy 9.525 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -2505,8 +2618,7 @@
 				)
 				(polyline
 					(pts
-						(xy 9.525 -1.27)
-						(xy 10.16 0)
+						(xy 9.525 -1.27) (xy 10.16 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -2556,8 +2668,7 @@
 			(symbol "RC0402FR-070RL_1_2"
 				(polyline
 					(pts
-						(xy -1.27 8.255)
-						(xy 1.27 9.525)
+						(xy -1.27 8.255) (xy 1.27 9.525)
 					)
 					(stroke
 						(width 0.2032)
@@ -2569,8 +2680,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 5.715)
-						(xy 1.27 6.985)
+						(xy -1.27 5.715) (xy 1.27 6.985)
 					)
 					(stroke
 						(width 0.2032)
@@ -2582,8 +2692,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 3.175)
-						(xy 1.27 4.445)
+						(xy -1.27 3.175) (xy 1.27 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -2595,8 +2704,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy -1.27 3.175)
+						(xy 0 2.54) (xy -1.27 3.175)
 					)
 					(stroke
 						(width 0.2032)
@@ -2608,8 +2716,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 9.525)
-						(xy 0 10.16)
+						(xy 1.27 9.525) (xy 0 10.16)
 					)
 					(stroke
 						(width 0.2032)
@@ -2621,8 +2728,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 6.985)
-						(xy -1.27 8.255)
+						(xy 1.27 6.985) (xy -1.27 8.255)
 					)
 					(stroke
 						(width 0.2032)
@@ -2634,8 +2740,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 4.445)
-						(xy -1.27 5.715)
+						(xy 1.27 4.445) (xy -1.27 5.715)
 					)
 					(stroke
 						(width 0.2032)
@@ -2761,6 +2866,18 @@
 					)
 				)
 			)
+			(property "LCSC Part #" "C106232"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
 			(property "ki_locked" ""
 				(at 0 0 0)
 				(show_name no)
@@ -2793,23 +2910,10 @@
 					)
 				)
 			)
-			(property "LCSC Part #" "C106232"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
 			(symbol "RC0402FR-07100RL_1_1"
 				(polyline
 					(pts
-						(xy 2.54 0)
-						(xy 3.175 1.27)
+						(xy 2.54 0) (xy 3.175 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -2821,8 +2925,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.175 1.27)
-						(xy 4.445 -1.27)
+						(xy 3.175 1.27) (xy 4.445 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -2834,8 +2937,7 @@
 				)
 				(polyline
 					(pts
-						(xy 4.445 -1.27)
-						(xy 5.715 1.27)
+						(xy 4.445 -1.27) (xy 5.715 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -2847,8 +2949,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.715 1.27)
-						(xy 6.985 -1.27)
+						(xy 5.715 1.27) (xy 6.985 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -2860,8 +2961,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.985 -1.27)
-						(xy 8.255 1.27)
+						(xy 6.985 -1.27) (xy 8.255 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -2873,8 +2973,7 @@
 				)
 				(polyline
 					(pts
-						(xy 8.255 1.27)
-						(xy 9.525 -1.27)
+						(xy 8.255 1.27) (xy 9.525 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -2886,8 +2985,7 @@
 				)
 				(polyline
 					(pts
-						(xy 9.525 -1.27)
-						(xy 10.16 0)
+						(xy 9.525 -1.27) (xy 10.16 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -2937,8 +3035,7 @@
 			(symbol "RC0402FR-07100RL_1_2"
 				(polyline
 					(pts
-						(xy -1.27 8.255)
-						(xy 1.27 9.525)
+						(xy -1.27 8.255) (xy 1.27 9.525)
 					)
 					(stroke
 						(width 0.2032)
@@ -2950,8 +3047,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 5.715)
-						(xy 1.27 6.985)
+						(xy -1.27 5.715) (xy 1.27 6.985)
 					)
 					(stroke
 						(width 0.2032)
@@ -2963,8 +3059,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 3.175)
-						(xy 1.27 4.445)
+						(xy -1.27 3.175) (xy 1.27 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -2976,8 +3071,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy -1.27 3.175)
+						(xy 0 2.54) (xy -1.27 3.175)
 					)
 					(stroke
 						(width 0.2032)
@@ -2989,8 +3083,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 9.525)
-						(xy 0 10.16)
+						(xy 1.27 9.525) (xy 0 10.16)
 					)
 					(stroke
 						(width 0.2032)
@@ -3002,8 +3095,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 6.985)
-						(xy -1.27 8.255)
+						(xy 1.27 6.985) (xy -1.27 8.255)
 					)
 					(stroke
 						(width 0.2032)
@@ -3015,8 +3107,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 4.445)
-						(xy -1.27 5.715)
+						(xy 1.27 4.445) (xy -1.27 5.715)
 					)
 					(stroke
 						(width 0.2032)
@@ -3142,6 +3233,18 @@
 					)
 				)
 			)
+			(property "LCSC Part #" "C60490"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
 			(property "ki_locked" ""
 				(at 0 0 0)
 				(show_name no)
@@ -3174,23 +3277,10 @@
 					)
 				)
 			)
-			(property "LCSC Part #" "C60490"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
 			(symbol "RC0402FR-0710KL_1_1"
 				(polyline
 					(pts
-						(xy 2.54 0)
-						(xy 3.175 1.27)
+						(xy 2.54 0) (xy 3.175 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3202,8 +3292,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.175 1.27)
-						(xy 4.445 -1.27)
+						(xy 3.175 1.27) (xy 4.445 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3215,8 +3304,7 @@
 				)
 				(polyline
 					(pts
-						(xy 4.445 -1.27)
-						(xy 5.715 1.27)
+						(xy 4.445 -1.27) (xy 5.715 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3228,8 +3316,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.715 1.27)
-						(xy 6.985 -1.27)
+						(xy 5.715 1.27) (xy 6.985 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3241,8 +3328,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.985 -1.27)
-						(xy 8.255 1.27)
+						(xy 6.985 -1.27) (xy 8.255 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3254,8 +3340,7 @@
 				)
 				(polyline
 					(pts
-						(xy 8.255 1.27)
-						(xy 9.525 -1.27)
+						(xy 8.255 1.27) (xy 9.525 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3267,8 +3352,7 @@
 				)
 				(polyline
 					(pts
-						(xy 9.525 -1.27)
-						(xy 10.16 0)
+						(xy 9.525 -1.27) (xy 10.16 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -3318,8 +3402,7 @@
 			(symbol "RC0402FR-0710KL_1_2"
 				(polyline
 					(pts
-						(xy -1.27 8.255)
-						(xy 1.27 9.525)
+						(xy -1.27 8.255) (xy 1.27 9.525)
 					)
 					(stroke
 						(width 0.2032)
@@ -3331,8 +3414,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 5.715)
-						(xy 1.27 6.985)
+						(xy -1.27 5.715) (xy 1.27 6.985)
 					)
 					(stroke
 						(width 0.2032)
@@ -3344,8 +3426,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 3.175)
-						(xy 1.27 4.445)
+						(xy -1.27 3.175) (xy 1.27 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -3357,8 +3438,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy -1.27 3.175)
+						(xy 0 2.54) (xy -1.27 3.175)
 					)
 					(stroke
 						(width 0.2032)
@@ -3370,8 +3450,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 9.525)
-						(xy 0 10.16)
+						(xy 1.27 9.525) (xy 0 10.16)
 					)
 					(stroke
 						(width 0.2032)
@@ -3383,8 +3462,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 6.985)
-						(xy -1.27 8.255)
+						(xy 1.27 6.985) (xy -1.27 8.255)
 					)
 					(stroke
 						(width 0.2032)
@@ -3396,8 +3474,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 4.445)
-						(xy -1.27 5.715)
+						(xy 1.27 4.445) (xy -1.27 5.715)
 					)
 					(stroke
 						(width 0.2032)
@@ -3546,8 +3623,7 @@
 			(symbol "RC0402FR-071K00L_1_1"
 				(polyline
 					(pts
-						(xy 2.54 0)
-						(xy 3.175 1.27)
+						(xy 2.54 0) (xy 3.175 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3559,8 +3635,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.175 1.27)
-						(xy 4.445 -1.27)
+						(xy 3.175 1.27) (xy 4.445 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3572,8 +3647,7 @@
 				)
 				(polyline
 					(pts
-						(xy 4.445 -1.27)
-						(xy 5.715 1.27)
+						(xy 4.445 -1.27) (xy 5.715 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3585,8 +3659,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.715 1.27)
-						(xy 6.985 -1.27)
+						(xy 5.715 1.27) (xy 6.985 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3598,8 +3671,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.985 -1.27)
-						(xy 8.255 1.27)
+						(xy 6.985 -1.27) (xy 8.255 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3611,8 +3683,7 @@
 				)
 				(polyline
 					(pts
-						(xy 8.255 1.27)
-						(xy 9.525 -1.27)
+						(xy 8.255 1.27) (xy 9.525 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3624,8 +3695,7 @@
 				)
 				(polyline
 					(pts
-						(xy 9.525 -1.27)
-						(xy 10.16 0)
+						(xy 9.525 -1.27) (xy 10.16 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -3675,8 +3745,7 @@
 			(symbol "RC0402FR-071K00L_1_2"
 				(polyline
 					(pts
-						(xy -1.27 8.255)
-						(xy 1.27 9.525)
+						(xy -1.27 8.255) (xy 1.27 9.525)
 					)
 					(stroke
 						(width 0.2032)
@@ -3688,8 +3757,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 5.715)
-						(xy 1.27 6.985)
+						(xy -1.27 5.715) (xy 1.27 6.985)
 					)
 					(stroke
 						(width 0.2032)
@@ -3701,8 +3769,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 3.175)
-						(xy 1.27 4.445)
+						(xy -1.27 3.175) (xy 1.27 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -3714,8 +3781,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy -1.27 3.175)
+						(xy 0 2.54) (xy -1.27 3.175)
 					)
 					(stroke
 						(width 0.2032)
@@ -3727,8 +3793,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 9.525)
-						(xy 0 10.16)
+						(xy 1.27 9.525) (xy 0 10.16)
 					)
 					(stroke
 						(width 0.2032)
@@ -3740,8 +3805,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 6.985)
-						(xy -1.27 8.255)
+						(xy 1.27 6.985) (xy -1.27 8.255)
 					)
 					(stroke
 						(width 0.2032)
@@ -3753,8 +3817,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 4.445)
-						(xy -1.27 5.715)
+						(xy 1.27 4.445) (xy -1.27 5.715)
 					)
 					(stroke
 						(width 0.2032)
@@ -3880,6 +3943,18 @@
 					)
 				)
 			)
+			(property "LCSC Part #" "C105875"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
 			(property "ki_locked" ""
 				(at 0 0 0)
 				(show_name no)
@@ -3912,23 +3987,10 @@
 					)
 				)
 			)
-			(property "LCSC Part #" "C105875"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
 			(symbol "RC0402FR-07330RL_1_1"
 				(polyline
 					(pts
-						(xy 2.54 0)
-						(xy 3.175 1.27)
+						(xy 2.54 0) (xy 3.175 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3940,8 +4002,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.175 1.27)
-						(xy 4.445 -1.27)
+						(xy 3.175 1.27) (xy 4.445 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3953,8 +4014,7 @@
 				)
 				(polyline
 					(pts
-						(xy 4.445 -1.27)
-						(xy 5.715 1.27)
+						(xy 4.445 -1.27) (xy 5.715 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3966,8 +4026,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.715 1.27)
-						(xy 6.985 -1.27)
+						(xy 5.715 1.27) (xy 6.985 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3979,8 +4038,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.985 -1.27)
-						(xy 8.255 1.27)
+						(xy 6.985 -1.27) (xy 8.255 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -3992,8 +4050,7 @@
 				)
 				(polyline
 					(pts
-						(xy 8.255 1.27)
-						(xy 9.525 -1.27)
+						(xy 8.255 1.27) (xy 9.525 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -4005,8 +4062,7 @@
 				)
 				(polyline
 					(pts
-						(xy 9.525 -1.27)
-						(xy 10.16 0)
+						(xy 9.525 -1.27) (xy 10.16 0)
 					)
 					(stroke
 						(width 0.2032)
@@ -4056,8 +4112,7 @@
 			(symbol "RC0402FR-07330RL_1_2"
 				(polyline
 					(pts
-						(xy -1.27 8.255)
-						(xy 1.27 9.525)
+						(xy -1.27 8.255) (xy 1.27 9.525)
 					)
 					(stroke
 						(width 0.2032)
@@ -4069,8 +4124,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 5.715)
-						(xy 1.27 6.985)
+						(xy -1.27 5.715) (xy 1.27 6.985)
 					)
 					(stroke
 						(width 0.2032)
@@ -4082,8 +4136,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 3.175)
-						(xy 1.27 4.445)
+						(xy -1.27 3.175) (xy 1.27 4.445)
 					)
 					(stroke
 						(width 0.2032)
@@ -4095,8 +4148,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy -1.27 3.175)
+						(xy 0 2.54) (xy -1.27 3.175)
 					)
 					(stroke
 						(width 0.2032)
@@ -4108,8 +4160,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 9.525)
-						(xy 0 10.16)
+						(xy 1.27 9.525) (xy 0 10.16)
 					)
 					(stroke
 						(width 0.2032)
@@ -4121,8 +4172,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 6.985)
-						(xy -1.27 8.255)
+						(xy 1.27 6.985) (xy -1.27 8.255)
 					)
 					(stroke
 						(width 0.2032)
@@ -4134,8 +4184,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 4.445)
-						(xy -1.27 5.715)
+						(xy 1.27 4.445) (xy -1.27 5.715)
 					)
 					(stroke
 						(width 0.2032)
@@ -4554,178 +4603,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "U_U.FL-R-SMT-1(10):U.FL-R-SMT-1"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "U.FL-R-SMT-1"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "U_U.FL-R-SMT-1(10):U_U.FL-R-SMT-1(10)"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Connectors_HRS_U-FL-R-SMT-1-10_3310472210-IPE-XBoard-end-IPXConnector-SMD_C88373.html"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "3310472210，IPE-X IPX，"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "HRS(广濑)"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "U.FL-R-SMT-1(10)"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "RF Connectors / Coaxial Connectors"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part #" "C88373"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "U.FL-R-SMT-1_0_1"
-				(rectangle
-					(start -7.62 5.08)
-					(end 7.62 0)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin unspecified line
-					(at -12.7 2.54 0)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -5.08 90)
-					(length 5.08)
-					(name "SIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 12.7 2.54 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -4808,12 +4685,7 @@
 			(symbol "GND_0_1"
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-						(xy 1.27 -1.27)
-						(xy 0 -2.54)
-						(xy -1.27 -1.27)
-						(xy 0 -1.27)
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -4928,8 +4800,7 @@
 			(symbol "VIN_0_1"
 				(polyline
 					(pts
-						(xy -0.762 1.27)
-						(xy 0 2.54)
+						(xy -0.762 1.27) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -4941,8 +4812,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0.762 1.27)
+						(xy 0 2.54) (xy 0.762 1.27)
 					)
 					(stroke
 						(width 0)
@@ -4954,8 +4824,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -5070,8 +4939,7 @@
 			(symbol "VOUT_0_1"
 				(polyline
 					(pts
-						(xy -0.762 1.27)
-						(xy 0 2.54)
+						(xy -0.762 1.27) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -5083,8 +4951,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0.762 1.27)
+						(xy 0 2.54) (xy 0.762 1.27)
 					)
 					(stroke
 						(width 0)
@@ -5096,8 +4963,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -5280,8 +5146,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 82.55)
-			(xy 228.6 82.55)
+			(xy 223.52 82.55) (xy 228.6 82.55)
 		)
 		(stroke
 			(width 0)
@@ -5291,8 +5156,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 80.01)
-			(xy 99.06 80.01)
+			(xy 73.66 80.01) (xy 99.06 80.01)
 		)
 		(stroke
 			(width 0)
@@ -5302,8 +5166,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 99.06)
-			(xy 49.53 101.6)
+			(xy 49.53 99.06) (xy 49.53 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5313,8 +5176,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 114.3)
-			(xy 123.19 119.38)
+			(xy 123.19 114.3) (xy 123.19 119.38)
 		)
 		(stroke
 			(width 0)
@@ -5324,8 +5186,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 85.09)
-			(xy 144.78 85.09)
+			(xy 119.38 85.09) (xy 144.78 85.09)
 		)
 		(stroke
 			(width 0)
@@ -5335,8 +5196,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 111.76)
-			(xy 57.15 111.76)
+			(xy 49.53 111.76) (xy 57.15 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5346,8 +5206,7 @@
 	)
 	(bus
 		(pts
-			(xy 71.12 74.93)
-			(xy 71.12 85.09)
+			(xy 71.12 74.93) (xy 71.12 85.09)
 		)
 		(stroke
 			(width 0)
@@ -5357,8 +5216,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 82.55)
-			(xy 254 82.55)
+			(xy 251.46 82.55) (xy 254 82.55)
 		)
 		(stroke
 			(width 0)
@@ -5368,8 +5226,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 106.68)
-			(xy 97.79 106.68)
+			(xy 85.09 106.68) (xy 97.79 106.68)
 		)
 		(stroke
 			(width 0)
@@ -5379,8 +5236,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 106.68)
-			(xy 120.65 106.68)
+			(xy 123.19 106.68) (xy 120.65 106.68)
 		)
 		(stroke
 			(width 0)
@@ -5390,8 +5246,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 111.76)
-			(xy 57.15 114.3)
+			(xy 57.15 111.76) (xy 57.15 114.3)
 		)
 		(stroke
 			(width 0)
@@ -5401,8 +5256,7 @@
 	)
 	(bus
 		(pts
-			(xy 116.84 74.93)
-			(xy 116.84 82.55)
+			(xy 116.84 74.93) (xy 116.84 82.55)
 		)
 		(stroke
 			(width 0)
@@ -5412,8 +5266,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 104.14)
-			(xy 123.19 105.41)
+			(xy 123.19 104.14) (xy 123.19 105.41)
 		)
 		(stroke
 			(width 0)
@@ -5423,8 +5276,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 99.06)
-			(xy 64.77 101.6)
+			(xy 64.77 99.06) (xy 64.77 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5434,8 +5286,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 95.25)
-			(xy 57.15 99.06)
+			(xy 57.15 95.25) (xy 57.15 99.06)
 		)
 		(stroke
 			(width 0)
@@ -5445,8 +5296,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 82.55)
-			(xy 144.78 82.55)
+			(xy 119.38 82.55) (xy 144.78 82.55)
 		)
 		(stroke
 			(width 0)
@@ -5456,8 +5306,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 105.41)
-			(xy 123.19 106.68)
+			(xy 123.19 105.41) (xy 123.19 106.68)
 		)
 		(stroke
 			(width 0)
@@ -5467,8 +5316,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 109.22)
-			(xy 64.77 111.76)
+			(xy 64.77 109.22) (xy 64.77 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5478,8 +5326,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 85.09)
-			(xy 99.06 85.09)
+			(xy 73.66 85.09) (xy 99.06 85.09)
 		)
 		(stroke
 			(width 0)
@@ -5489,8 +5336,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 111.76)
-			(xy 123.19 111.76)
+			(xy 120.65 111.76) (xy 123.19 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5500,8 +5346,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 101.6)
-			(xy 97.79 101.6)
+			(xy 85.09 101.6) (xy 97.79 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5511,8 +5356,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 101.6)
-			(xy 166.37 101.6)
+			(xy 154.94 101.6) (xy 166.37 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5522,8 +5366,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 101.6)
-			(xy 140.97 101.6)
+			(xy 138.43 101.6) (xy 140.97 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5533,8 +5376,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 114.3)
-			(xy 123.19 114.3)
+			(xy 120.65 114.3) (xy 123.19 114.3)
 		)
 		(stroke
 			(width 0)
@@ -5544,8 +5386,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 104.14)
-			(xy 97.79 104.14)
+			(xy 85.09 104.14) (xy 97.79 104.14)
 		)
 		(stroke
 			(width 0)
@@ -5555,8 +5396,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 104.14)
-			(xy 123.19 104.14)
+			(xy 120.65 104.14) (xy 123.19 104.14)
 		)
 		(stroke
 			(width 0)
@@ -5566,8 +5406,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 116.84)
-			(xy 95.25 116.84)
+			(xy 97.79 116.84) (xy 95.25 116.84)
 		)
 		(stroke
 			(width 0)
@@ -5577,8 +5416,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 109.22)
-			(xy 97.79 109.22)
+			(xy 85.09 109.22) (xy 97.79 109.22)
 		)
 		(stroke
 			(width 0)
@@ -5588,8 +5426,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 111.76)
-			(xy 97.79 111.76)
+			(xy 85.09 111.76) (xy 97.79 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5599,8 +5436,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 87.63)
-			(xy 99.06 87.63)
+			(xy 73.66 87.63) (xy 99.06 87.63)
 		)
 		(stroke
 			(width 0)
@@ -5610,19 +5446,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 86.36)
-			(xy 179.07 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da300f46-f14a-4bf8-9985-93a7167084d5")
-	)
-	(wire
-		(pts
-			(xy 73.66 82.55)
-			(xy 99.06 82.55)
+			(xy 73.66 82.55) (xy 99.06 82.55)
 		)
 		(stroke
 			(width 0)
@@ -5632,8 +5456,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 111.76)
-			(xy 64.77 111.76)
+			(xy 57.15 111.76) (xy 64.77 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5643,8 +5466,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 101.6)
-			(xy 154.94 101.6)
+			(xy 153.67 101.6) (xy 154.94 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5654,8 +5476,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 114.3)
-			(xy 97.79 114.3)
+			(xy 85.09 114.3) (xy 97.79 114.3)
 		)
 		(stroke
 			(width 0)
@@ -5665,8 +5486,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 109.22)
-			(xy 49.53 111.76)
+			(xy 49.53 109.22) (xy 49.53 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5676,8 +5496,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 109.22)
-			(xy 123.19 109.22)
+			(xy 120.65 109.22) (xy 123.19 109.22)
 		)
 		(stroke
 			(width 0)
@@ -5687,19 +5506,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 88.9)
-			(xy 173.99 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef947e52-4b1f-4c43-9ba3-af327c0d2e01")
-	)
-	(wire
-		(pts
-			(xy 119.38 80.01)
-			(xy 144.78 80.01)
+			(xy 119.38 80.01) (xy 144.78 80.01)
 		)
 		(stroke
 			(width 0)
@@ -5709,8 +5516,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 101.6)
-			(xy 138.43 101.6)
+			(xy 120.65 101.6) (xy 138.43 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5720,8 +5526,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 99.06)
-			(xy 64.77 99.06)
+			(xy 49.53 99.06) (xy 64.77 99.06)
 		)
 		(stroke
 			(width 0)
@@ -6173,6 +5978,121 @@
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
 					(reference "R1302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "J_132289:132289")
+		(at 171.45 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1a72d898-5f26-435c-b9c6-239831d01d24")
+		(property "Reference" "J1302"
+			(at 173.99 100.6231 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "132289"
+			(at 173.99 103.1631 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "J_132289:J_132289"
+			(at 171.45 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.amphenolrf.com/library/download/link/link_id/595984/parent/132289/"
+			(at 171.45 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SMA end-launch PCB jack, 50 Ohm, 0.062in board, gold"
+			(at 171.45 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Amphenol RF"
+			(at 171.45 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "132289"
+			(at 171.45 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C3172723"
+			(at 171.45 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39467a8c-90d3-4651-8e29-dc4986ebd09a")
+		)
+		(pin "2"
+			(uuid "cac0b4cb-b5fc-42c4-8e10-552593e5dc71")
+		)
+		(instances
+			(project "Condor"
+				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
+					(reference "J1302")
 					(unit 1)
 				)
 			)
@@ -6690,124 +6610,6 @@
 		)
 	)
 	(symbol
-		(lib_id "U_U.FL-R-SMT-1(10):U.FL-R-SMT-1")
-		(at 171.45 101.6 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "45591e79-83d4-4bee-a6fa-5f1b526a604a")
-		(property "Reference" "J1301"
-			(at 177.8 101.6 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "U.FL-R-SMT-1"
-			(at 177.8 104.14 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "U_U.FL-R-SMT-1(10):U_U.FL-R-SMT-1(10)"
-			(at 158.75 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Connectors_HRS_U-FL-R-SMT-1-10_3310472210-IPE-XBoard-end-IPXConnector-SMD_C88373.html"
-			(at 156.21 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3310472210，IPE-X IPX，"
-			(at 171.45 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "HRS(广濑)"
-			(at 153.67 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "U.FL-R-SMT-1(10)"
-			(at 151.13 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C88373"
-			(at 151.13 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c6769c20-9cd0-4bc0-b523-e98187bb788e")
-		)
-		(pin "3"
-			(uuid "a25802bc-f4e4-4d00-8f59-5c770c2260e2")
-		)
-		(pin "2"
-			(uuid "adb17313-b333-4647-b839-5d598441b8a0")
-		)
-		(instances
-			(project "Condor"
-				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "J1301")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "R_RC0402FR:RC0402FR-0710KL")
 		(at 154.94 101.6 270)
 		(unit 1)
@@ -7245,7 +7047,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 173.99 114.3 0)
+		(at 171.45 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7256,7 +7058,7 @@
 		(fields_autoplaced yes)
 		(uuid "aedfb820-6a2b-415e-ac05-65ac4bf4b878")
 		(property "Reference" "#PWR1307"
-			(at 173.99 120.65 0)
+			(at 171.45 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7267,7 +7069,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 173.99 119.38 0)
+			(at 171.45 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7277,7 +7079,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 114.3 0)
+			(at 171.45 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7288,7 +7090,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 114.3 0)
+			(at 171.45 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7299,7 +7101,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 173.99 114.3 0)
+			(at 171.45 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7316,84 +7118,6 @@
 			(project "Condor"
 				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
 					(reference "#PWR1307")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 179.07 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c3c25972-e02c-40ce-9c1d-b75cfd92afac")
-		(property "Reference" "#PWR1308"
-			(at 179.07 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 179.07 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 179.07 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 179.07 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "49a94d85-6134-4fb8-938d-6d224ffb0fcc")
-		)
-		(instances
-			(project "Condor"
-				(path "/4a4947c5-540a-4852-b2fa-01bf36e5263c/5c93a936-3cff-4f1f-94db-807a3003df75"
-					(reference "#PWR1308")
 					(unit 1)
 				)
 			)

@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "MAX-M10N-10B"
+	(symbol "MAX-M10S-00B"
 		(pin_names
 			(offset 0.254)
 		)
@@ -21,7 +21,7 @@
 				)
 			)
 		)
-		(property "Value" "MAX-M10N-10B"
+		(property "Value" "MAX-M10S-00B"
 			(at 33.02 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78,13 +78,15 @@
 				)
 			)
 		)
-		(property "ki_locked" ""
-			(at 0 0 0)
+		(property "LCSC Part #" "C4153167"
+			(at -4.318 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(italic yes)
 				)
 			)
 		)
@@ -110,23 +112,10 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C53161691"
-			(at -4.318 16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(symbol "MAX-M10N-10B_0_1"
+		(symbol "MAX-M10S-00B_0_1"
 			(polyline
 				(pts
-					(xy 7.62 5.08)
-					(xy 7.62 -25.4)
+					(xy 7.62 5.08) (xy 7.62 -25.4)
 				)
 				(stroke
 					(width 0.127)
@@ -149,8 +138,7 @@
 			)
 			(polyline
 				(pts
-					(xy 7.62 -25.4)
-					(xy 58.42 -25.4)
+					(xy 7.62 -25.4) (xy 58.42 -25.4)
 				)
 				(stroke
 					(width 0.127)
@@ -162,8 +150,7 @@
 			)
 			(polyline
 				(pts
-					(xy 58.42 5.08)
-					(xy 7.62 5.08)
+					(xy 58.42 5.08) (xy 7.62 5.08)
 				)
 				(stroke
 					(width 0.127)
@@ -175,8 +162,7 @@
 			)
 			(polyline
 				(pts
-					(xy 58.42 -25.4)
-					(xy 58.42 5.08)
+					(xy 58.42 -25.4) (xy 58.42 5.08)
 				)
 				(stroke
 					(width 0.127)
